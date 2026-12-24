@@ -1,0 +1,15 @@
+{
+  "titulo": "RECOPA HIPERSOL 2026",
+  "club": "contenido/clubes/tepetl-tlatoani.json",
+  "competicion": "recopa-hipersol",
+  "periodo": "2026",
+  "imagen": "/assets/trofeos/recopa-hipersol-2026.avif",
+  "alt_imagen": "Trofeo RECOPA HIPERSOL 2026",
+  "nota_imagen": "",
+  "orden_competicion": 1,
+  "contabilizar": true,
+  "orden_palmares": 36,
+  "nota_palmares": "",
+  "orden_club": 5,
+  "nota_ficha": ""
+}

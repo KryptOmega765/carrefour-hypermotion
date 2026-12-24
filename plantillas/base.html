@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>$titulo | Carrefour Hypermotion</title>
+    <link rel="stylesheet" href="${prefijo}styles.css">
+    <link rel="icon" href="${prefijo}assets/league.avif">
+</head>
+<body>
+    <!-- Cabecera común: banner responsive y navegación fija. -->
+    <header class="cabecera">
+        <div class="banner-liga">
+            <img src="${prefijo}assets/banner-cabecera.webp" alt="Carrefour Hypermotion">
+        </div>
+        <nav class="menu-principal" aria-label="Menú principal">
+            <ul>
+$menu
+            </ul>
+        </nav>
+    </header>
+
+    $contenido
+
+    <!-- Pie de página común. Los textos todavía no enlazan a ninguna página. -->
+    <footer class="pie-pagina">
+        <div class="contenedor pie-columnas">
+            <div class="pie-identidad">
+                <div>
+                    <p class="pie-nombre">Carrefour<br>Hypermotion</p>
+                    <p>Fútbol Fantasy</p>
+                </div>
+            </div>
+            <div>
+                <h2>Contacto</h2>
+                <p>Organización de la liga</p>
+                <p>Contacta con nosotros</p>
+            </div>
+            <div>
+                <h2>Soporte</h2>
+                <p>Código de normas</p>
+                <p>Preguntas frecuentes</p>
+            </div>
+            <div>
+                <h2>Información</h2>
+                <p>Foro Hypermotion</p>
+                <p>Políticas de privacidad</p>
+            </div>
+            <div>
+                <h2>Redes sociales</h2>
+                <p>Instagram · X · Facebook</p>
+            </div>
+        </div>
+        <div class="contenedor pie-inferior">
+            <p>© 2026 Carrefour Hypermotion</p>
+        </div>
+    </footer>
+</body>
+</html>

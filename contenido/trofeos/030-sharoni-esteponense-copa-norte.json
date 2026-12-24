@@ -1,0 +1,15 @@
+{
+  "titulo": "II COPA NORTE",
+  "club": "contenido/clubes/sharoni-esteponense.json",
+  "competicion": "copa-norte",
+  "periodo": "Verano 2026",
+  "imagen": "/assets/trofeos/i-copa-sur.avif",
+  "alt_imagen": "Trofeo II COPA NORTE",
+  "nota_imagen": "",
+  "orden_competicion": 3,
+  "contabilizar": false,
+  "orden_palmares": 30,
+  "nota_palmares": "",
+  "orden_club": 1,
+  "nota_ficha": ""
+}

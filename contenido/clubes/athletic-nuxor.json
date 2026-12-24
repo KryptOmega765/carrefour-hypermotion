@@ -1,0 +1,122 @@
+{
+  "nombre": "Athletic Nuxor F.C. 1888",
+  "nombre_catalogo": "Athletic Nuxor F.C.",
+  "nombre_palmares": "Athletic Nuxor F.C. 1888",
+  "orden": 4,
+  "escudo": "/assets/nuxor.avif",
+  "color": "#244692",
+  "descripcion": "Los catalanes son los Reyes de Copas: actuales campeones de las extintas supercopas Melhor Taçador y Copa de Campeones Prica, terminó tercero en la 24/25. Clic en el Nombre para conocer a los Maestros Chocolateros",
+  "temporadas": 2,
+  "historia": [
+    "El Athletic Nuxor F.C. es un histórico del fútbol español. Fundado por un maestro chocolatero suizo, su identidad siempre ha estado unida al país transalpino de una manera u otra. La identidad catalana y suiza impregnan el sentido y la dirección del club, el cuál ha sido uno de los clubes más ganadores de la historia del país. Desde la temporada 24/25, forma parte de la Carrefour Hypermotion."
+  ],
+  "titulo_datos": "¿Qué debes saber de los \"Maestros Chocolateros\" o los \"Blaugranas\"?",
+  "datos": [
+    {
+      "titulo": "CUENTAN LAS LENGUAS ANTIGUAS...",
+      "texto": "Cerca de los 150 años de historia, es el club más antiguo de toda la Carrefour Hyermotion con diferencia. Su herencia se remonta a muchas generaciones y de ahí su afición inexpunable y fiel a sus principios."
+    },
+    {
+      "titulo": "LINDT Y 10 MÁS",
+      "texto": "La compañía suiza Lindt es el patrocinador del club desde que fue legal este hecho en camisetas. Es casi una extensión del club y una seña de identidad con el mismo."
+    },
+    {
+      "titulo": "REY DE SUPERCOPAS",
+      "texto": "Actual campeón de ambas Supercopas Hypermotion extintas. Buscará ganar una Taça para poder defender su título de Rey de Supercopas al final de la temporada 25/26."
+    },
+    {
+      "titulo": "EQUIPO QUE NECESITA GANAR",
+      "texto": "El club es uno de los más grandes. En su mente solo existe una cosa:ganar. Cualquier otro escenario se rechaza completamente por parte de sus aficionados."
+    }
+  ],
+  "fuente": "https://jesustorcal8.wixsite.com/carrefourhypermotion/copia-de-anfa-wydad-a-c",
+  "relaciones": [
+    {
+      "tipo": "rival",
+      "equipo": "contenido/clubes/real-turtle.json",
+      "descripcion": "Rivalidad histórica con el Real Retiro, club matriz del Turtle."
+    },
+    {
+      "tipo": "rival",
+      "equipo": "contenido/clubes/sharoni-esteponense.json",
+      "descripcion": "Rivalidad desde el respeto y la cultura, según la ficha del Sharoni."
+    },
+    {
+      "tipo": "rival",
+      "equipo": "contenido/clubes/real-hispalis.json",
+      "descripcion": "Rivalidad menor con el histórico club de Barcelona."
+    },
+    {
+      "tipo": "vinculo",
+      "equipo": "contenido/clubes/sharoni-esteponense.json",
+      "descripcion": "Historia compartida a través de Johan Cruijff y el Dream Equipé."
+    }
+  ],
+  "contadores_historicos": [
+    {
+      "nombre": "TAÇAS HYPERMOTION",
+      "competiciones": [
+        "taca-da-carrefour"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "SUPERCOPAS HYPERMOTION",
+      "competiciones": [
+        "supercopa-prica",
+        "melhor-tacador-supercopa-melhor-tacador"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CONFERENCE PRICA",
+      "competiciones": [
+        "conference-prica"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CHAMPIONS PRICA",
+      "competiciones": [
+        "champions-league-prica"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "COPA CON-NORTE",
+      "competiciones": [
+        "copa-norte"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "COPA CON-SUR",
+      "competiciones": [
+        "copa-sur"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "LIGA NORTE",
+      "competiciones": [
+        "liga-conferencia-norte"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "LIGA SUR",
+      "competiciones": [
+        "liga-conferencia-sur"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CAMPEÓN REGULAR",
+      "competiciones": [
+        "carrefour-hypermotion"
+      ],
+      "anteriores": 0
+    }
+  ],
+  "notas_trofeos": []
+}

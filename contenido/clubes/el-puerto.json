@@ -1,0 +1,107 @@
+{
+  "nombre": "El Puerto F.C.",
+  "nombre_catalogo": "El Puerto F.C.",
+  "nombre_palmares": "El Puerto F.C.",
+  "orden": 13,
+  "escudo": "/assets/puerto.avif",
+  "color": "#0d1e2e",
+  "descripcion": "Los mareros costasoleños, míticos rivales del Real Zespri o el Real Estepona Balompié, vienen a enseñar los dientes y preguntar después. Clic en el Nombre para saber más de los Marineros",
+  "temporadas": 1,
+  "historia": [
+    "El Puerto F.C. (Estepona, Málaga) se une a esta Liga Carrefour Hypermotion. En el epicentro del Barrio del Carmen, Estepona, los hijos de los pescadores del pueblo costasoleño y un par de jugadores de La Balona (La Línea de la Concepción) dan origen a un club con una seña de identidad devota marinera y faenera. Tras años jugando en categorías regionales, vuelven a la élita ocupando la plaza dejada por el Real Estepona Balompié en su salida relámpago de la Liga Carrefour Hypermotion."
+  ],
+  "titulo_datos": "¿Qué debes saber de los \"Marineros\" o los \"Barrieros\"?",
+  "datos": [
+    {
+      "titulo": "MARINERO DE LOS MARES, CON EL CAMPO DE MAREJAILLA...",
+      "texto": "En su faceta más de fútbol y barro, La Nueva Escollera (estadio de El Puerto F.C.) está situada a menos de 150 metros de la playa, dando ese particular olor a mar y el avistamiento de gaviotas sobre el estadio."
+    },
+    {
+      "titulo": "SU PARTICULAR MASCOTA",
+      "texto": "El Puerto F.C. no tiene una sola mascota, sino que la componen 6 marineros y un capitán. Durante la festividad de la Virgen del Carmen, hacen una performance en la previa ayudando a los marineros."
+    },
+    {
+      "titulo": "EL FARO DE UNA AFICIÓN",
+      "texto": "Antes de los partidos en casa, el faro de Estepona se ilumina de negro y blanco, los colores del equipo costasoleño"
+    },
+    {
+      "titulo": "Y CON TODO, GRAN GESTIÓN",
+      "texto": "El aire de equipo que vive en el cachondeo es más cosa de su afición: en las oficinas Luigi Salas no para de hacer las cosas serias con el equipo con menor presupuesto para salarios."
+    }
+  ],
+  "fuente": "https://jesustorcal8.wixsite.com/carrefourhypermotion/copia-de-aguacate-selecto-f-c",
+  "relaciones": [
+    {
+      "tipo": "vinculo",
+      "equipo": "contenido/clubes/dendrobium.json",
+      "descripcion": "Historia compartida en la antigua Liga del Estrecho y Alborán."
+    }
+  ],
+  "contadores_historicos": [
+    {
+      "nombre": "TAÇAS HYPERMOTION",
+      "competiciones": [
+        "taca-da-carrefour"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "SUPERCOPAS HYPERMOTION",
+      "competiciones": [
+        "supercopa-prica",
+        "melhor-tacador-supercopa-melhor-tacador"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CONFERENCE PRICA",
+      "competiciones": [
+        "conference-prica"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CHAMPIONS PRICA",
+      "competiciones": [
+        "champions-league-prica"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "COPA CON-NORTE",
+      "competiciones": [
+        "copa-norte"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "COPA CON-SUR",
+      "competiciones": [
+        "copa-sur"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "LIGA NORTE",
+      "competiciones": [
+        "liga-conferencia-norte"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "LIGA SUR",
+      "competiciones": [
+        "liga-conferencia-sur"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CAMPEÓN REGULAR",
+      "competiciones": [
+        "carrefour-hypermotion"
+      ],
+      "anteriores": 0
+    }
+  ],
+  "notas_trofeos": []
+}

@@ -1,0 +1,126 @@
+CARREFOUR HYPERMOTION — PROYECTO 0.9
+===================================
+Esta versión mantiene la web 0.8 y añade la estructura necesaria para
+editar información mediante Pages CMS y publicarla en GitHub Pages.
+
+1. VER LA WEB AHORA MISMO
+-------------------------
+Descomprime el ZIP y abre web/index.html con tu navegador. No necesitas
+instalar nada ni iniciar sesión. Los PDF históricos de Gazzetta siguen
+en el archivo externo de Wix; conexión a Internet necesaria para ellos.
+El editor visual auténtico no funciona desde file://; requiere un
+repositorio de GitHub conectado a Pages CMS. No se ha publicado nada.
+
+2. ESTRUCTURA DEL PROYECTO
+------------------------
+web/                    Salida HTML estática para abrir y consultar.
+contenido/              Datos editables JSON (fuente de verdad).
+  inicio.json           Bienvenida y tres accesos.
+  equipos.json          Introducción del catálogo.
+  clubes/               Ficha de cada club.
+  trofeos/              Un archivo por título y por club campeón.
+  competiciones.json    Orden y tipos de las 17 competiciones.
+  ediciones/            Ediciones de La Gazzetta della Frutta.
+  rumores/              Noticias de La Ley Rumana.
+  reglamento.json       PDF, portada e índice del reglamento.
+plantillas/             HTML compartido: cabecera, pie y secciones.
+assets/                 Imágenes y documentos originales.
+styles.css              CSS común.
+generar.py              Generador estático, sin librerías externas.
+.pages.yml              Formularios y secciones de Pages CMS.
+.github/workflows/      Generación y publicación automática en GitHub.
+
+IMPORTANTE: edita las fuentes, no directamente web/. Esta carpeta se
+reemplaza al ejecutar el generador. El CSS y las imágenes dentro de web/
+son copias generadas de los archivos fuente, no versiones independientes.
+
+3. GENERAR EN LOCAL (para Dani)
+------------------------------
+Necesitas Python 3.10 o posterior. Abre una terminal en la carpeta raíz.
+Windows: py generar.py
+Linux:   python3 generar.py
+Después abre o recarga web/index.html. Si falla una referencia o falta
+una imagen, el generador se detiene antes de reemplazar la web anterior.
+
+4. CONFIGURAR GITHUB PAGES (cuando decidáis publicarla)
+-----------------------------------------------------
+a) Crea un repositorio nuevo en GitHub con rama main. Para GitHub Free
+   y Pages, debe ser público. Revisa antes si queréis hacer públicas
+   las imágenes, textos, PDF, nombres y los datos del repositorio.
+   No subas claves, contraseñas ni información que deba ser privada.
+b) Sube los archivos de esta carpeta raíz (no una carpeta envolvente).
+   Incluye también los archivos ocultos .pages.yml, .github/ y .gitignore.
+   No es necesario subir web/: se recompila en GitHub y .gitignore la excluye.
+c) Ve a Settings > Pages > Build and deployment > Source: GitHub Actions.
+d) Ve a Actions > "Publicar Carrefour Hypermotion", ejecútalo mediante
+   Run workflow si no ha arrancado. Si va bien, Settings > Pages mostrará
+   la dirección de la web. El despliegue ocurre tras cada cambio en main.
+   Si GitHub solicita aprobar el entorno de publicación, revisa la
+   configuración de github-pages para que las actualizaciones funcionen.
+
+5. CONECTAR EL EDITOR VISUAL
+--------------------------
+a) Abre https://pagescms.org/ y accede al editor alojado.
+b) Inicia sesión con GitHub (cuenta con permiso de escritura).
+c) Instala/autoriza la aplicación Pages CMS solo en el repositorio de
+   Hypermotion, y abre ese proyecto y la rama main.
+d) Pages CMS leerá .pages.yml y mostrará los formularios en español.
+   No hace falta crear el panel ni escribir HTML para cada noticia.
+e) Desde Collaborators del proyecto, invita exclusivamente a tu primo
+   por correo (colaborador de contenido). Debe aceptar la invitación e
+   iniciar sesión con su propia cuenta. No des acceso a los participantes.
+   Alternativamente, si ambos sois gestores técnicos, podéis usar
+   sendas cuentas de GitHub con permiso de escritura en el repositorio.
+   Un colaborador básico en Pages CMS puede editar el contenido y los
+   medios expuestos, no la configuración del sitio. El administrador
+   técnico conserva el control del código.
+f) Haz una modificación pequeña, guarda, comprueba el historial de Git
+   y el resultado de Actions. Visita la URL pública con una ventana
+   privada: se debe poder leer, pero no guardar cambios ni administrar.
+
+La web es pública si se aloja en Pages. El enlace del editor no concede
+permisos por sí solo: son las cuentas e invitaciones quienes los tienen.
+No hay una contraseña incrustada en JavaScript ni un botón público de
+edición. GitHub conserva el historial de cambios para recuperar errores.
+
+6. AÑADIR UN TÍTULO (ejemplo)
+----------------------------
+- Entra en Trofeos · campeones y pulsa Añadir título.
+- Escribe el nombre de la edición, selecciona el campeón de la lista,
+  elige competición, asigna el periodo (ej. Verano 2027), sube imagen
+  si está disponible y deja activado Contar en el resumen del club.
+- Si no tienes imagen, déjala vacía: se indicará que está pendiente.
+- Guarda UNA SOLA VEZ. El título aparecerá en Competiciones, el Palmarés
+  general y la Sala de Trofeos del equipo; su contador aumentará.
+  No hace falta volver a editar cada una de esas páginas.
+
+También puedes modificar escudos, historia, relaciones, portadas y PDF
+de Gazzetta, crear un rumor (su página HTML se crea automáticamente),
+modificar la bienvenida y actualizar el reglamento. Para cambiar el
+nombre de un equipo usa el campo nombre: no el nombre del archivo.
+Los nombres de archivo de clubes son identificadores permanentes;
+por eso el CMS no permite renombrarlos ni borrarlos desde el panel.
+
+REGLAS DE MANTENIMIENTO
+- No borres imágenes utilizadas por otros registros.
+- Si subes un PDF de Gazzetta, tiene preferencia frente a la URL externa.
+- En Gazzetta, el número de edición determina el orden (mayor, primero).
+- Para una nueva noticia, fecha visible personalizada es opcional; vacío
+  muestra la fecha automática.
+- Las competiciones existentes se eligen con un desplegable. Si se crea
+  una modalidad completamente nueva, hay que añadirla al catálogo
+  competiciones.json y a las opciones del campo competicion de .pages.yml.
+- Conservamos las discrepancias originales de Wix: hay contadores que
+  no coinciden con la sala de trofeos histórica. Los registros antiguos
+  no se han inventado ni corregido. El generador usa los ajustes
+  históricos de contenido/clubes (no visibles en el editor); los nuevos
+  títulos se contabilizan automáticamente salvo que se desactive la opción.
+- No se ha conectado todavía ningún repositorio, cuenta ni alojamiento:
+  ese será el siguiente paso. No se han probado las credenciales ni la
+  interfaz de Pages CMS en vivo; sí se ha probado la generación local.
+
+REFERENCIAS
+https://pagescms.org/docs/guides/collaborators/
+https://pagescms.org/docs/configuration/
+https://pagescms.org/pricing/
+https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site

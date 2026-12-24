@@ -1,0 +1,107 @@
+{
+  "nombre": "Atlético Chicago Me-Limpio",
+  "nombre_catalogo": "Atlético Chicago Me-Limpio",
+  "nombre_palmares": "Atlético Chicago Me-Limpio",
+  "orden": 3,
+  "escudo": "/assets/chicago.avif",
+  "color": "#941c2d",
+  "descripcion": "El equipo de Chicago es un experto en los torneos KO's, su fetiche. Tres finales de copa y cuarto clasificado en la 24/25. Clic en el Nombre para conocer a los Toros",
+  "temporadas": 3,
+  "historia": [
+    "El Atlético Chicago Me-Limpio (Chicago, EEUU) está llamado a convertirse en uno de los clubes históricos de la Carrefour Hypermotion. A pesar de tener el octavo presupuesto de liga el año pasado, bajo un DT con un nivel de visión y competitividad únicas, alcanzó tres finales de copa, ganando una de ella, y acabó cuarto. Sus aficionados, los Toros son problamente los Milwall de nuestra liga: forococheros oligofrénicos que morirían (literalmente) por su club. Jugar en el Grand Prix Stadium es una guerra no apta para cualquiera."
+  ],
+  "titulo_datos": "¿Qué debes saber de los \"Toros\" o los \"Yankees\"?",
+  "datos": [
+    {
+      "titulo": "EL LÍDER SOCIAL DE NORTEAMÉRICA",
+      "texto": "Un estudio realizado por la Universidad de Massachussets, determinó que el 58% de los aficionados estadounidenses al fútbol son del Atlético Chicago. Mueve masas."
+    },
+    {
+      "titulo": "LOS COJONES DE TORO",
+      "texto": "Es un club competidor como probablemente muy pocos. En cinco copas participadas, son 5 semifinales y 3 finales disputadas. No hacen prisioneros a nadie."
+    },
+    {
+      "titulo": "MIGUEL JORDÁN, DE QUILATES",
+      "texto": "El DT del club taurino es un personaje famoso dentro del mundo deportivo. Sus constantes fumadas mentales, que terminan casi siempre en aciertos deportivos, le han dado un lugar especial en la idiosimncrasia popular."
+    },
+    {
+      "titulo": "ESTRECHA RELACIÓN CON EL BASKET",
+      "texto": "El club tiene una estrecha relación con los Chicago Bulls, franquicia de la NBA estadounidense. Es así, que el toro está muy presente en ambas entidades y no son pocas las noches de Illinois donde Miguel y Denis Rodman han dejado anécdotas nocturnas."
+    }
+  ],
+  "fuente": "https://jesustorcal8.wixsite.com/carrefourhypermotion/copia-de-real-zespri-f-c",
+  "relaciones": [
+    {
+      "tipo": "rival",
+      "equipo": "contenido/clubes/tepetl-tlatoani.json",
+      "descripcion": "Rivalidad de la antigua Liga de Norteamérica."
+    }
+  ],
+  "contadores_historicos": [
+    {
+      "nombre": "TAÇAS HYPERMOTION",
+      "competiciones": [
+        "taca-da-carrefour"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "SUPERCOPAS HYPERMOTION",
+      "competiciones": [
+        "supercopa-prica",
+        "melhor-tacador-supercopa-melhor-tacador"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CONFERENCE PRICA",
+      "competiciones": [
+        "conference-prica"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CHAMPIONS PRICA",
+      "competiciones": [
+        "champions-league-prica"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "COPA CON-NORTE",
+      "competiciones": [
+        "copa-norte"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "COPA CON-SUR",
+      "competiciones": [
+        "copa-sur"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "LIGA NORTE",
+      "competiciones": [
+        "liga-conferencia-norte"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "LIGA SUR",
+      "competiciones": [
+        "liga-conferencia-sur"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CAMPEÓN REGULAR",
+      "competiciones": [
+        "carrefour-hypermotion"
+      ],
+      "anteriores": 0
+    }
+  ],
+  "notas_trofeos": []
+}

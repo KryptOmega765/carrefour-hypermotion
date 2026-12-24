@@ -1,0 +1,15 @@
+{
+  "titulo": "IV INTERNACIONAL PRICA",
+  "club": "contenido/clubes/piratas-del-estrecho.json",
+  "competicion": "internacional-prica",
+  "periodo": "Temporada 24/25",
+  "imagen": "/assets/trofeos/iv-internacional-prica.avif",
+  "alt_imagen": "Trofeo IV INTERNACIONAL PRICA",
+  "nota_imagen": "",
+  "orden_competicion": 4,
+  "contabilizar": false,
+  "orden_palmares": 16,
+  "nota_palmares": "",
+  "orden_club": 4,
+  "nota_ficha": ""
+}

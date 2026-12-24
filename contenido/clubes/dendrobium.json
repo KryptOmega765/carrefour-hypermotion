@@ -1,0 +1,127 @@
+{
+  "nombre": "Dendrobium F.C.",
+  "nombre_catalogo": "Dendrobium F.C.",
+  "nombre_palmares": "Dendrobium F.C.",
+  "orden": 16,
+  "escudo": "/assets/dendrobium.avif",
+  "color": "#e714bf",
+  "descripcion": "Los melillenses son el club con más junte de raíces de todo el panorama Hypermotion: filipinas, africanas, algecireñas... Y ese crisol de historias, nace la flor rosada que da forma a un club fundador de la C. Hypermotion. Clic en el Nombre para saber más de los Filipinos",
+  "temporadas": 2,
+  "historia": [
+    "El Dendrobium F.C. es uno de los clubes fundadores de la C. Hypermotion. El equipo tiene su origen en dos puntos: Melilla (España), donde tiene una afición muy fiel así como en ciudades cercanas rifeñas y donde está su estadio, y Manila (Filipinas) de donde son los dueños y familia fundadora (la familia Aquino-Sy) que mantienen un vínculo muy fuerte con la ciudad a nivel familiar y sentimental."
+  ],
+  "titulo_datos": "¿Qué debes saber de los \"Filipinos\" o los \"Floridos\"?",
+  "datos": [
+    {
+      "titulo": "RAÍCES ASIÁTICAS HYPERMOTION",
+      "texto": "La esencia filipina se observa desde la bandera al alza en el Melillero, estadio del club, hasta en las segundas equipaciones (azul, roja y blanca)."
+    },
+    {
+      "titulo": "EQUIPO ESPAÑOL Y AFRICANO, AMBAS COSAS COMPATIBLES",
+      "texto": "El equipo es el entandarte del fútbol africano español: canarios y ceutíes, a falta de equipos en la C. Hypermotion, están empezando a masificar sus peñas del equipo rosado."
+    },
+    {
+      "titulo": "LA RIVALIDAD CON PIRATAS DEL ESTRECHO. DESDE INMEMORIALES",
+      "texto": "Los dos clubes fueron algunos de los pioneros de la antigua liga regional conocida como La Liga del Estrecho y Alborán entre los años 1910 y 1930. Otros equipos como el Anfa Wydad, El Puerto y Real Zespri pertencieron a esta liga antiquísima. Ambos clubes, Piratas y Dendrobium, acumulan 5 títulos ligueros en sus vitrinas, siendo los máximos ganadores del torneo."
+    },
+    {
+      "titulo": "¿POR QUÉ DENDROBIUM?",
+      "texto": "Cuando la familia Aquino-Sy zarpó desde Manila a Melilla buscando salvar el negocio familiar pujante pesquero de la rama española, un joven Cristiano Aquino-Sy (después fundador del club) se llevó consigo, de recuerdo, una maceta del dendrobium, planta endémica de la zona de Filipinas y alrededores."
+    }
+  ],
+  "fuente": "https://jesustorcal8.wixsite.com/carrefourhypermotion/copia-de-sharoni-esteponense-1",
+  "relaciones": [
+    {
+      "tipo": "rival",
+      "equipo": "contenido/clubes/piratas-del-estrecho.json",
+      "descripcion": "Rivalidad histórica de la Liga del Estrecho y Alborán."
+    },
+    {
+      "tipo": "vinculo",
+      "equipo": "contenido/clubes/piratas-del-estrecho.json",
+      "descripcion": "Historia compartida en la antigua Liga del Estrecho y Alborán."
+    },
+    {
+      "tipo": "vinculo",
+      "equipo": "contenido/clubes/anfa-wydad.json",
+      "descripcion": "Historia compartida en la antigua Liga del Estrecho y Alborán."
+    },
+    {
+      "tipo": "vinculo",
+      "equipo": "contenido/clubes/el-puerto.json",
+      "descripcion": "Historia compartida en la antigua Liga del Estrecho y Alborán."
+    },
+    {
+      "tipo": "vinculo",
+      "equipo": "contenido/clubes/real-zespri.json",
+      "descripcion": "Historia compartida en la antigua Liga del Estrecho y Alborán."
+    }
+  ],
+  "contadores_historicos": [
+    {
+      "nombre": "TAÇAS HYPERMOTION",
+      "competiciones": [
+        "taca-da-carrefour"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "SUPERCOPAS HYPERMOTION",
+      "competiciones": [
+        "supercopa-prica",
+        "melhor-tacador-supercopa-melhor-tacador"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CONFERENCE PRICA",
+      "competiciones": [
+        "conference-prica"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CHAMPIONS PRICA",
+      "competiciones": [
+        "champions-league-prica"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "COPA CON-NORTE",
+      "competiciones": [
+        "copa-norte"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "COPA CON-SUR",
+      "competiciones": [
+        "copa-sur"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "LIGA NORTE",
+      "competiciones": [
+        "liga-conferencia-norte"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "LIGA SUR",
+      "competiciones": [
+        "liga-conferencia-sur"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CAMPEÓN REGULAR",
+      "competiciones": [
+        "carrefour-hypermotion"
+      ],
+      "anteriores": 0
+    }
+  ],
+  "notas_trofeos": []
+}

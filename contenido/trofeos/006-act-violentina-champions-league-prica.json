@@ -1,0 +1,15 @@
+{
+  "titulo": "CHAMPIONS LEAGUE PRICA",
+  "club": "contenido/clubes/act-violentina.json",
+  "competicion": "champions-league-prica",
+  "periodo": "2026",
+  "imagen": "/assets/trofeos/champions-league-prica.avif",
+  "alt_imagen": "Trofeo CHAMPIONS LEAGUE PRICA",
+  "nota_imagen": "",
+  "orden_competicion": 1,
+  "contabilizar": true,
+  "orden_palmares": 6,
+  "nota_palmares": "",
+  "orden_club": 9,
+  "nota_ficha": ""
+}

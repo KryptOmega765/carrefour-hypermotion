@@ -1,0 +1,13 @@
+COMPROBACIONES 0.9
+=================
+- Generación de 24 HTML, 16 clubes, 39 títulos, 3 ediciones y 1 artículo.
+- Imagen y documentos locales: enlaces y fragmentos HTML verificados.
+- Comparación con 0.8: mismos contadores y trofeos en los 16 clubes,
+  mismo orden de las salas y del catálogo de competiciones.
+- Prueba en copia temporal: añadir equipo, títulos, artículo y edición
+  creó las páginas y registros; Real Turtle incrementó su contador de
+  Copa Sur de 0 a 1 y el nuevo título apareció en sus tres destinos.
+- Prueba de referencia inválida: la salida anterior quedó intacta.
+- Los datos de prueba NO se incluyen en la versión entregada.
+- Pendiente: prueba de inicio de sesión, formulario real de Pages CMS,
+  subida por dicho panel y publicación automática en el repositorio real.

@@ -1,0 +1,127 @@
+{
+  "nombre": "Anfa Wydad A.C.",
+  "nombre_catalogo": "Anfa Wydad A.C.",
+  "nombre_palmares": "Anfa Wydad A.C.",
+  "orden": 10,
+  "escudo": "/assets/anfa.avif",
+  "color": "#203115",
+  "descripcion": "El equipo marroquí vuelve a repetir un año más en la Carrefour Hypermotion, manejando un palmarés envidiable: dos copas y una final entrando a mitad de temporada 24/25. Clic en el Nombre para saber más sobre los Amazigh",
+  "temporadas": 2,
+  "historia": [
+    "El Anfa Wydad A.C. es el equipo de Casablanca por antonomasia. Nació como símbolo de lucha frente a la ocupación francesa en el siglo XX de Marruecos. Su nombre procede de Anfa, el primer nombre en bereber de la ciudad de Casablanca, y Wydad, que significa amor profundo o sincero en árabe, buscando siempre ese carácter de lucha desde la fe, y no la agresióin. Su paso la temporada 24/25 por la Carrefour Hypermotion fue espectacular, y pretende revalidarlo de nuevo."
+  ],
+  "titulo_datos": "¿Qué debes saber de los \"Creyentes\" o los \"Amazigh\"?",
+  "datos": [
+    {
+      "titulo": "GANÓ UNA COPA A PESAR DE ENTRAR TARDE",
+      "texto": "Mientras hay clubes que no ganaromn ningun trofeo durante toda la Temproada, jugándola de largo, el Anfa fue llegar y besar el santo: Una Copa y una final de Supercopa"
+    },
+    {
+      "titulo": "99% DE FÉ, 1% DEL RESTO",
+      "texto": "La frase escrita en árabe tradicional en su escudo remite a la Shura (2:190), la cual habla que Dios ayuda solo a los que se defienden, no trasgeden. Símbolo de su lucha e identidad."
+    },
+    {
+      "titulo": "EQUIPO SIEMPRE ASCENDENTE",
+      "texto": "Su paso por la Liga Carrefour Hypermotion es parte de su historia propia como club: no suele empezar bien su andadura al principio de temporada, pero la acaba en todo lo alto."
+    },
+    {
+      "titulo": "CELEBRACIONES CURIOSAS",
+      "texto": "Sus celebraciones lo hacen alrededor de la Torre del Reloj de Casablanca, pero este año está en reformas de cara al Mundial 2030; veremos la nueva localización si ganan algo."
+    }
+  ],
+  "fuente": "https://jesustorcal8.wixsite.com/carrefourhypermotion/copia-de-el-puerto-f-c",
+  "relaciones": [
+    {
+      "tipo": "rival",
+      "equipo": "contenido/clubes/real-hispalis.json",
+      "descripcion": "Enemistad histórica por la denuncia de 2005."
+    },
+    {
+      "tipo": "vinculo",
+      "equipo": "contenido/clubes/dendrobium.json",
+      "descripcion": "Historia compartida en la antigua Liga del Estrecho y Alborán."
+    }
+  ],
+  "contadores_historicos": [
+    {
+      "nombre": "CAMPEÓN REGULAR",
+      "competiciones": [
+        "carrefour-hypermotion"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "TAÇAS HYPERMOTION",
+      "competiciones": [
+        "taca-da-carrefour"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "LIGAS CONFERENCIA",
+      "competiciones": [
+        "liga-conferencia-norte",
+        "liga-conferencia-sur"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "COPAS DE LIGA",
+      "competiciones": [
+        "copa-norte",
+        "copa-sur"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CHAMPIONS PRICA",
+      "competiciones": [
+        "champions-league-prica"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CONFERENCE PRICA",
+      "competiciones": [
+        "conference-prica"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "RECOPA",
+      "competiciones": [
+        "recopa-hipersol"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "SUPERCOPA TAÇA",
+      "competiciones": [
+        "melhor-tacador-supercopa-melhor-tacador"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "SUPERCOPA PRICA",
+      "competiciones": [
+        "supercopa-prica"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "INTERTOTO MARKET",
+      "competiciones": [
+        "intertoto-market"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "TROFEO MARE NOSTRUM",
+      "competiciones": [
+        "trofeo-mare-nostrum"
+      ],
+      "anteriores": 0
+    }
+  ],
+  "notas_trofeos": []
+}

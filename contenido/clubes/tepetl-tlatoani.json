@@ -1,0 +1,137 @@
+{
+  "nombre": "TeTé F.C.",
+  "nombre_catalogo": "Tepetl Tlatoani FC (TeTé FC)",
+  "nombre_palmares": "TeTé F.C.",
+  "orden": 11,
+  "escudo": "/assets/tete.avif",
+  "color": "#182a3f",
+  "descripcion": "Los de Nueva León (México) son una franquicia de la Gran Liga Americana, la misma de la que provenía el Atlético Chicago. Su masa social es importante y muy fanática. Clic en el Nombre para saber más sobre Los Leones",
+  "temporadas": 2,
+  "historia": [
+    "El Tepetl Tlatoani F.C. (Monterrey, 1967) conocido popularmente como Teté F.C. por el pueblo mexicano, es un club que ha pasado sin pena ni gloria por el fútbol mexicano hasta sus últimos años. En los últimos 20, se hizo con 12 Ligas MX, 5 Champions Concacaf y una serie de premios diversos. Tras su entrada en la Liga de Norte América hace 5 años, se quedó sin título durante dos ocasiones (22/23 y 23/24) en manos del que hoy es uno de sus rivales en la Carrefour Hypermotion: el Atlético Chicago"
+  ],
+  "titulo_datos": "¿Qué debes saber de los \"Rayados\" o los \"Aztecas\"?",
+  "datos": [
+    {
+      "titulo": "ORGULLO MEXICANO",
+      "texto": "Su nombre significa \"Monte del Rey\" en nahuatl, una de las lenguas más vivas de las más de 100 de México. Es sin duda un símbolo del pueblo norteamericano."
+    },
+    {
+      "titulo": "EL LEÓN DE NEMEA",
+      "texto": "Este felino en su escudo es por dos razones en particular: la primera, que es típica normativa dentro de la extinta Liga de Norteamérica. Y sobre todo, porque representa al Estado de Nueva León, donde está Monterrey."
+    },
+    {
+      "titulo": "PRESIDENCIALIDAD ROTA",
+      "texto": "Los Fernández-Arteaga están creando el Cisma del Norte en el fútbol mexicano: la compra del Teté por fondos extranjeros ha llevado a la masa social más endémica a desligarse y conseguir una plaza en la C. Hypermotion con otra entidad. Momentos duros para el club."
+    },
+    {
+      "titulo": "¿POR QUÉ TETÉ?",
+      "texto": "Esta especie de acrónimo convertido en apodo para el club viene buscando la internacionalización del club, pero sobre todo, porque fue el nombre que ciertos grupos criollos le dieron al club ante su nula capacidad de pronunciar el nombre en nahualt."
+    }
+  ],
+  "fuente": "https://jesustorcal8.wixsite.com/carrefourhypermotion/copia-de-borussia-montapanchas",
+  "relaciones": [
+    {
+      "tipo": "rival",
+      "equipo": "contenido/clubes/atletico-chicago.json",
+      "descripcion": "Rivalidad de la antigua Liga de Norteamérica."
+    },
+    {
+      "tipo": "rival",
+      "equipo": "contenido/clubes/linares.json",
+      "descripcion": "Rivalidad descrita en la ficha del Linares."
+    },
+    {
+      "tipo": "rival",
+      "equipo": "contenido/clubes/rayados.json",
+      "descripcion": "Cisma del Norte y disputa por el nombre Rayados."
+    },
+    {
+      "tipo": "vinculo",
+      "equipo": "contenido/clubes/rayados.json",
+      "descripcion": "Origen común: la franquicia de Monterrey, su afición y sus símbolos."
+    }
+  ],
+  "contadores_historicos": [
+    {
+      "nombre": "CAMPEÓN REGULAR",
+      "competiciones": [
+        "carrefour-hypermotion"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "TAÇAS HYPERMOTION",
+      "competiciones": [
+        "taca-da-carrefour"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "LIGAS CONFERENCIA",
+      "competiciones": [
+        "liga-conferencia-norte",
+        "liga-conferencia-sur"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "COPAS DE LIGA",
+      "competiciones": [
+        "copa-norte",
+        "copa-sur"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CHAMPIONS PRICA",
+      "competiciones": [
+        "champions-league-prica"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CONFERENCE PRICA",
+      "competiciones": [
+        "conference-prica"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "RECOPA",
+      "competiciones": [
+        "recopa-hipersol"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "SUPERCOPA TAÇA",
+      "competiciones": [
+        "melhor-tacador-supercopa-melhor-tacador"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "SUPERCOPA PRICA",
+      "competiciones": [
+        "supercopa-prica"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "INTERTOTO MARKET",
+      "competiciones": [
+        "intertoto-market"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "TROFEO IBEROAMERICANO",
+      "competiciones": [
+        "trofeo-iberoamericano"
+      ],
+      "anteriores": 0
+    }
+  ],
+  "notas_trofeos": []
+}

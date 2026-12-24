@@ -1,0 +1,15 @@
+{
+  "titulo": "INTERTOTO MARKET",
+  "club": "contenido/clubes/italian-stallion.json",
+  "competicion": "intertoto-market",
+  "periodo": "Temporada 25/26",
+  "imagen": "/assets/trofeos/intertoto-market.avif",
+  "alt_imagen": "Trofeo INTERTOTO MARKET",
+  "nota_imagen": "",
+  "orden_competicion": 1,
+  "contabilizar": true,
+  "orden_palmares": 39,
+  "nota_palmares": "",
+  "orden_club": 1,
+  "nota_ficha": ""
+}

@@ -1,0 +1,58 @@
+{
+  "titulo": "Reglamento",
+  "introduccion": "Consulta el Código de Normas Oficial de la F.N.F. Balompédica Hypermotion.",
+  "titulo_documento": "Código de Normas",
+  "portada": "/assets/documentos/codigo-de-normas-portada.png",
+  "pdf": "/assets/documentos/codigo-de-normas.pdf",
+  "paginas": 24,
+  "bloques": [
+    {
+      "numero": "I",
+      "titulo": "Reglas Generales del Juego",
+      "pagina_pdf": 2,
+      "pagina_impresa": 1
+    },
+    {
+      "numero": "II",
+      "titulo": "Participantes",
+      "pagina_pdf": 8,
+      "pagina_impresa": 7
+    },
+    {
+      "numero": "III",
+      "titulo": "Alineaciones",
+      "pagina_pdf": 10,
+      "pagina_impresa": 9
+    },
+    {
+      "numero": "IV",
+      "titulo": "Mercado",
+      "pagina_pdf": 12,
+      "pagina_impresa": 11
+    },
+    {
+      "numero": "V",
+      "titulo": "Compras y Ventas",
+      "pagina_pdf": 13,
+      "pagina_impresa": 12
+    },
+    {
+      "numero": "VI",
+      "titulo": "Cláusulas",
+      "pagina_pdf": 14,
+      "pagina_impresa": 13
+    },
+    {
+      "numero": "VII",
+      "titulo": "Primas",
+      "pagina_pdf": 16,
+      "pagina_impresa": 15
+    },
+    {
+      "numero": "VIII",
+      "titulo": "Torneos",
+      "pagina_pdf": 21,
+      "pagina_impresa": 20
+    }
+  ]
+}

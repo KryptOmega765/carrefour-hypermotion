@@ -1,0 +1,122 @@
+{
+  "nombre": "Itallian Stallion F.C.",
+  "nombre_catalogo": "Itallian Stallion F.C.",
+  "nombre_palmares": "Itallian Stallion F.C.",
+  "orden": 14,
+  "escudo": "/assets/stallion.avif",
+  "color": "#c1183c",
+  "descripcion": "Los de Piamonte son los rivales más acérrimos de la Violentina. Fundados bajo el mismo concepto del Calcio Fiorentino, han ostentado el lema del respeto, el honor y las ostias como panes como forma de precepto deportivo. Clic en el Nombre para saber más de los Rossoneri",
+  "temporadas": 2,
+  "historia": [
+    "La Asociazzione Itallian Stallion FC nace en 1999 de una peña del AC Milán situatada en Pavía (Piamonte). Sus mitos fundacionales son el Calcio Fiorentino y Rocky Balboa, ambos conceptos los cuáles encarnan \"el espíritu deportivo de unas buenas ostias\", como reza el lema de sus bufandas. Este concepto del mundo de la lucha hizo que rápidamente generará una rivalidad en Italia con la Violentina conocida por el mundo calcio como \"El Clásico de las Caricias\", en un tono sarcástico."
+  ],
+  "titulo_datos": "¿Qué debes saber de los \"Rossoneri\" o los \"Marcianos\"?",
+  "datos": [
+    {
+      "titulo": "SIGUEN MANTENIENDO SU LEGADO",
+      "texto": "A pesar de que actualmente prevalece su sección balompédica como la única profesional, existe una sección dedicada aún al Calcio Fiorentino. Además de una sección de petanca."
+    },
+    {
+      "titulo": "SU ESTADIO ES UNA OLLA A PRESIÓN",
+      "texto": "La Pentola Gladiatora es el estadio más pequeño de la Carrefour Hypermotion: 100 metros de largo y 65 de ancho. Se siente como jugar en un potrero."
+    },
+    {
+      "titulo": "ANCORA LA MUSICA...",
+      "texto": "Para jugar en la AIS debes ser dos cosas, sin duda alguna: o un virtuoso del balón (De Jong, Pablo Torre) o un \"partepiernas\" (Giuliano, Yangel). No hay medias tintas."
+    },
+    {
+      "titulo": "RIVALIDAD DEPORTIVA",
+      "texto": "El equipo es uno de los grandes captadores de talento de la Liga: potencia todo lo que compra. Eso le ha hecho enemistarse con su rival de origen italiano, el Violentina, un club más bien de fichar a tocateja."
+    }
+  ],
+  "fuente": "https://jesustorcal8.wixsite.com/carrefourhypermotion/copia-de-m%C3%ADnamo-de-ja%C3%A9n",
+  "relaciones": [
+    {
+      "tipo": "rival",
+      "equipo": "contenido/clubes/act-violentina.json",
+      "descripcion": "El Clásico de las Caricias; rivalidad deportiva italiana."
+    }
+  ],
+  "contadores_historicos": [
+    {
+      "nombre": "CAMPEÓN REGULAR",
+      "competiciones": [
+        "carrefour-hypermotion"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "TAÇAS HYPERMPOTION",
+      "competiciones": [
+        "taca-da-carrefour"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "LIGAS CONFERENCIA",
+      "competiciones": [
+        "liga-conferencia-norte",
+        "liga-conferencia-sur"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "COPAS DE LIGA",
+      "competiciones": [
+        "copa-norte",
+        "copa-sur"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CHAMPIONS PRICA",
+      "competiciones": [
+        "champions-league-prica"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CONFERENCE PRICA",
+      "competiciones": [
+        "conference-prica"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "RECOPA",
+      "competiciones": [
+        "recopa-hipersol"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "SUPERCOPA TAÇA",
+      "competiciones": [
+        "melhor-tacador-supercopa-melhor-tacador"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "SUPERCOPA PRICA",
+      "competiciones": [
+        "supercopa-prica"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "INTERTOTO MARKET",
+      "competiciones": [
+        "intertoto-market"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "TROFEO MARE NOSTRUM",
+      "competiciones": [
+        "trofeo-mare-nostrum"
+      ],
+      "anteriores": 0
+    }
+  ],
+  "notas_trofeos": []
+}

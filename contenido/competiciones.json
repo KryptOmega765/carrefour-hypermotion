@@ -1,0 +1,104 @@
+[
+  {
+    "id": "carrefour-hypermotion",
+    "nombre": "Liga Regular",
+    "tipo": "Liga",
+    "orden": 1
+  },
+  {
+    "id": "liga-conferencia-norte",
+    "nombre": "Liga Conferencia Norte",
+    "tipo": "Liga",
+    "orden": 2
+  },
+  {
+    "id": "liga-conferencia-sur",
+    "nombre": "Liga Conferencia Sur",
+    "tipo": "Liga",
+    "orden": 3
+  },
+  {
+    "id": "copa-norte",
+    "nombre": "Copa Norte",
+    "tipo": "Copa",
+    "orden": 4
+  },
+  {
+    "id": "copa-sur",
+    "nombre": "Copa Sur",
+    "tipo": "Copa",
+    "orden": 5
+  },
+  {
+    "id": "taca-da-carrefour",
+    "nombre": "Taça da Carrefour",
+    "tipo": "Copa",
+    "orden": 6
+  },
+  {
+    "id": "internacional-prica",
+    "nombre": "Internacional PRICA",
+    "tipo": "Internacional",
+    "orden": 7
+  },
+  {
+    "id": "champions-league-prica",
+    "nombre": "Champions League PRICA",
+    "tipo": "Internacional",
+    "orden": 8
+  },
+  {
+    "id": "conference-prica",
+    "nombre": "Conference League PRICA",
+    "tipo": "Internacional",
+    "orden": 9
+  },
+  {
+    "id": "supercopa-prica",
+    "nombre": "Supercopa PRICA",
+    "tipo": "Supercopa",
+    "orden": 10
+  },
+  {
+    "id": "melhor-tacador-supercopa-melhor-tacador",
+    "nombre": "Supercopa Melhor Taçador",
+    "tipo": "Supercopa",
+    "orden": 11
+  },
+  {
+    "id": "copa-caparros",
+    "nombre": "Copa Caparrós",
+    "tipo": "Copa",
+    "orden": 12
+  },
+  {
+    "id": "copa-tropicalisima",
+    "nombre": "Copa Tropicalísima",
+    "tipo": "Copa",
+    "orden": 13
+  },
+  {
+    "id": "trofeo-mare-nostrum",
+    "nombre": "Trofeo Mare Nostrum",
+    "tipo": "Trofeo amateur",
+    "orden": 14
+  },
+  {
+    "id": "trofeo-iberoamericano",
+    "nombre": "Trofeo Iberoamericano",
+    "tipo": "Trofeo amateur",
+    "orden": 15
+  },
+  {
+    "id": "recopa-hipersol",
+    "nombre": "Recopa Hipersol",
+    "tipo": "Recopa",
+    "orden": 16
+  },
+  {
+    "id": "intertoto-market",
+    "nombre": "Intertoto Market",
+    "tipo": "Trofeo",
+    "orden": 17
+  }
+]

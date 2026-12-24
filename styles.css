@@ -1,0 +1,1372 @@
+/* ==========================================================
+   CARREFOUR HYPERMOTION — versión 0.9
+   Hoja de estilos común para todos los archivos HTML.
+   ========================================================== */
+
+/* 1. Colores y estilos generales */
+:root {
+    /* Paleta inspirada en los colores de Carrefour. */
+    --azul: #0055a5;
+    --azul-oscuro: #00336b;
+    --azul-claro: #e7f0fb;
+    --rojo: #e22632;
+    --rojo-oscuro: #ba1827;
+    --fondo: #63849c; /* Color de la muestra de Dani. */
+    --superficie: #edf2f5;
+    --superficie-alterna: #e2ebf1;
+    --blanco: #ffffff;
+    --texto: #1b2f48;
+    --texto-secundario: #475b70;
+    --borde: #d9e3ed;
+    --sombra: 0 5px 16px rgba(0, 51, 107, 0.09);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-padding-top: 186px;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--fondo);
+    color: var(--texto);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+main {
+    flex: 1;
+}
+
+h1, h2, h3, p {
+    margin: 0;
+}
+
+h1, h2, h3 {
+    line-height: 1.2;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+a:focus-visible {
+    outline: 3px solid var(--rojo);
+    outline-offset: 4px;
+}
+
+.contenedor {
+    width: calc(100% - 48px);
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+/* 2. Cabecera y menú sticky */
+.cabecera {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    box-shadow: 0 3px 10px rgba(16, 43, 60, 0.12);
+}
+
+/* Al crear el banner definitivo, sustituiremos la imagen de este bloque.
+   La franja ya tiene su propio espacio y no necesita texto adicional. */
+.banner-liga {
+    height: 118px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--blanco);
+    padding: 9px 24px;
+    border-top: 5px solid var(--rojo);
+}
+
+.banner-liga img {
+    height: 94px;
+    width: auto;
+    object-fit: contain;
+}
+
+.menu-principal {
+    background-color: var(--azul);
+    color: var(--blanco);
+}
+
+.menu-principal ul {
+    list-style: none;
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0;
+    margin: 0 auto;
+    padding: 0 12px;
+    max-width: 1250px;
+}
+
+.menu-principal a {
+    display: block;
+    text-align: center;
+    white-space: nowrap;
+    padding: 15px 19px 12px;
+    font-size: 0.87rem;
+    font-weight: bold;
+    border-bottom: 3px solid transparent;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.menu-principal a:hover {
+    background-color: #064785;
+    color: var(--azul-claro);
+}
+
+.menu-principal a.activo {
+    color: var(--blanco);
+    border-bottom-color: var(--rojo);
+    background-color: var(--azul-oscuro);
+}
+
+/* 3. Inicio: presentación y tres recuadros de navegación */
+.inicio {
+    padding-top: 31px;
+    padding-bottom: 42px;
+}
+
+.presentacion-liga {
+    max-width: 960px;
+    margin: 0 auto 36px;
+    text-align: center;
+}
+
+.presentacion-liga h1 {
+    color: var(--azul-oscuro);
+    font-family: Impact, "Arial Narrow", "Arial Black", Arial, sans-serif;
+    font-size: clamp(2.2rem, 4.1vw, 3.25rem);
+    font-weight: 900;
+    letter-spacing: 0.025em;
+    line-height: 1.08;
+    margin-bottom: 17px;
+}
+
+.presentacion-subtitulo {
+    color: var(--azul-oscuro);
+    font-size: 1.3rem;
+    font-weight: 800;
+    margin: 0 0 21px;
+}
+
+.presentacion-liga p {
+    color: var(--texto);
+    max-width: 880px;
+    font-size: 1.14rem;
+    line-height: 1.75;
+    text-align: left;
+    margin: 0 auto 23px;
+}
+
+.accesos-inicio {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.acceso {
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    min-height: 386px;
+    background-color: var(--superficie);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    box-shadow: var(--sombra);
+    transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+}
+
+.acceso:hover, .edicion:hover, .edicion:focus-within {
+    border-color: var(--azul);
+    box-shadow: 0 10px 24px rgba(20, 42, 48, 0.12);
+    transform: translateY(-4px);
+}
+
+.acceso-imagen {
+    /* El acceso completo crece aproximadamente un 35% respecto a 0.2.
+       La mayor parte del aumento de altura se dedica a la fotografía. */
+    height: 250px;
+    overflow: hidden;
+    border-bottom: 1px solid var(--borde);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.imagen-gazzetta {
+    background-color: #e5e3de;
+}
+
+.imagen-rumores {
+    background-color: #31261c;
+}
+
+.imagen-equipos {
+    background-color: #00488a;
+}
+
+/* Conservamos las fotografías completas sin deformarlas ni cortar el título. */
+.acceso-imagen > img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+}
+
+.acceso-texto {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex: 1;
+    padding: 22px 23px 21px;
+}
+
+.acceso-texto h2 {
+    color: var(--azul);
+    font-size: clamp(1.12rem, 2vw, 1.4rem);
+    letter-spacing: -0.025em;
+    margin-bottom: 6px;
+}
+
+.acceso-texto p {
+    color: var(--texto-secundario);
+    font-size: 0.9rem;
+    margin-bottom: 17px;
+}
+
+.acceso-enlace {
+    display: flex;
+    gap: 10px;
+    color: var(--rojo-oscuro);
+    font-size: 0.87rem;
+    font-weight: bold;
+    margin-top: auto;
+}
+
+/* 4. Páginas interiores: encabezados, enlaces y tarjetas */
+.pagina-interior {
+    padding-top: 29px;
+    padding-bottom: 40px;
+}
+
+.titulo-pagina {
+    margin-bottom: 25px;
+}
+
+.titulo-pagina h1, .cabecera-club h1, .articulo h1 {
+    font-size: clamp(2rem, 4vw, 3.25rem);
+    letter-spacing: -0.035em;
+    color: var(--azul-oscuro);
+}
+
+.titulo-pagina > p:last-child {
+    color: var(--texto-secundario);
+    margin-top: 10px;
+    max-width: 800px;
+}
+
+.subtitulo {
+    font-size: 0.76rem;
+    font-weight: bold;
+    color: var(--azul);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 6px;
+}
+
+.tarjeta {
+    background-color: var(--superficie);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--sombra);
+}
+
+.tarjeta-contenido, .panel {
+    padding: 22px;
+}
+
+.tarjeta-contenido h2, .panel h2 {
+    font-size: 1.38rem;
+    color: var(--azul);
+    margin-bottom: 10px;
+}
+
+.tarjeta-contenido p:not(.subtitulo), .panel p {
+    color: var(--texto-secundario);
+    margin-bottom: 15px;
+}
+
+.panel h3 {
+    font-size: 1.1rem;
+    color: var(--azul);
+    margin: 18px 0 8px;
+}
+
+.boton {
+    display: inline-block;
+    background-color: var(--azul);
+    color: var(--blanco);
+    border-radius: 7px;
+    padding: 10px 15px;
+    font-size: 0.86rem;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.boton:hover {
+    background-color: var(--azul);
+}
+
+.enlace-texto, .volver {
+    display: inline-block;
+    color: var(--azul);
+    font-weight: bold;
+    font-size: 0.88rem;
+}
+
+.enlace-texto:hover, .volver:hover {
+    text-decoration: underline;
+}
+
+.volver {
+    margin-bottom: 17px;
+}
+
+.nota {
+    padding: 11px 15px;
+    margin: 20px 0 0;
+    border-left: 3px solid #bca465;
+    border-radius: 4px;
+    background-color: #faf6ea;
+    color: #675739;
+    font-size: 0.87rem;
+}
+
+.rejilla-ediciones, .rejilla-competiciones {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+/* 5. Gazzetta y noticias */
+.edicion {
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+}
+
+.edicion > img {
+    width: 100%;
+    height: 250px;
+    background-color: #eceee8;
+    object-fit: contain;
+}
+
+.edicion .tarjeta-contenido {
+    flex: 1;
+}
+
+.rejilla-noticias {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.noticia > img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    object-position: center 35%;
+}
+
+.articulo {
+    max-width: 800px;
+    padding: 28px;
+    margin: 0 auto;
+}
+
+.articulo > img {
+    width: 100%;
+    max-height: 390px;
+    object-fit: cover;
+    object-position: center 35%;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.articulo p {
+    margin-bottom: 16px;
+}
+
+.articulo .meta-articulo {
+    color: var(--texto-secundario);
+    margin-top: 10px;
+    font-size: 0.85rem;
+}
+
+.articulo .entradilla {
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+/* 6. Catálogo de equipos y fichas individuales */
+/* El catálogo tiene un ancho propio; el resto de páginas conserva 1180 px. */
+.pagina-equipos {
+    max-width: 1420px;
+    width: calc(100% - 64px);
+}
+.titulo-equipos {
+    text-align: center;
+    max-width: 1000px;
+    margin: 0 auto clamp(28px, 3.2vw, 46px);
+}
+.titulo-equipos h1 {
+    font-size: clamp(2rem, 3.65vw, 3.5rem);
+    color: var(--azul-oscuro);
+}
+.titulo-equipos > p:last-child {
+    max-width: 820px;
+    margin: 13px auto 0;
+    font-size: clamp(1rem, 1.15vw, 1.13rem);
+    line-height: 1.7;
+}
+.rejilla-clubes {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(20px, 3.13vw, 60px);
+    align-items: stretch;
+}
+
+/* Imagen de proporción original 680:603, tarjeta completa enlazada. */
+.club-tarjeta {
+    --color-club: var(--azul-oscuro);
+    --texto-club: var(--blanco);
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    min-width: 0;
+    overflow: hidden;
+    padding: 0;
+    background: var(--color-club);
+    transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+}
+.club-tarjeta:hover {
+    border-color: var(--azul);
+    box-shadow: 0 10px 24px rgba(20, 42, 48, 0.24);
+    transform: translateY(-4px);
+}
+.club-tarjeta:focus-visible {
+    outline: 3px solid var(--rojo);
+    outline-offset: 4px;
+}
+.club-imagen {
+    aspect-ratio: 680 / 603;
+    width: 100%;
+    background: var(--blanco);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+.club-imagen img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.club-descripcion {
+    flex: 1;
+    color: var(--texto-club);
+    background-color: var(--color-club);
+    padding: clamp(18px, 2.2vw, 30px);
+}
+.club-descripcion h2 {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    font-size: clamp(1.3rem, 2.15vw, 1.9rem);
+    margin-bottom: 12px;
+    line-height: 1.2;
+}
+.club-descripcion p {
+    color: inherit;
+    font-size: clamp(1rem, 1.1vw, 1.08rem);
+    line-height: 1.65;
+    margin: 0;
+}
+
+/* Colores de la presentación de los clubes en Wix. En fondos claros
+   se usa texto oscuro para que los párrafos tengan contraste suficiente. */
+.club-violentina { --color-club: #342280; }
+.club-piratas { --color-club: #0e1e40; }
+.club-chicago { --color-club: #941c2d; }
+.club-nuxor { --color-club: #244692; }
+.club-zespri { --color-club: #6f9800; --texto-club: #0a111c; }
+.club-hispalis { --color-club: #56aa6e; --texto-club: #0a111c; }
+.club-linares { --color-club: #8c2315; }
+.club-borussia { --color-club: #131215; }
+.club-sharoni { --color-club: #e77c2d; --texto-club: #0a111c; }
+.club-anfa { --color-club: #203115; }
+.club-tete { --color-club: #182a3f; }
+.club-turtle { --color-club: #1e7c52; }
+.club-puerto { --color-club: #0d1e2e; }
+.club-stallion { --color-club: #c1183c; }
+.club-rayados { --color-club: #0f1727; }
+.club-dendrobium { --color-club: #e714bf; --texto-club: #0a111c; }
+
+.cabecera-club {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    padding: 25px;
+    margin-bottom: 20px;
+    background-color: var(--azul-claro);
+}
+
+.cabecera-club img {
+    width: 140px;
+    height: 140px;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+    flex-shrink: 0;
+}
+
+.cabecera-club p:not(.subtitulo) {
+    color: var(--texto-secundario);
+    margin-top: 7px;
+}
+
+.detalle-club {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+.rivales, .lista-trofeos {
+    padding: 0;
+    margin: 9px 0 17px;
+    list-style: none;
+}
+
+.rivales {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.rivales a {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 7px 10px;
+    border: 1px solid var(--borde);
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 0.8rem;
+}
+
+.rivales a:hover {
+    background-color: var(--azul-claro);
+}
+
+.rivales img {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+}
+
+.lista-trofeos li {
+    border-bottom: 1px solid var(--borde);
+    padding: 10px 0;
+    font-size: 0.9rem;
+}
+
+.lista-trofeos span {
+    display: block;
+    color: var(--texto-secundario);
+    font-size: 0.8rem;
+}
+
+/* 7. Palmarés */
+.tabla-contenedor {
+    overflow-x: auto;
+    margin-top: 20px;
+}
+
+.tabla-trofeos {
+    border-collapse: collapse;
+    width: 100%;
+    min-width: 590px;
+    text-align: left;
+    font-size: 0.9rem;
+}
+
+.tabla-trofeos th {
+    background-color: var(--azul-claro);
+    color: var(--azul);
+    padding: 13px 15px;
+}
+
+.tabla-trofeos td {
+    border-top: 1px solid var(--borde);
+    padding: 10px 15px;
+}
+
+.tabla-trofeos td a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+}
+
+.tabla-trofeos td a:hover {
+    color: var(--azul);
+    text-decoration: underline;
+}
+
+.tabla-trofeos img {
+    width: 31px;
+    height: 31px;
+    object-fit: contain;
+}
+
+/* 8. Pie de página (texto sin enlaces) */
+.pie-pagina {
+    background-color: var(--azul-oscuro);
+    color: #dce9fa;
+    padding: 27px 0 0;
+}
+
+.pie-columnas {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1fr 1fr 1fr;
+    gap: 24px;
+    padding-bottom: 23px;
+}
+
+.pie-identidad {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.pie-columnas .pie-nombre {
+    color: var(--blanco);
+    font-weight: bold;
+    font-size: 1rem;
+    line-height: 1.2;
+    margin-bottom: 4px;
+}
+
+.pie-columnas h2 {
+    color: var(--blanco);
+    font-size: 0.79rem;
+    font-weight: bold;
+    letter-spacing: 0.045em;
+    text-transform: uppercase;
+    margin-bottom: 9px;
+}
+
+.pie-columnas p {
+    font-size: 0.79rem;
+    margin: 5px 0;
+    line-height: 1.45;
+}
+
+.pie-inferior {
+    padding: 12px 0;
+    border-top: 1px solid rgba(255,255,255,0.17);
+    text-align: center;
+    color: #c0d5ed;
+    font-size: 0.73rem;
+}
+
+/* 9. Adaptación a pantallas pequeñas. Sin JavaScript. */
+@media (max-width: 1000px) {
+    .menu-principal a {
+        padding-left: 12px;
+        padding-right: 12px;
+        font-size: 0.8rem;
+    }
+
+    .pie-columnas {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 760px) {
+    .contenedor {
+        width: calc(100% - 32px);
+    }
+
+    .banner-liga {
+        height: 91px;
+        padding: 6px 16px;
+    }
+
+    .banner-liga img {
+        height: 72px;
+    }
+
+    .menu-principal ul {
+        padding: 0 6px;
+    }
+
+    .menu-principal a {
+        font-size: 0.77rem;
+        padding: 10px 10px 8px;
+    }
+
+    .accesos-inicio {
+        gap: 11px;
+    }
+
+    .acceso {
+        min-height: 0;
+    }
+
+    .acceso-imagen {
+        height: 190px;
+    }
+
+    .acceso-texto {
+        padding: 14px 12px;
+    }
+
+    .acceso-texto h2 {
+        font-size: 1.05rem;
+    }
+
+    .acceso-texto p {
+        font-size: 0.8rem;
+    }
+
+    .rejilla-ediciones, .rejilla-competiciones,
+    .rejilla-noticias {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .detalle-club {
+        grid-template-columns: 1fr;
+    }
+
+    .pie-columnas {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .pie-identidad {
+        grid-column: 1 / -1;
+        margin-bottom: 5px;
+    }
+}
+
+@media (max-width: 490px) {
+    .inicio {
+        padding-top: 24px;
+        padding-bottom: 28px;
+    }
+
+    .presentacion-liga {
+        margin-bottom: 22px;
+    }
+
+    .presentacion-liga h1 {
+        font-size: 1.82rem;
+        letter-spacing: 0;
+    }
+
+    .presentacion-subtitulo {
+        font-size: 1.12rem;
+    }
+
+    .presentacion-liga p {
+        font-size: 1.04rem;
+    }
+
+    .accesos-inicio, .rejilla-ediciones, .rejilla-competiciones,
+    .rejilla-noticias {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .acceso-imagen {
+        height: 245px;
+    }
+
+    .acceso-texto {
+        padding: 16px;
+    }
+
+    .acceso-texto h2 {
+        font-size: 1.3rem;
+    }
+
+    .acceso-texto p {
+        margin-bottom: 11px;
+        font-size: 0.88rem;
+    }
+
+    .cabecera-club {
+        padding: 15px;
+        gap: 13px;
+    }
+
+    .cabecera-club img {
+        width: 73px;
+        height: 73px;
+    }
+
+    .cabecera-club h1 {
+        font-size: 1.6rem;
+    }
+
+    .cabecera-club p:not(.subtitulo) {
+        font-size: 0.8rem;
+    }
+
+    .articulo {
+        padding: 17px;
+    }
+
+    .pie-columnas {
+        gap: 16px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        transition: none !important;
+    }
+    .edicion:hover, .edicion:focus-within {
+        transform: none;
+    }
+}
+
+/* 10. Fondo, banner adaptable y nuevas fichas (0.4). */
+html { scroll-padding-top: 195px; }
+.cabecera { box-shadow: 0 4px 16px rgba(9,44,82,.24); }
+.banner-liga {
+    height: auto;
+    background: #e2ebf1;
+    padding: 9px 16px;
+    border-top: 4px solid var(--rojo);
+}
+.banner-liga img {
+    width: min(100%, 624px);
+    height: auto;
+    max-height: 130px;
+    border-radius: 8px;
+    object-fit: contain;
+}
+.presentacion-liga, .titulo-pagina {
+    background-color: var(--superficie);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    box-shadow: var(--sombra);
+}
+.presentacion-liga { padding: clamp(22px, 4vw, 46px); }
+.presentacion-liga p:last-child { margin-bottom: 0; }
+.titulo-pagina { padding: clamp(18px, 3vw, 30px); }
+.titulo-pagina > p { color: var(--texto-secundario); margin-top: 10px; }
+.titulo-pagina .boton { margin-top: 16px; }
+.volver {
+    background: var(--superficie);
+    padding: 7px 13px;
+    border-radius: 6px;
+}
+.cabecera-club {
+    background: var(--superficie);
+    border-top: 4px solid var(--azul);
+}
+.cabecera-club .temporadas-club {
+    font-size: .88rem;
+    color: var(--azul-oscuro);
+    font-weight: bold;
+}
+.seccion-club { margin-bottom: 20px; padding: clamp(17px, 3vw, 30px); }
+.seccion-club > h2, .encabezado-vitrina h2 {
+    color: var(--azul-oscuro);
+    font-size: clamp(1.35rem, 3vw, 1.75rem);
+}
+.historia-club > p { font-size: 1.04rem; line-height: 1.75; }
+.historia-club .titulo-datos { margin-top: 25px; margin-bottom: 15px; }
+.rejilla-datos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 0 0 20px; }
+.dato-club {
+    display: flex;
+    gap: 12px;
+    background: var(--superficie-alterna);
+    border: 1px solid #c8d8e5;
+    border-radius: 8px;
+    padding: 17px;
+}
+.numero-dato { font-size: 1.35rem; color: var(--azul); line-height: 1.35; font-weight: 800; flex-shrink: 0; }
+.dato-club h3 { margin: 3px 0 8px; color: var(--azul-oscuro); font-size: 1rem; }
+.dato-club p { margin: 0; font-size: .94rem; line-height: 1.6; }
+.dato-club p + p { margin-top: 8px; }
+.relaciones-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px; }
+.grupo-relaciones {
+    padding: 12px 16px;
+    border-radius: 8px;
+    background: var(--superficie-alterna);
+    border-left: 4px solid var(--azul);
+}
+.grupo-relaciones.rival { border-left-color: var(--rojo); }
+.grupo-relaciones h3 { margin: 0 0 10px; }
+.grupo-relaciones.rival h3 { color: var(--rojo-oscuro); }
+.relaciones-lista { list-style: none; padding: 0; margin: 0; }
+.relaciones-lista li { padding: 8px 0; }
+.relaciones-lista li + li { border-top: 1px solid #c4d2de; }
+.relaciones-lista a, .club-trofeo a {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--azul-oscuro);
+    font-weight: bold;
+    font-size: .91rem;
+}
+.relaciones-lista a:hover, .club-trofeo a:hover { text-decoration: underline; }
+.relaciones-lista img, .club-trofeo img { width: 35px; height: 35px; object-fit: contain; flex-shrink: 0; }
+.relaciones-lista span { display: block; padding: 3px 0 0 44px; font-size: .8rem; color: var(--texto-secundario); line-height: 1.5; }
+/* Resumen de títulos: un único panel continuo, como la referencia de Wix. */
+.resumen-trofeos {
+    background: var(--azul-oscuro);
+    color: var(--blanco);
+    border-radius: 12px;
+    padding: clamp(26px, 4vw, 46px) clamp(18px, 3vw, 36px);
+    border-top: 4px solid var(--rojo);
+}
+.resumen-trofeos > h2 {
+    color: var(--blanco);
+    text-align: center;
+    font-weight: 800;
+    font-size: clamp(1.35rem, 3vw, 1.75rem);
+    text-transform: uppercase;
+    margin-bottom: clamp(25px, 4vw, 42px);
+}
+.rejilla-contadores {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 34px 12px;
+    margin: 0;
+}
+.contador-trofeo {
+    flex: 0 0 calc((100% - 60px) / 6);
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+.contador-trofeo dt {
+    font-weight: 700;
+    font-size: .83rem;
+    color: var(--blanco);
+    line-height: 1.35;
+    min-height: 2.7em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow-wrap: anywhere;
+}
+.contador-trofeo dd {
+    font-size: 1.85rem;
+    line-height: 1.1;
+    color: var(--blanco);
+    margin: 0;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+}
+
+.encabezado-vitrina { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; margin-bottom: 16px; }
+.encabezado-vitrina h2 { margin: 0; }
+.rejilla-vitrina { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 183px), 1fr)); gap: 13px; align-items: stretch; }
+.trofeo-vitrina { min-width: 0; overflow: hidden; border: 1px solid #c9d8e3; border-radius: 9px; background: #f6f8fa; display: flex; flex-direction: column; }
+.foto-trofeo { height: 176px; display: flex; align-items: center; justify-content: center; padding: 10px; background: #dce7ee; }
+.foto-trofeo > img { width: 100%; height: 100%; object-fit: contain; }
+.pie-trofeo { padding: 12px; flex: 1; display: flex; flex-direction: column; }
+.pie-trofeo h3 { color: var(--azul-oscuro); font-size: .91rem; line-height: 1.4; margin: 0; }
+.pie-trofeo .periodo-trofeo { font-size: .8rem; margin: 3px 0 8px; color: var(--texto-secundario); }
+.pie-trofeo small { display: block; color: var(--texto-secundario); font-size: .75rem; }
+/* Sala de trofeos de un club, sin tarjetas individuales. */
+.sala-trofeos {
+    background: var(--superficie);
+    border-radius: 12px;
+    padding: clamp(26px, 4vw, 44px) clamp(18px, 3vw, 34px);
+}
+.sala-trofeos .encabezado-vitrina {
+    justify-content: center;
+    text-align: center;
+    margin-bottom: 34px;
+}
+.sala-trofeos .encabezado-vitrina h2 {
+    color: var(--azul-oscuro);
+    text-transform: uppercase;
+    font-weight: 800;
+}
+.sala-trofeos .rejilla-vitrina {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 38px 24px;
+    align-items: start;
+}
+.sala-trofeos .trofeo-vitrina {
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    overflow: visible;
+    align-items: center;
+    text-align: center;
+}
+.sala-trofeos .foto-trofeo {
+    width: min(100%, 121px);
+    height: auto;
+    aspect-ratio: 1;
+    padding: 0;
+    border-radius: 50%;
+    overflow: hidden;
+    background: var(--blanco);
+}
+.sala-trofeos .foto-trofeo > img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 50%;
+}
+.sala-trofeos .pie-trofeo {
+    padding: 18px 4px 0;
+    flex: 0 1 auto;
+    width: 100%;
+}
+.sala-trofeos .pie-trofeo h3 {
+    font-size: .98rem;
+    font-weight: 800;
+    line-height: 1.45;
+    overflow-wrap: break-word;
+}
+.sala-trofeos .pie-trofeo .periodo-trofeo {
+    margin: 8px 0 0;
+    font-size: .89rem;
+    font-weight: 600;
+    color: var(--texto-secundario);
+}
+.sala-trofeos .pie-trofeo small {
+    margin-top: 8px;
+}
+.sala-trofeos > p:not(.nota) {
+    text-align: center;
+    color: var(--texto-secundario);
+}
+.enlace-palmares-club {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+.club-trofeo { margin-top: auto; padding-top: 7px; border-top: 1px solid var(--borde); }
+.club-trofeo a { font-size: .79rem; }
+.club-trofeo img { width: 27px; height: 27px; }
+.indice-competiciones { margin-bottom: 20px; padding: 15px; }
+.indice-competiciones ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 7px; }
+.indice-competiciones a { display: block; padding: 6px 10px; border-radius: 5px; border: 1px solid #c8d8e5; background: var(--superficie-alterna); color: var(--azul-oscuro); font-size: .81rem; font-weight: bold; }
+.indice-competiciones a:hover { background: var(--azul); color: white; }
+/* Cada competición es una sección de ancho completo; el número de ediciones
+   determina sus filas, sin afectar a la altura de otras competiciones. */
+.catalogo-competiciones {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+}
+.grupo-competicion {
+    display: grid;
+    grid-template-columns: minmax(0, 210px) minmax(0, 1fr);
+    align-items: start;
+    gap: 24px;
+    padding: 22px;
+}
+.encabezado-competicion {
+    border-left: 4px solid var(--rojo);
+    padding-left: 12px;
+}
+.encabezado-competicion h2 {
+    color: var(--azul-oscuro);
+    margin: 5px 0 0;
+    line-height: 1.28;
+}
+.grupo-competicion .rejilla-vitrina {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 158px), 1fr));
+    gap: 12px;
+}
+.grupo-competicion .foto-trofeo { height: 134px; }
+.grupo-competicion .pie-trofeo h3 {
+    overflow-wrap: break-word;
+}
+.tabla-trofeos .mini-trofeo { width: 49px; height: 49px; flex-shrink: 0; object-fit: contain; }
+.tabla-trofeos .titulo-tabla { font-size: .84rem; }
+@media (max-width: 760px) {
+    html { scroll-padding-top: 225px; }
+    .banner-liga { height: auto; padding: 7px 16px; }
+    .banner-liga img { width: min(100%, 500px); max-height: 105px; height: auto; }
+    .grupo-competicion { grid-template-columns: 1fr; gap: 16px; }
+    .rejilla-datos { grid-template-columns: 1fr; }
+}
+@media (max-width: 490px) {
+    html { scroll-padding-top: 235px; }
+    .banner-liga img { width: min(100%, 340px); max-height: 75px; }
+    .menu-principal a { padding: 7px 9px 6px; font-size: .73rem; }
+    .presentacion-liga { padding: 20px 17px; }
+    .rejilla-vitrina, .grupo-competicion .rejilla-vitrina { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .foto-trofeo, .grupo-competicion .foto-trofeo { height: 126px; padding: 6px; }
+    .pie-trofeo { padding: 9px; }
+    .pie-trofeo h3 { font-size: .79rem; }
+    .rejilla-contadores { gap: 25px 12px; }
+    .grupo-competicion { padding: 14px; }
+    .dato-club { padding: 13px; }
+}
+
+/* Las imágenes recuperadas de las vitrinas tienen 121 × 121 px.
+   Conservamos su resolución efectiva, sin deformarlas. */
+.foto-trofeo > img { width: auto; height: auto; max-width: 100%; max-height: 100%; }
+
+/* 11. Reglamento oficial (versión 0.5). */
+.reglamento-resumen {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    gap: 20px;
+    align-items: stretch;
+    margin-bottom: 20px;
+}
+
+.ficha-reglamento {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    text-align: center;
+}
+
+.portada-reglamento {
+    width: min(100%, 208px);
+    height: auto;
+    border: 1px solid var(--borde);
+    border-radius: 4px;
+    box-shadow: var(--sombra);
+}
+
+.contenido-reglamento h2 {
+    color: var(--azul-oscuro);
+    margin: 3px 0;
+}
+
+.contenido-reglamento p {
+    margin-bottom: 9px;
+}
+
+.acciones-reglamento {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.boton-secundario {
+    display: inline-block;
+    padding: 9px 14px;
+    border-radius: 7px;
+    border: 1px solid var(--azul);
+    color: var(--azul-oscuro);
+    font-size: 0.86rem;
+    font-weight: bold;
+    transition: border-color .2s, background-color .2s;
+}
+
+.boton-secundario:hover {
+    background-color: var(--azul-claro);
+    border-color: var(--azul-oscuro);
+}
+
+.indice-reglamento > h2 {
+    color: var(--azul-oscuro);
+    margin-bottom: 14px;
+}
+
+.bloques-reglamento {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.bloques-reglamento li + li {
+    border-top: 1px solid var(--borde);
+}
+
+.bloques-reglamento a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 6px;
+    border-radius: 5px;
+    color: var(--texto);
+}
+
+.bloques-reglamento a:hover {
+    background-color: var(--azul-claro);
+    color: var(--azul-oscuro);
+}
+
+.bloque-reglamento {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 34px;
+    flex-shrink: 0;
+    border-radius: 5px;
+    background-color: var(--azul-oscuro);
+    color: var(--blanco);
+    font-size: .79rem;
+    font-weight: 700;
+}
+
+.nombre-bloque {
+    flex: 1;
+    font-weight: 700;
+    font-size: .95rem;
+}
+
+.pagina-reglamento {
+    flex-shrink: 0;
+    color: var(--azul);
+    font-size: .78rem;
+    font-weight: 700;
+}
+
+.visor-reglamento h2 {
+    color: var(--azul-oscuro);
+}
+
+.pdf-reglamento {
+    display: block;
+    width: 100%;
+    height: clamp(520px, 76vh, 860px);
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+    background-color: var(--superficie-alterna);
+}
+
+@media (max-width: 760px) {
+    .reglamento-resumen {
+        grid-template-columns: 1fr;
+    }
+
+    /* El visor PDF integrado no funciona igual en todos los móviles.
+       Se conservan los botones y todos los accesos del índice. */
+    .visor-reglamento {
+        display: none;
+    }
+}
+
+@media (max-width: 490px) {
+    .nombre-bloque { font-size: .88rem; }
+    .bloque-reglamento { width: 35px; }
+    .bloques-reglamento a { gap: 8px; }
+}
+
+
+/* 12. Adaptación de los contadores y la sala de trofeos (0.6). */
+@media (max-width: 1000px) {
+    .contador-trofeo { flex-basis: calc((100% - 36px) / 4); }
+}
+@media (max-width: 760px) {
+    .contador-trofeo { flex-basis: calc((100% - 24px) / 3); }
+    .sala-trofeos .rejilla-vitrina { gap: 32px 16px; }
+}
+@media (max-width: 490px) {
+    .contador-trofeo { flex-basis: calc((100% - 12px) / 2); }
+    .contador-trofeo dt { font-size: .75rem; }
+    .contador-trofeo dd { font-size: 1.65rem; }
+    .sala-trofeos .rejilla-vitrina {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 30px 12px;
+    }
+    .sala-trofeos .pie-trofeo { padding: 13px 0 0; }
+    .sala-trofeos .pie-trofeo h3 { font-size: .82rem; }
+    .sala-trofeos .pie-trofeo .periodo-trofeo { font-size: .78rem; }
+    .grupo-competicion .rejilla-vitrina { gap: 8px; }
+}
+
+
+/* 13. Catálogo de equipos en móvil (versión 0.7). */
+@media (max-width: 760px) {
+    .pagina-equipos {
+        width: calc(100% - 32px);
+    }
+    .rejilla-clubes {
+        gap: 22px;
+    }
+}
+@media (max-width: 680px) {
+    .rejilla-clubes {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+    }
+    .club-descripcion {
+        padding: 19px 18px 22px;
+    }
+    .club-descripcion h2 {
+        font-size: 1.4rem;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .club-tarjeta:hover {
+        transform: none;
+    }
+}
+
+/* 14. Imágenes provisionales de trofeos hasta recibir la edición oficial. */
+.imagen-provisional {
+    display: block;
+    font-size: .73rem;
+    color: var(--texto-secundario);
+    line-height: 1.4;
+    margin-top: 5px;
+}
+.tabla-trofeos .imagen-provisional {
+    padding-left: 59px;
+}
+
+/* Estado neutro si todavía no se dispone de una imagen oficial. */
+.imagen-pendiente {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    height: 100%;
+    min-height: 100px;
+    color: var(--texto-secundario);
+    font-size: .85rem;
+    text-align: center;
+    padding: .5rem;
+}

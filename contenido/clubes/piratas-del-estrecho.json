@@ -1,0 +1,134 @@
+{
+  "nombre": "PIRATAS DEL ESTRECHO",
+  "nombre_catalogo": "Piratas del Estrecho",
+  "nombre_palmares": "PIRATAS DEL ESTRECHO",
+  "orden": 2,
+  "escudo": "/assets/piratas.avif",
+  "color": "#0e1e40",
+  "descripcion": "Nacido en la bahía de Algeciras, fue Campeón Regular en la 24/25 y es uno de los clubes con más Taças (3) de la C. Hypermotion. Clic en el Nombre para saber más de los Corsarios.",
+  "temporadas": 2,
+  "historia": [
+    "El equipo gaditano es uno de los grandes históricos de la Liga. Como uno de los equipos fundadores de la C. Hypermotion, son el orgullo de toda la provincia y el emblema principal de la misma. Su nombre proviene de sus fundadores, unos marineros famosos en mover hachís que dejaron la mala vida y el mundo del tráfico de las drogas para invertir en la sociedad gaditana. Son la imagen del pueblo."
+  ],
+  "titulo_datos": "¿Qué debes saber de los \"Corsarios\" o los \"Marinos\"?",
+  "datos": [
+    {
+      "titulo": "REY DE LA TAÇA",
+      "texto": "Actualmente, posee 3 Taças Hypermotion y 5 Finales de Taças Hypermotion. Un auténtico equipo ganador de este trofeo legendario."
+    },
+    {
+      "titulo": "EN HONOR AL \"FALI\"",
+      "texto": "Su estadio, la Taberna Faliyera, es en honor a su jugadores histórico Rafael Giménez Jarque \"Fali\", con 346 partidos oficiales antes de la C. Hypermotion."
+    },
+    {
+      "titulo": "GESTIÓN ECONÓMICA INTACHABLE",
+      "texto": "Suele tener una de las plantillas más caras de la C. Hypermotion debido a su minucioso gasto en fichajes y su control económico constante."
+    },
+    {
+      "titulo": "EXPERTO ANALISTA DE MERCADO",
+      "texto": "Su plantilla a priori puede parecer bajo perfil, pero apoyado en la columna vertebral del año pasado seguirá apostando por continuidad de proyecto"
+    }
+  ],
+  "fuente": "https://jesustorcal8.wixsite.com/carrefourhypermotion/copia-de-violentina-act",
+  "relaciones": [
+    {
+      "tipo": "rival",
+      "equipo": "contenido/clubes/borussia-montapanchas.json",
+      "descripcion": "Enemistad histórica descrita en la ficha del Borussia."
+    },
+    {
+      "tipo": "rival",
+      "equipo": "contenido/clubes/dendrobium.json",
+      "descripcion": "Rivalidad histórica de la Liga del Estrecho y Alborán."
+    },
+    {
+      "tipo": "vinculo",
+      "equipo": "contenido/clubes/dendrobium.json",
+      "descripcion": "Historia compartida en la antigua Liga del Estrecho y Alborán."
+    }
+  ],
+  "contadores_historicos": [
+    {
+      "nombre": "CAMPEÓN REGULAR",
+      "competiciones": [
+        "carrefour-hypermotion"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "TAÇAS HYPERMOTION",
+      "competiciones": [
+        "taca-da-carrefour"
+      ],
+      "anteriores": 3
+    },
+    {
+      "nombre": "LIGA CONFERENCIA",
+      "competiciones": [
+        "liga-conferencia-norte",
+        "liga-conferencia-sur"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "COPAS DE LIGA",
+      "competiciones": [
+        "copa-norte",
+        "copa-sur"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CHAMPIONS PRICA",
+      "competiciones": [
+        "champions-league-prica"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CONFERENCE PRICA",
+      "competiciones": [
+        "conference-prica"
+      ],
+      "anteriores": 1
+    },
+    {
+      "nombre": "RECOPA",
+      "competiciones": [
+        "recopa-hipersol"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "SUPERCOPA TAÇA",
+      "competiciones": [
+        "melhor-tacador-supercopa-melhor-tacador"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "SUPERCOPA PRICA",
+      "competiciones": [
+        "supercopa-prica"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "INTERTOTO MARKET",
+      "competiciones": [
+        "intertoto-market"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "COPA TROPICALÍSIMA",
+      "competiciones": [
+        "copa-tropicalisima"
+      ],
+      "anteriores": 0
+    }
+  ],
+  "notas_trofeos": [
+    "El resumen y la sala de trofeos no coinciden en la ficha de Wix. Se conservan ambos sin modificar las atribuciones."
+  ]
+}

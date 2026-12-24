@@ -1,0 +1,15 @@
+{
+  "titulo": "I TROFEO IBEROAMERICANO (amateur)",
+  "club": "contenido/clubes/tepetl-tlatoani.json",
+  "competicion": "trofeo-iberoamericano",
+  "periodo": "2026",
+  "imagen": "/assets/trofeos/i-trofeo-iberoamericano-amateur.avif",
+  "alt_imagen": "Trofeo I TROFEO IBEROAMERICANO (amateur)",
+  "nota_imagen": "",
+  "orden_competicion": 1,
+  "contabilizar": true,
+  "orden_palmares": 34,
+  "nota_palmares": "",
+  "orden_club": 4,
+  "nota_ficha": ""
+}

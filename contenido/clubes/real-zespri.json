@@ -1,0 +1,110 @@
+{
+  "nombre": "Real Zespri F.C.",
+  "nombre_catalogo": "Real Zespri F.C.",
+  "nombre_palmares": "Real Zespri F.C.",
+  "orden": 5,
+  "escudo": "/assets/zespri.avif",
+  "color": "#6f9800",
+  "descripcion": "Los costasoleños sufrieron demasiado en la 24/25, salvando el descenso por el descenso administrativo de media Liga; año de resarcirse. Clic en el Nombre para conocer sobre los Kiwis.",
+  "temporadas": 3,
+  "historia": [
+    "El Real Zespri C.F., de nombre federativo Real Málaga C.F.., es el club de toda la provincia de Málaga con más masa social, siendo de la capital. Su nombre viene (así como el Club Baloncesto Málaga se le conoce por \"Unicaja\") por su patrocinio durante décadas con la empresa de frutos tropicales Zespri. Refundado dos veces, hizo su aparición de manera sorpresiva en la Carrefour Hypermotion a sabiendas de los problemas institucionales; no le ayudaron. A pesar de un mal año, siguen enrolados en la Liga Carrefour Hyermotion pero tendrán que hacer mucho más para darle la vuelta a la situación."
+  ],
+  "titulo_datos": "¿Qué debes saber de los \"Kiwis\" o los \"Boquerones\"?",
+  "datos": [
+    {
+      "titulo": "\"¿HAN VENIDO A DIVERTIRSE?\"",
+      "texto": "Con esta frase,Alessandro Di Natale, exjugador y exentrenador durante la época de oro del club, firmaba un contrato de 6 años con el club tras su victoria en Copa Confederación. Proyecto a largo plazo solo apto para legionarios y campeones."
+    },
+    {
+      "titulo": "EL ZESPRI STADIUM ES EL FUTURO",
+      "texto": "El estadio histórico del Real Zespri, El Clavelero, ahora conocido como Zespri Stadium por patrocinio, es el estadio más moderno de la C. Hypermotion. Así lo observamos en sus ingresos y en su nueva plantilla, mucho más completa y diversa."
+    },
+    {
+      "titulo": "KIWO-KO ES NUESTRO \"PACO FIESTAS\"",
+      "texto": "Kiwo-ko, la mascota del Real Zespri es un showman de campeonato. Según fuentes internas en el club, se motiva antes de salir a performar al máximo nivel con Show Me Love de Robin S"
+    },
+    {
+      "titulo": "SU EXPECTATIVAS SON LA SALVACIÓN",
+      "texto": "No se exigen grandes cosas en el marco de afición y club, debido a entender de donde vienen. Solo deben evitar el descenso, y están concienciados en ello. Si ganan algo, como la temporada pasada, es un acto de celebración masiva e inesperada."
+    }
+  ],
+  "fuente": "https://jesustorcal8.wixsite.com/carrefourhypermotion/copia-de-real-turtle-f-c",
+  "relaciones": [
+    {
+      "tipo": "vinculo",
+      "equipo": "contenido/clubes/dendrobium.json",
+      "descripcion": "Historia compartida en la antigua Liga del Estrecho y Alborán."
+    }
+  ],
+  "contadores_historicos": [
+    {
+      "nombre": "TAÇAS HYPERMOTION",
+      "competiciones": [
+        "taca-da-carrefour"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "SUPERCOPAS HYPERMOTION",
+      "competiciones": [
+        "supercopa-prica",
+        "melhor-tacador-supercopa-melhor-tacador"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CONFERENCE PRICA",
+      "competiciones": [
+        "conference-prica"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CHAMPIONS PRICA",
+      "competiciones": [
+        "champions-league-prica"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "COPA CON-NORTE",
+      "competiciones": [
+        "copa-norte"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "COPA CON-SUR",
+      "competiciones": [
+        "copa-sur"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "LIGA NORTE",
+      "competiciones": [
+        "liga-conferencia-norte"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "LIGA SUR",
+      "competiciones": [
+        "liga-conferencia-sur"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CAMPEÓN REGULAR",
+      "competiciones": [
+        "carrefour-hypermotion"
+      ],
+      "anteriores": 0
+    }
+  ],
+  "notas_trofeos": [
+    "El resumen y la sala de trofeos no coinciden en la ficha de Wix. Se conservan ambos sin modificar las atribuciones.",
+    "La web original atribuye también alguna de estas ediciones a otro club. Pendiente de comprobación."
+  ]
+}

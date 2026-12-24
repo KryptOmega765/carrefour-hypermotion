@@ -1,0 +1,108 @@
+{
+  "nombre": "Rayados F.C.",
+  "nombre_catalogo": "Rayados F.C.",
+  "nombre_palmares": "Rayados F.C.",
+  "orden": 15,
+  "escudo": "/assets/rayados.avif",
+  "color": "#0f1727",
+  "descripcion": "Los mexicanos son el club escisión del Teté. Su historia no se entiende sin entender lo que significan los orígenes del Teté FC. Quieren mantener la esencia del fútbol mexicano a toda costa. Clic en el Nombre para saber más de los Norteños.",
+  "temporadas": 1,
+  "historia": [
+    "Tras un choque frontal entre los dos presidentes y las dos corrientes norteñas, Camilo Mayán abandona a su hermano en la dirección de Teté FC, fundando un club protesta llamado Rayados F.C. El club quiere mostrar la indiferencia ante las nuevas inversiones de grupo estadounidenses en la franquicia de Monterrey mamtriz."
+  ],
+  "titulo_datos": "¿Qué debes saber de los \"Rayados\" o los \"Revoltosos\"?",
+  "datos": [
+    {
+      "titulo": "ESENCIA MEXICANA COMO BASE",
+      "texto": "Todos sus símbolos son apropiados del grupo ultra \"Chamacos Rayados\", el grupo fan mayoritario del club matriz."
+    },
+    {
+      "titulo": "LOS ABONOS MÁS BARATOS DE LA LIGA HYPERMOTION",
+      "texto": "A los antiguos aficionados del Tete FC que se han unido a este movimiento, se les ha ofrdcido abonos gratis. Por y para el pueblo."
+    },
+    {
+      "titulo": "UNA GUERRA ABIERTA",
+      "texto": "\"Rayados\" es un término usado por los aficionados del Tete FC desde antaño. Esto ha hecho que la nueva directiva extranjera haya hecho un ataque directo por derechos de naming y estén surmegidos en una batalla legal"
+    }
+  ],
+  "fuente": "https://jesustorcal8.wixsite.com/carrefourhypermotion/copia-de-sharoni-esteponense",
+  "relaciones": [
+    {
+      "tipo": "rival",
+      "equipo": "contenido/clubes/tepetl-tlatoani.json",
+      "descripcion": "Cisma del Norte y disputa por el nombre Rayados."
+    },
+    {
+      "tipo": "vinculo",
+      "equipo": "contenido/clubes/tepetl-tlatoani.json",
+      "descripcion": "Origen común: la franquicia de Monterrey, su afición y sus símbolos."
+    }
+  ],
+  "contadores_historicos": [
+    {
+      "nombre": "TAÇAS HYPERMOTION",
+      "competiciones": [
+        "taca-da-carrefour"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "SUPERCOPAS HYPERMOTION",
+      "competiciones": [
+        "supercopa-prica",
+        "melhor-tacador-supercopa-melhor-tacador"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CONFERENCE PRICA",
+      "competiciones": [
+        "conference-prica"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CHAMPIONS PRICA",
+      "competiciones": [
+        "champions-league-prica"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "COPA CON-NORTE",
+      "competiciones": [
+        "copa-norte"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "COPA CON-SUR",
+      "competiciones": [
+        "copa-sur"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "LIGA NORTE",
+      "competiciones": [
+        "liga-conferencia-norte"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "LIGA SUR",
+      "competiciones": [
+        "liga-conferencia-sur"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CAMPEÓN REGULAR",
+      "competiciones": [
+        "carrefour-hypermotion"
+      ],
+      "anteriores": 0
+    }
+  ],
+  "notas_trofeos": []
+}

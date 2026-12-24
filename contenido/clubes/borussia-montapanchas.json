@@ -1,0 +1,127 @@
+{
+  "nombre": "Borussia Montapanchas",
+  "nombre_catalogo": "Borussia Montapanchas",
+  "nombre_palmares": "Borussia Montapanchas",
+  "orden": 8,
+  "escudo": "/assets/borussia.avif",
+  "color": "#131215",
+  "descripcion": "Natural de Gladbach (Alemania), es un conocido antiguo rival del Violentina ACT en la Momney Premier League y la Excomunistas, donde ha estado las últimas 8 temporadas jugando. Aunque sus mejores actuaciones vienen en Copa, con una Champions Bolchevique en la 23/24. Clic en el Nombre para saber más sobre los Latin Arios",
+  "temporadas": 2,
+  "historia": [
+    "El Borussia Montapanchas nace en 1954 de la mano de Jurgen Heinz, natural de Hamburgo, que tras la Segunda Guerra Mundial se muda a Sajonia a vivir apartado de todo y crea un club de fútbol, deporte que le apasiona.Allí conoce a Juana Quatitimbe, natural de Quito, la cual viene atraída a la Alemania de los años 50's buscando un futuro mejor. Y es importante porque de su unión matrimonial y la naturaleza jocosa de Jurgën surge el renombramiento del \"Montapanchas\"."
+  ],
+  "titulo_datos": "¿Qué debes saber de los \"Latin Arios\" o los \"Panch-zers\"?",
+  "datos": [
+    {
+      "titulo": "UNA RIVALIDAD ANTIQUÍSIMA",
+      "texto": "El odio visceral con el Piratas del Estrecho proviene nada más y nada menos de un enfrentamiento entre mujeres venezolanas: las dos esposas de los fundadores, de origen veneco, se odiaban desde la secundaria allí por las tierras de Maracaibo. Y eso, para sospresa de nadie, se transmitió a sus matrimonios y luego a los clubes"
+    },
+    {
+      "titulo": "Y NO ES LA ÚNICA RIVALIDAD",
+      "texto": "Además del equipo bávaro tiene una rivalidad, aunque menos pronunciada, con la Violentina: uno de los equipos que componen al club de la Violentina, el Yermo FC, fue rival durante 4 temporadas en ligas internacionales del equipo sajón. Aunque las directivas mantienen buena sintonía, los afcionados son racistas y xenófbos bilateralmente, sin márgenes."
+    },
+    {
+      "titulo": "APADRINA UN CLUB, DICEN",
+      "texto": "Siempre ha sido un club muy pequeño (fundado inicialmente en Reinhardtsdorf-Schöna), hasta su mudanza a Leipzig, donde entró Lidl para financiarles en contraposición del RB Leipzig. Ahora la segunda equipación lleva borde dorados en honor a la empresa teutona."
+    },
+    {
+      "titulo": "UN PRESIDENTE CARISMÁTICO",
+      "texto": "Este año cumple 70 años el mítico presidente del club, Wolfgang Heinz, hijo de Jürgen, el cual ha convertido (desde su presidencia en 1980 hasta la actualidad) un club de un pueblo perdido en Sajonia en una de las grandes esperanzas alemanas internacionalmente hablando."
+    }
+  ],
+  "fuente": "https://jesustorcal8.wixsite.com/carrefourhypermotion/copia-de-italian-stallion-f-c",
+  "relaciones": [
+    {
+      "tipo": "rival",
+      "equipo": "contenido/clubes/act-violentina.json",
+      "descripcion": "Rivalidad histórica con el Yermo F.C."
+    },
+    {
+      "tipo": "rival",
+      "equipo": "contenido/clubes/piratas-del-estrecho.json",
+      "descripcion": "Enemistad histórica descrita en la ficha del Borussia."
+    }
+  ],
+  "contadores_historicos": [
+    {
+      "nombre": "CAMPEÓN REGULAR",
+      "competiciones": [
+        "carrefour-hypermotion"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "TAÇAS CARREFOUR",
+      "competiciones": [
+        "taca-da-carrefour"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "LIGAS CONFERENCIA",
+      "competiciones": [
+        "liga-conferencia-norte",
+        "liga-conferencia-sur"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "COPAS DE LIGA",
+      "competiciones": [
+        "copa-norte",
+        "copa-sur"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CHAMPIONS PRICA",
+      "competiciones": [
+        "champions-league-prica"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CONFERENCE PRICA",
+      "competiciones": [
+        "conference-prica"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "RECOPA",
+      "competiciones": [
+        "recopa-hipersol"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "SUPERCOPA TAÇA",
+      "competiciones": [
+        "melhor-tacador-supercopa-melhor-tacador"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "SUPERCOPA PRICA",
+      "competiciones": [
+        "supercopa-prica"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "INTERTOTO MARKET",
+      "competiciones": [
+        "intertoto-market"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "COPA TROPICALÍSIMA",
+      "competiciones": [
+        "copa-tropicalisima"
+      ],
+      "anteriores": 0
+    }
+  ],
+  "notas_trofeos": []
+}

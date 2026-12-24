@@ -1,0 +1,109 @@
+{
+  "nombre": "Linares C.F.",
+  "nombre_catalogo": "Linares C.F.",
+  "nombre_palmares": "Linares C.F.",
+  "orden": 7,
+  "escudo": "/assets/linares.avif",
+  "color": "#8c2315",
+  "descripcion": "Los castulonenses se unen a la Carrefour Hypermotion tras 7 temporadas en la Biwengeralf Federación, donde acumulan 4 podios seguidos y una copa en su haber. Clic en el Nombre para conocer a los Mecánicos",
+  "temporadas": 2,
+  "historia": [
+    "El Linares F.C. es un club nacido desde un concepto muy anglosajón: En el año 1961, los trabajadores de un fábrica de Linares, la famosa Santana Motor SA, fundaban un CD Linares que tras varias refundaciones, se convirtiómn en lo que hoy en día es el Linares C.F. Su mayor victoria como institución es conseguir recuperar su escudo original, y su CD mítico que es lo que les representa. Tras años en la Biwengeralf, decide dar un paso más allá y poner un proyecto ambicioso sobre la mesa: ganar grandes títulos de una vez."
+  ],
+  "titulo_datos": "¿Qué debes saber de los \"Mécanicos\" o los \"Castulos\"?",
+  "datos": [
+    {
+      "titulo": "EL EQUIPO HISTÓRICO DE ANDALUCÍA ORIENTAL",
+      "texto": "Tras la desaparición del Real Jaén y Granada, quedó como el estandarte de la zona. A día de hoy mueve gran masa social dentro de los jienenses, nazaríes y almerienses."
+    },
+    {
+      "titulo": "UNO DE LOS CLUBES MÁS BIWENGEROS",
+      "texto": "8 temporadas lleva dentro del circuito competitivo de Ligas Biwenger. Es un antiguo del sistema competitivo y quiere imponer mano de hierro por ende."
+    },
+    {
+      "titulo": "INYECCIÓN ECONÓMICA",
+      "texto": "El Fondo Saudí ha invertido comprando el 49% del club, dejando el otro 51% en manos de la Fundación CD Linares. Gracias a ello, a día de hoy es el club con mayor presupuesto de la competición."
+    },
+    {
+      "titulo": "RIVALIDAD CON EL TETÉ",
+      "texto": "Es quizás de los tres clásicos más calientes de Carrefour Hypermotion que se han ido creando. Varias finales y mucha tensión entre ambos clubes,"
+    }
+  ],
+  "fuente": "https://jesustorcal8.wixsite.com/carrefourhypermotion/copia-de-at-chicago",
+  "relaciones": [
+    {
+      "tipo": "rival",
+      "equipo": "contenido/clubes/tepetl-tlatoani.json",
+      "descripcion": "Rivalidad descrita en la ficha del Linares."
+    }
+  ],
+  "contadores_historicos": [
+    {
+      "nombre": "TAÇAS HYPERMOTION",
+      "competiciones": [
+        "taca-da-carrefour"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "SUPERCOPAS HYPERMOTION",
+      "competiciones": [
+        "supercopa-prica",
+        "melhor-tacador-supercopa-melhor-tacador"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CONFERENCE PRICA",
+      "competiciones": [
+        "conference-prica"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CHAMPIONS PRICA",
+      "competiciones": [
+        "champions-league-prica"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "COPA CON-NORTE",
+      "competiciones": [
+        "copa-norte"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "COPA CON-SUR",
+      "competiciones": [
+        "copa-sur"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "LIGA NORTE",
+      "competiciones": [
+        "liga-conferencia-norte"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "LIGA SUR",
+      "competiciones": [
+        "liga-conferencia-sur"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CAMPEÓN REGULAR",
+      "competiciones": [
+        "carrefour-hypermotion"
+      ],
+      "anteriores": 0
+    }
+  ],
+  "notas_trofeos": [
+    "El resumen y la sala de trofeos no coinciden en la ficha de Wix. Se conservan ambos sin modificar las atribuciones."
+  ]
+}

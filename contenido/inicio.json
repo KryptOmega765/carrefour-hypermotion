@@ -1,0 +1,35 @@
+{
+  "titulo": "BIENVENIDO\nA UNA NUEVA FORMA\nDE HACER LAS COSAS",
+  "subtitulo": "Desde el año 2025",
+  "parrafos": [
+    "La Carrefour Hypermotion nació en 2024 de la mano de un grupo de nostálgicos del Fantasy, dispuestos a volver a acercarse al fútbol de alguna manera ante los precios prohibitivos de la televisiones.",
+    "Tras un año existoso, donde la mitad de los integrantes decidieron repetir experiencia un año más en la temporada 25/26, la expansión de franquicias, el nuevo Código de Normas o esta web solo es el primer paso de un intento de crear una comunidad de futboleros, colegas, y gente de bien, alrededor siempre del humor y la coña.",
+    "No sé donde deparará el futuro de nuestra competición y nuestro formato, pero ojalá llegue a más gente, y el mundo del Fantasy evolucione a algo mas emocionante, donde el análisis, el ver partidos, el estar al día de los rumores, todo bajo un halo de comedia absurda, nos lleve a los 14 participantes a una experiencia muy buena y a un aprendizaje, de lo que sea que se pueda aprender en esta jaula de oligofrénicos, esquizos y ludópatas. Un abrazo, chavales."
+  ],
+  "accesos": [
+    {
+      "destino": "gazzetta-della-frutta.html",
+      "titulo": "Gazzetta della Frutta",
+      "descripcion": "El periódico oficial de nuestro Fantasy.",
+      "imagen": "/assets/gazzetta-inicio.webp",
+      "alt": "Portada de La Gazzetta della Frutta, edición VII",
+      "enlace": "Ver ediciones"
+    },
+    {
+      "destino": "lore-hypermotion.html",
+      "titulo": "Lore Hypermotion",
+      "descripcion": "Conoce los equipos y sus historias.",
+      "imagen": "/assets/equipos-banner.webp",
+      "alt": "Composición de los 16 escudos de los clubes de Carrefour Hypermotion",
+      "enlace": "Ver equipos"
+    },
+    {
+      "destino": "la-ley-rumana.html",
+      "titulo": "La Ley Rumana",
+      "descripcion": "Rumores, fichajes y actualidad del mercado.",
+      "imagen": "/assets/rumores-inicio.webp",
+      "alt": "Ilustración editorial de La Ley Rumana",
+      "enlace": "Ver rumores"
+    }
+  ]
+}

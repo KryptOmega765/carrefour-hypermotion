@@ -1,0 +1,114 @@
+{
+  "nombre": "Sharoni Esteponense C.F.",
+  "nombre_catalogo": "Sharoni Esteponense C.F.",
+  "nombre_palmares": "Sharoni Esteponense C.F.",
+  "orden": 9,
+  "escudo": "/assets/sharoni.avif",
+  "color": "#e77c2d",
+  "descripcion": "El equipo de Países Bajos es una entidad con mucha historia en Europa. Mítico club de los años 80's, se conoce como la \"Naranja Mecánica\", obtuvo su nombre tras ser herederos de la selección nacional de su país. Clic en el Nombre para saber más sobre los Azafranados.",
+  "temporadas": 2,
+  "historia": [
+    "El Sharoni Esteponense C.F. es el resultado de la fusión de dos equipos históricos: el A.F.C. Volendam de Países Bajos y la S.A.D. Estepona C.F. El equipo neerlandés, ganador de 3 Champions, donde se dió a la luz a Johan Cruijff, no tenía forma de conseguir un cupo extranjero para entrar en la C. Hypermotion. Así que haciendo uso de las buenas relaciones de la SAD costasoleña, con pasado en la 24/25 en la primera edición de la Liga, la \"Sharoni Mecánica\" entra para marcar su sello de fútbol total."
+  ],
+  "titulo_datos": "¿Qué debes saber de los \"Azafranes\" o los \"Kosher\"?",
+  "datos": [
+    {
+      "titulo": "HISTORIA EN EUROPA ANTIQUÍSIMA",
+      "texto": "La entidad neerlandesa en su caso, tiene un pasado histórico en la antigua Champions League, con varios títulos y un modelo de juego que selló legado"
+    },
+    {
+      "titulo": "UNA RIVALIDAD QUE NACE DESDE EL RESPETO Y CULTURA",
+      "texto": "Johan Cruijff, mítico jugador del Volendam, jugó también en el Ahtletic Nuxor creando el famoso \"Dream Equipé\", uniendo por siempre la historia de ambos clubes."
+    },
+    {
+      "titulo": "INFLUENCIA JUDÍA",
+      "texto": "En Países Bajos les conocen como \"el equipo de los judíos\" por el apoyo inmenso de la comunidad judía afincada en Amsterdam, a poca distancia de la ciudad costera de Volendam. Su equipo rivaliza constantemente con el Hellas Spartan Ajax, equipo de la ciudad de Amsterdam con raíces en la comunidad greco-chipriota."
+    },
+    {
+      "titulo": "UN NOMBRE CON MUCHO TRASFONDO",
+      "texto": "El llamarse Sharoni tiene mucho más que ver que simplemente adherirse al término frutícola que ahonda en varios clubes de la C. Hypermotion: el caqui sharoni es una variedad del fruto madre, el caqui persimón, que tiene su origen en la tierra actual de Israel. Con ello, el equipo neerlandés hace alegato a sus lazos judíos más notoriamente."
+    }
+  ],
+  "fuente": "https://jesustorcal8.wixsite.com/carrefourhypermotion/copia-de-linares-c-f",
+  "relaciones": [
+    {
+      "tipo": "rival",
+      "equipo": "contenido/clubes/athletic-nuxor.json",
+      "descripcion": "Rivalidad desde el respeto y la cultura, según la ficha del Sharoni."
+    },
+    {
+      "tipo": "vinculo",
+      "equipo": "contenido/clubes/athletic-nuxor.json",
+      "descripcion": "Historia compartida a través de Johan Cruijff y el Dream Equipé."
+    }
+  ],
+  "contadores_historicos": [
+    {
+      "nombre": "TAÇAS HYPERMOTION",
+      "competiciones": [
+        "taca-da-carrefour"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "SUPERCOPAS HYPERMOTION",
+      "competiciones": [
+        "supercopa-prica",
+        "melhor-tacador-supercopa-melhor-tacador"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CONFERENCE PRICA",
+      "competiciones": [
+        "conference-prica"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CHAMPIONS PRICA",
+      "competiciones": [
+        "champions-league-prica"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "COPA CON-NORTE",
+      "competiciones": [
+        "copa-norte"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "COPA CON-SUR",
+      "competiciones": [
+        "copa-sur"
+      ],
+      "anteriores": 1
+    },
+    {
+      "nombre": "LIGA NORTE",
+      "competiciones": [
+        "liga-conferencia-norte"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "LIGA SUR",
+      "competiciones": [
+        "liga-conferencia-sur"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CAMPEÓN REGULAR",
+      "competiciones": [
+        "carrefour-hypermotion"
+      ],
+      "anteriores": 0
+    }
+  ],
+  "notas_trofeos": [
+    "La web original atribuye también alguna de estas ediciones a otro club. Pendiente de comprobación."
+  ]
+}

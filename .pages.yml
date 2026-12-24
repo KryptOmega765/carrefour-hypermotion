@@ -1,0 +1,513 @@
+# Configuración del editor visual Pages CMS. No contiene credenciales.
+settings:
+  content:
+    merge: true
+  config: false
+media:
+  input: assets
+  output: /assets
+content:
+- name: inicio
+  label: Inicio
+  type: file
+  path: contenido/inicio.json
+  format: json
+  operations: false
+  fields:
+  - name: titulo
+    label: Título (una línea por cada salto)
+    type: text
+    required: true
+  - name: subtitulo
+    label: Subtítulo
+    type: string
+    required: true
+  - name: parrafos
+    label: Párrafos de bienvenida
+    type: text
+    required: true
+    list: true
+  - name: accesos
+    label: Tres accesos destacados
+    type: object
+    fields:
+    - name: destino
+      label: Página de destino
+      type: select
+      required: true
+      options:
+        values:
+        - value: gazzetta-della-frutta.html
+          label: Gazzetta
+        - value: lore-hypermotion.html
+          label: Equipos
+        - value: la-ley-rumana.html
+          label: La Ley Rumana
+    - name: titulo
+      label: Título
+      type: string
+      required: true
+    - name: descripcion
+      label: Descripción
+      type: text
+      required: true
+    - name: imagen
+      label: Imagen
+      type: image
+      required: true
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - avif
+        - gif
+    - name: alt
+      label: Texto alternativo
+      type: string
+    - name: enlace
+      label: Texto del enlace
+      type: string
+      required: true
+    list: true
+- name: equipos
+  label: Presentación de equipos
+  type: file
+  path: contenido/equipos.json
+  format: json
+  operations: false
+  fields:
+  - name: titulo
+    label: Título
+    type: string
+    required: true
+  - name: introduccion
+    label: Introducción
+    type: text
+    required: true
+- name: clubes
+  label: Equipos · fichas
+  type: collection
+  path: contenido/clubes
+  format: json
+  filename: '{primary}.json'
+  subfolders: false
+  create:
+    label: Añadir equipo
+  view:
+    primary: nombre
+    fields:
+    - nombre
+    - orden
+  fields:
+  - name: nombre
+    label: Nombre oficial
+    type: string
+    required: true
+  - name: nombre_catalogo
+    label: Nombre en el catálogo (opcional)
+    type: string
+  - name: nombre_palmares
+    label: Nombre en el palmarés (opcional)
+    type: string
+  - name: orden
+    label: Posición en la lista
+    type: number
+    required: true
+    default: 99
+    options:
+      min: 0
+      step: 1
+  - name: escudo
+    label: Escudo del club
+    type: image
+    required: true
+    options:
+      extensions:
+      - jpg
+      - jpeg
+      - png
+      - webp
+      - avif
+      - gif
+  - name: color
+    label: Color del club (hexadecimal)
+    type: string
+    required: true
+    default: '#00336b'
+    description: 'Ejemplo: #1e7c52'
+  - name: descripcion
+    label: Presentación breve en Equipos
+    type: text
+    required: true
+  - name: temporadas
+    label: Temporadas
+    type: number
+    required: true
+    default: 1
+    options:
+      min: 0
+      step: 1
+  - name: historia
+    label: Historia e identidad (párrafos)
+    type: text
+    list: true
+  - name: titulo_datos
+    label: Encabezado de datos curiosos
+    type: string
+  - name: datos
+    label: Datos curiosos
+    type: object
+    fields:
+    - name: titulo
+      label: Título
+      type: string
+      required: true
+    - name: texto
+      label: Texto
+      type: text
+      required: true
+    list: true
+  - name: relaciones
+    label: Rivalidades y vínculos
+    type: object
+    fields:
+    - name: tipo
+      label: Tipo
+      type: select
+      required: true
+      options:
+        values:
+        - value: rival
+          label: Rivalidad
+        - value: vinculo
+          label: Vínculo
+    - name: equipo
+      label: Equipo relacionado
+      type: reference
+      required: true
+      options:
+        collection: clubes
+        value: '{path}'
+        label: '{primary}'
+        search: nombre
+    - name: descripcion
+      label: Motivo
+      type: text
+    list: true
+  - name: fuente
+    label: Enlace a la ficha original (opcional)
+    type: string
+  - name: notas_trofeos
+    label: Notas históricas de su sala
+    type: text
+    list: true
+  operations:
+    rename: false
+    delete: false
+- name: trofeos
+  label: Trofeos · campeones
+  type: collection
+  path: contenido/trofeos
+  format: json
+  filename: '{year}-{month}-{day}-{primary}-{periodo}.json'
+  subfolders: false
+  create:
+    label: Añadir título
+  view:
+    primary: titulo
+    fields:
+    - titulo
+    - periodo
+  fields:
+  - name: titulo
+    label: Nombre de la edición
+    type: string
+    required: true
+    description: 'Ej.: LIGA CONFERENCIA SUR'
+  - name: club
+    label: Club campeón
+    type: reference
+    required: true
+    options:
+      collection: clubes
+      value: '{path}'
+      label: '{primary}'
+      search: nombre
+  - name: competicion
+    label: Competición
+    type: select
+    required: true
+    options:
+      values:
+      - value: carrefour-hypermotion
+        label: Liga Regular
+      - value: liga-conferencia-norte
+        label: Liga Conferencia Norte
+      - value: liga-conferencia-sur
+        label: Liga Conferencia Sur
+      - value: copa-norte
+        label: Copa Norte
+      - value: copa-sur
+        label: Copa Sur
+      - value: taca-da-carrefour
+        label: Taça da Carrefour
+      - value: internacional-prica
+        label: Internacional PRICA
+      - value: champions-league-prica
+        label: Champions League PRICA
+      - value: conference-prica
+        label: Conference League PRICA
+      - value: supercopa-prica
+        label: Supercopa PRICA
+      - value: melhor-tacador-supercopa-melhor-tacador
+        label: Supercopa Melhor Taçador
+      - value: copa-caparros
+        label: Copa Caparrós
+      - value: copa-tropicalisima
+        label: Copa Tropicalísima
+      - value: trofeo-mare-nostrum
+        label: Trofeo Mare Nostrum
+      - value: trofeo-iberoamericano
+        label: Trofeo Iberoamericano
+      - value: recopa-hipersol
+        label: Recopa Hipersol
+      - value: intertoto-market
+        label: Intertoto Market
+  - name: periodo
+    label: Temporada o periodo
+    type: string
+    required: true
+    description: 'Ej.: Invierno 2026, Verano 2026 o Temporada 26/27'
+  - name: imagen
+    label: Imagen del trofeo
+    type: image
+    options:
+      extensions:
+      - jpg
+      - jpeg
+      - png
+      - webp
+      - avif
+      - gif
+  - name: alt_imagen
+    label: Texto alternativo
+    type: string
+  - name: nota_imagen
+    label: Nota en competiciones (opcional)
+    type: string
+  - name: nota_ficha
+    label: Nota en la sala de trofeos (opcional)
+    type: string
+  - name: nota_palmares
+    label: Nota en el palmarés (opcional)
+    type: string
+  - name: contabilizar
+    label: Contar en el resumen del club
+    type: boolean
+    default: true
+    description: Dejar activado para nuevos títulos. Algunos registros antiguos conservan discrepancias del archivo
+      Wix.
+  operations:
+    rename: false
+- name: ediciones
+  label: Gazzetta · ediciones
+  type: collection
+  path: contenido/ediciones
+  format: json
+  filename: '{primary}.json'
+  subfolders: false
+  create:
+    label: Añadir edición
+  view:
+    primary: titulo
+    fields:
+    - titulo
+    - orden
+  fields:
+  - name: titulo
+    label: Título (ej. Edición IX)
+    type: string
+    required: true
+  - name: temporada
+    label: Temporada
+    type: string
+    required: true
+  - name: orden
+    label: Número de edición
+    type: number
+    required: true
+    default: 9
+    options:
+      min: 0
+      step: 1
+  - name: portada
+    label: Portada
+    type: image
+    required: true
+    options:
+      extensions:
+      - jpg
+      - jpeg
+      - png
+      - webp
+      - avif
+      - gif
+  - name: alt
+    label: Texto alternativo
+    type: string
+  - name: pdf
+    label: Subir PDF (preferente)
+    type: file
+    options:
+      extensions:
+      - pdf
+  - name: pdf_url
+    label: Enlace a PDF externo (si no se sube archivo)
+    type: string
+  operations:
+    rename: false
+- name: rumores
+  label: La Ley Rumana · artículos
+  type: collection
+  path: contenido/rumores
+  format: json
+  filename: '{year}-{month}-{day}-{primary}.json'
+  subfolders: false
+  create:
+    label: Añadir rumor
+  view:
+    primary: titulo
+    fields:
+    - titulo
+    - fecha
+  fields:
+  - name: titulo
+    label: Titular
+    type: string
+    required: true
+  - name: categoria
+    label: Categoría
+    type: string
+    required: true
+    default: Mercado
+  - name: autor
+    label: Autor
+    type: string
+    required: true
+    default: Fabrizio Rumano
+  - name: fecha
+    label: Fecha de publicación
+    type: date
+    required: true
+    options:
+      format: yyyy-MM-dd
+  - name: fecha_texto
+    label: Fecha visible personalizada (opcional; vacío = automática)
+    type: string
+  - name: imagen
+    label: Imagen principal
+    type: image
+    required: true
+    options:
+      extensions:
+      - jpg
+      - jpeg
+      - png
+      - webp
+      - avif
+      - gif
+  - name: alt
+    label: Texto alternativo para la lista
+    type: string
+  - name: alt_articulo
+    label: Texto alternativo del artículo
+    type: string
+  - name: resumen
+    label: Entradilla o resumen
+    type: text
+    required: true
+  - name: cuerpo
+    label: Cuerpo del artículo (párrafos)
+    type: text
+    required: true
+    list: true
+  - name: fuente
+    label: Enlace original (opcional)
+    type: string
+  operations:
+    rename: false
+- name: reglamento
+  label: Reglamento
+  type: file
+  path: contenido/reglamento.json
+  format: json
+  operations: false
+  fields:
+  - name: titulo
+    label: Título de la página
+    type: string
+    required: true
+  - name: introduccion
+    label: Introducción
+    type: text
+    required: true
+  - name: titulo_documento
+    label: Título del documento
+    type: string
+    required: true
+  - name: portada
+    label: Portada del documento
+    type: image
+    required: true
+    options:
+      extensions:
+      - jpg
+      - jpeg
+      - png
+      - webp
+      - avif
+      - gif
+  - name: pdf
+    label: Código de Normas en PDF
+    type: file
+    required: true
+    options:
+      extensions:
+      - pdf
+  - name: paginas
+    label: Número de páginas
+    type: number
+    required: true
+    default: 24
+    options:
+      min: 0
+      step: 1
+  - name: bloques
+    label: Índice de secciones
+    type: object
+    fields:
+    - name: numero
+      label: Número romano
+      type: string
+      required: true
+    - name: titulo
+      label: Título
+      type: string
+      required: true
+    - name: pagina_pdf
+      label: Página real dentro del PDF
+      type: number
+      required: true
+      options:
+        min: 0
+        step: 1
+    - name: pagina_impresa
+      label: Página que aparece impresa
+      type: number
+      required: true
+      options:
+        min: 0
+        step: 1
+    list: true

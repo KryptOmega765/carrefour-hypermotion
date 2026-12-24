@@ -1,0 +1,15 @@
+{
+  "titulo": "SUPERCOPA CHAMPIONS PRICA",
+  "club": "contenido/clubes/athletic-nuxor.json",
+  "competicion": "supercopa-prica",
+  "periodo": "Temporada 24/25",
+  "imagen": "/assets/trofeos/i-supercopa-prica.avif",
+  "alt_imagen": "Trofeo SUPERCOPA CHAMPIONS PRICA",
+  "nota_imagen": "",
+  "orden_competicion": 1,
+  "contabilizar": true,
+  "orden_palmares": 21,
+  "nota_palmares": "",
+  "orden_club": 3,
+  "nota_ficha": ""
+}

@@ -1,0 +1,112 @@
+{
+  "nombre": "Real Turtle F.C.",
+  "nombre_catalogo": "Real Turtle F.C.",
+  "nombre_palmares": "Real Turtle F.C.",
+  "orden": 12,
+  "escudo": "/assets/turtle.webp",
+  "color": "#1e7c52",
+  "descripcion": "El equipo madrileño es el histórico clásico del Athletic Nuxor. Se volverán a enfrentar cara a cara en su Confederación. Clic en el Nombre para saber más sobre los Galápagos",
+  "temporadas": 2,
+  "historia": [
+    "El Real Turtle F.C. es el equipo franquicia que trae a la Carrefour Hypermotion el Real Retiro C.F., el equipo de Madrid histíorico y rival profundo del Athletic Nuxor. Por probemas federativos, el Real Retiro F.C. ha tenido que incluir su franquicia con otro nombre y escudo para defender un puesto en esta Carrefour Hypermotion ante su máximo rival, con el que compartirá Liga."
+  ],
+  "titulo_datos": "¿Qué debes saber de los \"Galápagos\" o los \"Blancos\"?",
+  "datos": [
+    {
+      "titulo": "EL CLUB ESPAÑOL POR DEFINICIÓN",
+      "texto": "Su equipo matriz, y por tanto el mismo, representan una gran parte de la historia del fútbol español. Sus títulos, masa social y alcance lo respaldan"
+    },
+    {
+      "titulo": "UN PRESIDENTE CON EXPERIENCIA",
+      "texto": "Florencio Méndez, presidente del equipo matriz, el Real Retiro C.F., es un hombre conocido en el mundo empresarial (90% acciones de BDS) y un presidente competente a nivel de historia en el fútbol profesional."
+    },
+    {
+      "titulo": "¿POR QUÉ TURTLE?",
+      "texto": "Se debe a que ante la imposibilidad de entrar con su club matriz, han decidio hacer referencia a que el caparazón de la tortuga alberga mucho más de lo que a simple vista no se ve; alegorías de grandes equipos."
+    },
+    {
+      "titulo": "JUGARÁN DE VERDE SI ES NECESARIO",
+      "texto": "Aunque jamás han vestido de verte, su segunda equipación este año si lo hará. Su objetivo: esquivar problemas federativos o de incumplimientos de contratos."
+    }
+  ],
+  "fuente": "https://jesustorcal8.wixsite.com/carrefourhypermotion/copia-de-copia-de-anfa-wydad-a-c",
+  "relaciones": [
+    {
+      "tipo": "rival",
+      "equipo": "contenido/clubes/athletic-nuxor.json",
+      "descripcion": "Rivalidad histórica con el Real Retiro, club matriz del Turtle."
+    },
+    {
+      "tipo": "rival",
+      "equipo": "contenido/clubes/real-hispalis.json",
+      "descripcion": "Rivalidad menor con el Real Retiro, club matriz del Turtle."
+    }
+  ],
+  "contadores_historicos": [
+    {
+      "nombre": "TAÇAS HYPERMOTION",
+      "competiciones": [
+        "taca-da-carrefour"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "SUPERCOPAS HYPERMOTION",
+      "competiciones": [
+        "supercopa-prica",
+        "melhor-tacador-supercopa-melhor-tacador"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CONFERENCE PRICA",
+      "competiciones": [
+        "conference-prica"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CHAMPIONS PRICA",
+      "competiciones": [
+        "champions-league-prica"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "COPA CON-NORTE",
+      "competiciones": [
+        "copa-norte"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "COPA CON-SUR",
+      "competiciones": [
+        "copa-sur"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "LIGA NORTE",
+      "competiciones": [
+        "liga-conferencia-norte"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "LIGA SUR",
+      "competiciones": [
+        "liga-conferencia-sur"
+      ],
+      "anteriores": 0
+    },
+    {
+      "nombre": "CAMPEÓN REGULAR",
+      "competiciones": [
+        "carrefour-hypermotion"
+      ],
+      "anteriores": 0
+    }
+  ],
+  "notas_trofeos": []
+}

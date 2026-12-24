@@ -1,0 +1,15 @@
+{
+  "titulo": "III LIGA CONFERENCIA NORTE",
+  "club": "contenido/clubes/act-violentina.json",
+  "competicion": "liga-conferencia-norte",
+  "periodo": "Invierno 2026",
+  "imagen": "/assets/trofeos/iii-liga-conferencia-norte.avif",
+  "alt_imagen": "Trofeo III LIGA CONFERENCIA NORTE",
+  "nota_imagen": "",
+  "orden_competicion": 3,
+  "contabilizar": true,
+  "orden_palmares": 4,
+  "nota_palmares": "",
+  "orden_club": 3,
+  "nota_ficha": ""
+}

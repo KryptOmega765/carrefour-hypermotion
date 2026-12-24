@@ -1,0 +1,15 @@
+{
+  "titulo": "II TAÇA DA CARREFOUR",
+  "club": "contenido/clubes/real-zespri.json",
+  "competicion": "taca-da-carrefour",
+  "periodo": "Temporada 24/25",
+  "imagen": "/assets/trofeos/ii-taca-da-carrefour.avif",
+  "alt_imagen": "Trofeo II TAÇA DA CARREFOUR",
+  "nota_imagen": "Imagen de la misma edición en otra ficha.",
+  "orden_competicion": 3,
+  "contabilizar": false,
+  "orden_palmares": 24,
+  "nota_palmares": "",
+  "orden_club": 2,
+  "nota_ficha": "Imagen de la misma edición en otra ficha."
+}

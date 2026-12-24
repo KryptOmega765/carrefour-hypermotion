@@ -1,0 +1,37 @@
+<main class="contenedor pagina-interior">
+        <section class="titulo-pagina">
+            <h1>$titulo</h1>
+            <p>$introduccion</p>
+        </section>
+
+        <div class="reglamento-resumen">
+            <!-- Documento original, almacenado en el proyecto para consultar sin conexión. -->
+            <section class="tarjeta panel ficha-reglamento">
+                <img class="portada-reglamento" src="$portada" alt="Portada del Código de Normas Oficial de la F.N.F. Balompédica Hypermotion">
+                <div class="contenido-reglamento">
+                    <p class="subtitulo">Documento oficial</p>
+                    <h2>$documento</h2>
+                    <p>PDF completo · $paginas páginas</p>
+                    <div class="acciones-reglamento">
+                        <a class="boton" href="$pdf" target="_blank" rel="noopener noreferrer">Abrir PDF ↗</a>
+                        <a class="boton-secundario" href="$pdf" download="CODIGO DE NORMAS - CARREFOUR HYPERMOTION.pdf">Descargar PDF ↓</a>
+                    </div>
+                </div>
+            </section>
+
+            <nav class="tarjeta panel indice-reglamento" aria-labelledby="titulo-indice">
+                <h2 id="titulo-indice">Índice del reglamento</h2>
+                <ol class="bloques-reglamento">$bloques</ol>
+            </nav>
+        </div>
+
+        <section class="tarjeta panel visor-reglamento" aria-labelledby="titulo-visor">
+            <div class="encabezado-vitrina">
+                <h2 id="titulo-visor">Consulta el documento</h2>
+                <a class="enlace-texto" href="$pdf" target="_blank" rel="noopener noreferrer">Abrir en otra pestaña ↗</a>
+            </div>
+            <object class="pdf-reglamento" data="$pdf" type="application/pdf" aria-label="Código de Normas Oficial en PDF">
+                <p>Si tu navegador no muestra documentos PDF, <a class="enlace-texto" href="$pdf" target="_blank" rel="noopener noreferrer">abre el reglamento completo aquí.</a></p>
+            </object>
+        </section>
+    </main>
