@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>$titulo | Carrefour Hypermotion</title>
-    <link rel="stylesheet" href="${prefijo}styles.css">
+    <link rel="stylesheet" href="${prefijo}styles.css?v=0.9.1">
     <link rel="icon" href="${prefijo}assets/league.avif">
 </head>
 <body>
@@ -13,11 +13,23 @@
         <div class="banner-liga">
             <img src="${prefijo}assets/banner-cabecera.webp" alt="Carrefour Hypermotion">
         </div>
-        <nav class="menu-principal" aria-label="Menú principal">
+        <nav class="menu-principal menu-escritorio" aria-label="Menú principal">
             <ul>
 $menu
             </ul>
         </nav>
+        <!-- Menú táctil nativo: se abre y se cierra sin JavaScript. -->
+        <details class="menu-movil">
+            <summary>
+                <span class="menu-movil-icono" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span>Menú</span>
+            </summary>
+            <nav class="menu-principal" aria-label="Menú principal móvil">
+                <ul>
+$menu
+                </ul>
+            </nav>
+        </details>
     </header>
 
     $contenido
