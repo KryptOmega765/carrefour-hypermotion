@@ -5,10 +5,10 @@
   "orden": 6,
   "escudo": "/assets/hispalis.avif",
   "color": "#56aa6e",
-  "descripcion": "El equipo verdiblanco vuelve a su casa tras 15 años de deambular por territorios que no eran los suyos. Y lo hace más fuerte que nunca, con una inversión potente y una masa social que lleva esperando esta vuelta como la marcha de un hijo a la guerra, con muchas ganas de volver a empezar y de recuperar el tiempo perdido.",
+  "descripcion": "El equipo verdiblanco **vuelve a su casa tras 15 años** de deambular por territorios que no eran los suyos. Y lo hace más fuerte que nunca, con una inversión potente y una masa social que lleva esperando esta vuelta como la marcha de un hijo a la guerra, con muchas ganas de volver a empezar y de recuperar el tiempo perdido.",
   "temporadas": 2,
   "historia": [
-    "El Real Hispalís Balompié es una franquicia histórica de la ciudad de Sevilla que ha vuelto a casa en la temporada 25/26. Tras disputar la primera edición de la Carrefour Hypermotion como Real Estepona Balompié (ciudad que acogió a la franquicia hace 15 años a base de talonario), los antiguos dueños del club sevillano consiguieron comprar y pasar el filtro auditor de la Carrefour Hypermotion a última hora. Uno de los clubes con más salero en el ámbito español vuelve a su lugar y vuelve con más fuerza que nunca para hacer frente a una antigua pendiente, y no solo por compartir colores: el Anfa Wydad"
+    "El Real Hispalís Balompié es una **franquicia histórica de la ciudad de Sevilla (Andalucía)** que ha vuelto a casa en la temporada 25/26. Tras disputar la primera edición de la Carrefour Hypermotion como **Real Estepona Balompié** (ciudad que acogió a la franquicia hace 15 años a base de talonario), los antiguos dueños del club sevillano consiguieron comprar y pasar el filtro auditor de la Carrefour Hypermotion a última hora. Uno de los clubes con más salero en el ámbito español vuelve a su lugar y vuelve con más fuerza que nunca para hacer frente a una antigua pendiente, y no solo por compartir colores: el **Anfa Wydad**"
   ],
   "titulo_datos": "¿Qué debes saber de los \"Hispanos\" o los \"Verdiblancos\"?",
   "datos": [
@@ -18,7 +18,7 @@
     },
     {
       "titulo": "UNA TRADICIÓN SIN MEDIDA",
-      "texto": "El Real Balompié ha sido uno de los Cinco Grandes en la historia del fútbol español junto al Athletic Nuxor, el Real Retiro C.F., el Racing de Bilbao y el Club Atlético Valencia. Tendrá pequeñas rivalidades con los clubes de Madrid y Barcelona."
+      "texto": "El Real Balompié ha sido uno de los Cinco Grandes en la historia del fútbol español junto al Athletic Nuxor, el Real Retiro C.F., el Racing de Bilbao y el Club Atlético Valencia. Mantiene una pequeña rivalidad con el Real Retiro, club matriz del Real Turtle."
     },
     {
       "titulo": "\"EL COLISEO DE LOS DESEOS\"",
@@ -38,32 +38,32 @@
     },
     {
       "tipo": "rival",
-      "equipo": "contenido/clubes/athletic-nuxor.json",
-      "descripcion": "Rivalidad menor con el histórico club de Barcelona."
+      "equipo": "contenido/clubes/real-turtle.json",
+      "descripcion": "Rivalidad menor con el Real Retiro, club matriz del Turtle."
     },
     {
       "tipo": "rival",
-      "equipo": "contenido/clubes/real-turtle.json",
-      "descripcion": "Rivalidad menor con el Real Retiro, club matriz del Turtle."
+      "equipo": "contenido/clubes/real-zespri.json",
+      "descripcion": "Pendiente del motivo de la Rivalidad"
     }
   ],
   "contadores_historicos": [
     {
-      "nombre": "CAMPEÓN REGULAR",
+      "nombre": "Campeón Regular",
       "competiciones": [
         "carrefour-hypermotion"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "TAÇAS HYPERMOTION",
+      "nombre": "Taças Hypermotion",
       "competiciones": [
         "taca-da-carrefour"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "LIGAS CONFERENCIA",
+      "nombre": "Ligas Conferencia Norte/Sur",
       "competiciones": [
         "liga-conferencia-norte",
         "liga-conferencia-sur"
@@ -71,7 +71,7 @@
       "anteriores": 0
     },
     {
-      "nombre": "COPAS DE LIGA",
+      "nombre": "Copas de Liga",
       "competiciones": [
         "copa-norte",
         "copa-sur"
@@ -79,49 +79,49 @@
       "anteriores": 0
     },
     {
-      "nombre": "CHAMPIONS PRICA",
+      "nombre": "Champions PRICA",
       "competiciones": [
         "champions-league-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "CONFERENCE PRICA",
+      "nombre": "Conference PRICA",
       "competiciones": [
         "conference-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "RECOPA",
+      "nombre": "Recopa Hipersol",
       "competiciones": [
         "recopa-hipersol"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "SUPERCOPA TAÇA",
+      "nombre": "Supercopa Melhor Taçador",
       "competiciones": [
         "melhor-tacador-supercopa-melhor-tacador"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "SUPERCOPA PRICA",
+      "nombre": "Supercopa PRICA",
       "competiciones": [
         "supercopa-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "INTERTOTO MARKET",
+      "nombre": "Intertoto Market",
       "competiciones": [
         "intertoto-market"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "COPA CAPARRÓS",
+      "nombre": "Copa Caparrós (Amateur)",
       "competiciones": [
         "copa-caparros"
       ],

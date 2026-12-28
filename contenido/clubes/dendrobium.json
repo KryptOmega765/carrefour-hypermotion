@@ -5,10 +5,10 @@
   "orden": 16,
   "escudo": "/assets/dendrobium.avif",
   "color": "#e714bf",
-  "descripcion": "Los melillenses son el club con más junte de raíces de todo el panorama Hypermotion: filipinas, africanas, algecireñas... Y ese crisol de historias, nace la flor rosada que da forma a un club fundador de la C. Hypermotion. Clic en el Nombre para saber más de los Filipinos",
+  "descripcion": "Los melillenses son el club con más junte de raíces de todo el panorama Hypermotion: filipinas, africanas, algecireñas... Y ese crisol de historias, nace la flor rosada que da forma a un **club fundador de la C. Hypermotion**. Clic en el Nombre para saber más de los Filipinos",
   "temporadas": 2,
   "historia": [
-    "El Dendrobium F.C. es uno de los clubes fundadores de la C. Hypermotion. El equipo tiene su origen en dos puntos: Melilla (España), donde tiene una afición muy fiel así como en ciudades cercanas rifeñas y donde está su estadio, y Manila (Filipinas) de donde son los dueños y familia fundadora (la familia Aquino-Sy) que mantienen un vínculo muy fuerte con la ciudad a nivel familiar y sentimental."
+    "El Dendrobium F.C. es uno de los **clubes fundadores de la C. Hypermotion**. El equipo tiene su origen en dos puntos: **Melilla (España)**, donde tiene una afición muy fiel así como en ciudades cercanas rifeñas y donde está su estadio, y **Manila (Filipinas)** de donde son los dueños y familia fundadora (la familia Aquino-Sy) que mantienen un vínculo muy fuerte con la ciudad a nivel familiar y sentimental."
   ],
   "titulo_datos": "¿Qué debes saber de los \"Filipinos\" o los \"Floridos\"?",
   "datos": [
@@ -59,14 +59,14 @@
   ],
   "contadores_historicos": [
     {
-      "nombre": "TAÇAS HYPERMOTION",
+      "nombre": "Taças Hypermotion",
       "competiciones": [
         "taca-da-carrefour"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "SUPERCOPAS HYPERMOTION",
+      "nombre": "Supercopas Hypermotion",
       "competiciones": [
         "supercopa-prica",
         "melhor-tacador-supercopa-melhor-tacador"
@@ -74,49 +74,49 @@
       "anteriores": 0
     },
     {
-      "nombre": "CONFERENCE PRICA",
+      "nombre": "Conference PRICA",
       "competiciones": [
         "conference-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "CHAMPIONS PRICA",
+      "nombre": "Champions PRICA",
       "competiciones": [
         "champions-league-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "COPA CON-NORTE",
+      "nombre": "Copa Norte",
       "competiciones": [
         "copa-norte"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "COPA CON-SUR",
+      "nombre": "Copa Sur",
       "competiciones": [
         "copa-sur"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "LIGA NORTE",
+      "nombre": "Liga Conferencia Norte",
       "competiciones": [
         "liga-conferencia-norte"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "LIGA SUR",
+      "nombre": "Liga Conferencia Sur",
       "competiciones": [
         "liga-conferencia-sur"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "CAMPEÓN REGULAR",
+      "nombre": "Campeón Regular",
       "competiciones": [
         "carrefour-hypermotion"
       ],

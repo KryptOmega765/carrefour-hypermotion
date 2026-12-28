@@ -5,10 +5,10 @@
   "orden": 4,
   "escudo": "/assets/nuxor.avif",
   "color": "#244692",
-  "descripcion": "Los catalanes son los Reyes de Copas: actuales campeones de las extintas supercopas Melhor Taçador y Copa de Campeones Prica, terminó tercero en la 24/25. Clic en el Nombre para conocer a los Maestros Chocolateros",
-  "temporadas": 2,
+  "descripcion": "Los catalanes son los Reyes de Copas: conquistaron en la 24/25 la **Supercopa PRICA y la Supercopa Melhor Taçador**, y terminaron terceros. Clic en el Nombre para conocer a los Maestros Chocolateros",
+  "temporadas": 3,
   "historia": [
-    "El Athletic Nuxor F.C. es un histórico del fútbol español. Fundado por un maestro chocolatero suizo, su identidad siempre ha estado unida al país transalpino de una manera u otra. La identidad catalana y suiza impregnan el sentido y la dirección del club, el cuál ha sido uno de los clubes más ganadores de la historia del país. Desde la temporada 24/25, forma parte de la Carrefour Hypermotion."
+    "El Athletic Nuxor F.C. es un histórico del fútbol español. Fundado por un **maestro chocolatero suizo**, su identidad siempre ha estado unida al país transalpino de una manera u otra. **La identidad catalana y suiza** impregnan el sentido y la dirección del club, el cuál ha sido uno de los clubes más ganadores de la historia del país. Desde la **temporada 24/25**, forma parte de la Carrefour Hypermotion."
   ],
   "titulo_datos": "¿Qué debes saber de los \"Maestros Chocolateros\" o los \"Blaugranas\"?",
   "datos": [
@@ -22,7 +22,7 @@
     },
     {
       "titulo": "REY DE SUPERCOPAS",
-      "texto": "Actual campeón de ambas Supercopas Hypermotion extintas. Buscará ganar una Taça para poder defender su título de Rey de Supercopas al final de la temporada 25/26."
+      "texto": "En la temporada 24/25 conquistó ambas supercopas: la **Supercopa PRICA** y la **Supercopa Melhor Taçador**."
     },
     {
       "titulo": "EQUIPO QUE NECESITA GANAR",
@@ -43,8 +43,8 @@
     },
     {
       "tipo": "rival",
-      "equipo": "contenido/clubes/real-hispalis.json",
-      "descripcion": "Rivalidad menor con el histórico club de Barcelona."
+      "equipo": "contenido/clubes/atletico-chicago.json",
+      "descripcion": "Rivalidad nacida en la **Taça da Carrefour**, donde ambos clubes se han disputado el título en reiteradas ocasiones en la final."
     },
     {
       "tipo": "vinculo",
@@ -54,14 +54,14 @@
   ],
   "contadores_historicos": [
     {
-      "nombre": "TAÇAS HYPERMOTION",
+      "nombre": "Taças Hypermotion",
       "competiciones": [
         "taca-da-carrefour"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "SUPERCOPAS HYPERMOTION",
+      "nombre": "Supercopas Hypermotion",
       "competiciones": [
         "supercopa-prica",
         "melhor-tacador-supercopa-melhor-tacador"
@@ -69,49 +69,49 @@
       "anteriores": 0
     },
     {
-      "nombre": "CONFERENCE PRICA",
+      "nombre": "Conference PRICA",
       "competiciones": [
         "conference-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "CHAMPIONS PRICA",
+      "nombre": "Champions PRICA",
       "competiciones": [
         "champions-league-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "COPA CON-NORTE",
+      "nombre": "Copa Norte",
       "competiciones": [
         "copa-norte"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "COPA CON-SUR",
+      "nombre": "Copa Sur",
       "competiciones": [
         "copa-sur"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "LIGA NORTE",
+      "nombre": "Liga Conferencia Norte",
       "competiciones": [
         "liga-conferencia-norte"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "LIGA SUR",
+      "nombre": "Liga Conferencia Sur",
       "competiciones": [
         "liga-conferencia-sur"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "CAMPEÓN REGULAR",
+      "nombre": "Campeón Regular",
       "competiciones": [
         "carrefour-hypermotion"
       ],

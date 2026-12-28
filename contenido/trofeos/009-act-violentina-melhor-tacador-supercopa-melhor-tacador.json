@@ -1,10 +1,10 @@
 {
-  "titulo": "II SUPERCOPA MELHOR TAÇADOR",
+  "titulo": "II Supercopa Melhor Taçador",
   "club": "contenido/clubes/act-violentina.json",
   "competicion": "melhor-tacador-supercopa-melhor-tacador",
   "periodo": "Temporada 25/26",
   "imagen": "/assets/trofeos/ii-supercopa-melhor-tacador.avif",
-  "alt_imagen": "Trofeo II SUPERCOPA MELHOR TAÇADOR",
+  "alt_imagen": "Trofeo II Supercopa Melhor Taçador",
   "nota_imagen": "",
   "orden_competicion": 2,
   "contabilizar": true,

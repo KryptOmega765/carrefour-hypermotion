@@ -5,10 +5,10 @@
   "orden": 10,
   "escudo": "/assets/anfa.avif",
   "color": "#203115",
-  "descripcion": "El equipo marroquí vuelve a repetir un año más en la Carrefour Hypermotion, manejando un palmarés envidiable: dos copas y una final entrando a mitad de temporada 24/25. Clic en el Nombre para saber más sobre los Amazigh",
+  "descripcion": "El equipo marroquí vuelve a repetir un año más en la Carrefour Hypermotion, manejando un palmarés envidiable: **dos copas y una final** entrando a mitad de temporada 24/25. Clic en el Nombre para saber más sobre los Amazigh",
   "temporadas": 2,
   "historia": [
-    "El Anfa Wydad A.C. es el equipo de Casablanca por antonomasia. Nació como símbolo de lucha frente a la ocupación francesa en el siglo XX de Marruecos. Su nombre procede de Anfa, el primer nombre en bereber de la ciudad de Casablanca, y Wydad, que significa amor profundo o sincero en árabe, buscando siempre ese carácter de lucha desde la fe, y no la agresióin. Su paso la temporada 24/25 por la Carrefour Hypermotion fue espectacular, y pretende revalidarlo de nuevo."
+    "El Anfa Wydad A.C. es el equipo de Casablanca por antonomasia. Nació como **símbolo de lucha frente a la ocupación francesa** en el siglo XX de Marruecos. Su nombre procede de **Anfa, el primer nombre en bereber de la ciudad de Casablanca**, y **Wydad, que significa amor profundo o sincero** en árabe, buscando siempre ese carácter de lucha desde la fe, y no la agresióin. Su paso la temporada 24/25 por la Carrefour Hypermotion fue espectacular, y pretende revalidarlo de nuevo."
   ],
   "titulo_datos": "¿Qué debes saber de los \"Creyentes\" o los \"Amazigh\"?",
   "datos": [
@@ -44,21 +44,21 @@
   ],
   "contadores_historicos": [
     {
-      "nombre": "CAMPEÓN REGULAR",
+      "nombre": "Campeón Regular",
       "competiciones": [
         "carrefour-hypermotion"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "TAÇAS HYPERMOTION",
+      "nombre": "Taças Hypermotion",
       "competiciones": [
         "taca-da-carrefour"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "LIGAS CONFERENCIA",
+      "nombre": "Ligas Conferencia Norte/Sur",
       "competiciones": [
         "liga-conferencia-norte",
         "liga-conferencia-sur"
@@ -66,7 +66,7 @@
       "anteriores": 0
     },
     {
-      "nombre": "COPAS DE LIGA",
+      "nombre": "Copas de Liga",
       "competiciones": [
         "copa-norte",
         "copa-sur"
@@ -74,49 +74,49 @@
       "anteriores": 0
     },
     {
-      "nombre": "CHAMPIONS PRICA",
+      "nombre": "Champions PRICA",
       "competiciones": [
         "champions-league-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "CONFERENCE PRICA",
+      "nombre": "Conference PRICA",
       "competiciones": [
         "conference-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "RECOPA",
+      "nombre": "Recopa Hipersol",
       "competiciones": [
         "recopa-hipersol"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "SUPERCOPA TAÇA",
+      "nombre": "Supercopa Melhor Taçador",
       "competiciones": [
         "melhor-tacador-supercopa-melhor-tacador"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "SUPERCOPA PRICA",
+      "nombre": "Supercopa PRICA",
       "competiciones": [
         "supercopa-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "INTERTOTO MARKET",
+      "nombre": "Intertoto Market",
       "competiciones": [
         "intertoto-market"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "TROFEO MARE NOSTRUM",
+      "nombre": "Trofeo Mare Nostrum",
       "competiciones": [
         "trofeo-mare-nostrum"
       ],

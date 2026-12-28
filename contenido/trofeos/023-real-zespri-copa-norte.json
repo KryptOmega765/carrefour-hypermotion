@@ -1,10 +1,10 @@
 {
-  "titulo": "II COPA NORTE",
+  "titulo": "II Copa Norte",
   "club": "contenido/clubes/real-zespri.json",
   "competicion": "copa-norte",
   "periodo": "Verano 2026",
   "imagen": "/assets/trofeos/ii-copa-norte.avif",
-  "alt_imagen": "Trofeo II COPA NORTE",
+  "alt_imagen": "Trofeo II Copa Norte",
   "nota_imagen": "",
   "orden_competicion": 2,
   "contabilizar": true,

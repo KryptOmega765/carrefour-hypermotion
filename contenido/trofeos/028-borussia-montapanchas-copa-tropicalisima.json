@@ -1,10 +1,10 @@
 {
-  "titulo": "I COPA TROPICALÍSIMA",
+  "titulo": "I Copa Tropicalísima (Amateur)",
   "club": "contenido/clubes/borussia-montapanchas.json",
   "competicion": "copa-tropicalisima",
   "periodo": "2026",
   "imagen": "/assets/trofeos/i-copa-tropicalisima.avif",
-  "alt_imagen": "Trofeo I COPA TROPICALÍSIMA",
+  "alt_imagen": "Trofeo I Copa Tropicalísima (Amateur)",
   "nota_imagen": "",
   "orden_competicion": 1,
   "contabilizar": true,

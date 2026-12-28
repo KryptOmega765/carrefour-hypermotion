@@ -1,0 +1,43 @@
+CARREFOUR HYPERMOTION · 0.10.0
+==============================
+Complemento al LEEME de la versión 0.9.
+Esta actualización conserva la generación estática, la adaptación móvil
+0.9.1 y vuestro flujo de GitHub Pages + Pages CMS.
+No requiere instalar paquetes adicionales para generar.
+
+CONTENIDO EDITABLE
+- El Pasillo · presentación: texto introductorio y regla del debate.
+- El Pasillo · debates: titulares, fechas, autor, texto y dos clubes.
+  Selecciona dos clubes distintos para mostrar sus escudos; puedes
+  dejar ambos vacíos para un debate general o subir una imagen propia.
+  Guardar genera la página y el acceso desde El Pasillo.
+- Música · Mynorr: presentación y lista de temas. Introduce el enlace
+  HTTPS de YouTube (watch, youtu.be o embed) y, si lo conoces, el nombre.
+  Coloca el nuevo lanzamiento en la primera posición; aparece bajo
+  «Último Tema». Los demás se muestran en «Más temas».
+- Negritas: escribe **palabras importantes** en los campos de texto
+  (párrafos, descripción, resumen, historia y cuerpo de artículos).
+  No se permite HTML arbitrario en esos campos.
+- Trofeos: usa los nombres oficiales con ediciones romanas cuando
+  proceda: III Liga Conferencia Sur, II Copa Norte, I Supercopa PRICA.
+  Mantén PRICA siempre en mayúsculas.
+
+Las noticias antiguas de Ley Rumana se conservan en contenido/rumores/
+como archivo de trabajo, pero no se publican como artículos; sus URL
+redirigen a El Pasillo. No borres los registros históricos ni sus assets
+sin acordarlo con la organización.
+
+La música se reproduce desde YouTube, no se aloja en este sitio.
+El enlace oculto queda accesible a las personas que visiten la página
+cuando se publique. YouTube puede impedir el reproductor en file:// o
+según las restricciones del vídeo; se incluye un enlace directo.
+
+PRUEBA EN LOCAL
+Desde la raíz, ejecuta «py generar.py» (Windows) o
+«python3 generar.py» (Linux/macOS) y abre web/index.html.
+Para comprobar el vídeo con un origen HTTP local:
+  Windows: py -m http.server 8000 --bind 127.0.0.1 --directory web
+  Linux:   python3 -m http.server 8000 --bind 127.0.0.1 --directory web
+Luego visita http://127.0.0.1:8000/ y cierra con Ctrl+C.
+
+No se modifica el workflow de GitHub ni los permisos del administrador.

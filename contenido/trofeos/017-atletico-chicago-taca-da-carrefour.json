@@ -1,10 +1,10 @@
 {
-  "titulo": "I TAÇA DA CARREFOUR",
+  "titulo": "I Taça da Carrefour",
   "club": "contenido/clubes/atletico-chicago.json",
   "competicion": "taca-da-carrefour",
   "periodo": "Temporada 24/25",
   "imagen": "/assets/trofeos/i-taca-da-carrefour.avif",
-  "alt_imagen": "Trofeo I TAÇA DA CARREFOUR",
+  "alt_imagen": "Trofeo I Taça da Carrefour",
   "nota_imagen": "",
   "orden_competicion": 1,
   "contabilizar": true,

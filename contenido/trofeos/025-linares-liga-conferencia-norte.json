@@ -1,10 +1,10 @@
 {
-  "titulo": "I LIGA CONFEDERACIÓN NORTE",
+  "titulo": "I Liga Conferencia Norte",
   "club": "contenido/clubes/linares.json",
   "competicion": "liga-conferencia-norte",
   "periodo": "Invierno 2025",
   "imagen": "/assets/trofeos/i-liga-confederacion-norte.avif",
-  "alt_imagen": "Trofeo I LIGA CONFEDERACIÓN NORTE",
+  "alt_imagen": "Trofeo I Liga Conferencia Norte",
   "nota_imagen": "",
   "orden_competicion": 1,
   "contabilizar": true,

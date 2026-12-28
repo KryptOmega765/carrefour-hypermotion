@@ -5,10 +5,10 @@
   "orden": 1,
   "escudo": "/assets/violentina.avif",
   "color": "#342280",
-  "descripcion": "Nacido en la Toscana (Italia), es uno de los clubes con más historia de la Carrefour Hypermotion. Antes de su paso por la liga, tiene 10 títulos y 16 podios. En la 24/25, acaba con dos copas y un segundo puesto. Clic en el Nombre para conocer a los Viola",
+  "descripcion": "Nacido en la Toscana (Italia), es uno de los clubes con más historia de la Carrefour Hypermotion. Antes de su paso por la liga, tiene **10 títulos y 16 podios**. En la 24/25, acaba con dos copas y un segundo puesto. Clic en el Nombre para conocer a los Viola",
   "temporadas": 3,
   "historia": [
-    "El Violentina ACT nace como Yermo AC en manos de numerosos equipos pequeños de la Toscana abrumados ante la masa social y el poder de la Fiorentina AFC. En 2024, en una alianza con una escisión de la Fiorentina, los AC Violanchellos, crean el Códice Viola ACT (internacionalizado como el Surtido's Code FC), uniéndose a la Carrefour Hypermotion en la temporada 24/25. Con la disolución de la Fiorentina, el club absorbe a la entidad y crea la Asociazzione di Calcio Toscano Violentina. El objetivo: llevar a esta región italiana a la gloria."
+    "El Violentina ACT nace como **Yermo AC** en manos de numerosos equipos pequeños de la Toscana abrumados ante la masa social y el poder de la Fiorentina AFC. En 2024, en una alianza con una escisión de la Fiorentina, los AC Violanchellos, crean el **Códice Viola ACT** (internacionalizado como el Surtido's Code FC), uniéndose a la Carrefour Hypermotion en la **temporada 24/25**. Con la disolución de la Fiorentina, el club absorbe a la entidad y crea la Asociazzione di Calcio Toscano Violentina. El objetivo: llevar a esta región italiana a la gloria."
   ],
   "titulo_datos": "¿Qué debes saber de los \"Violas\" o los \"Toscanos\"?",
   "datos": [
@@ -39,26 +39,26 @@
     {
       "tipo": "rival",
       "equipo": "contenido/clubes/borussia-montapanchas.json",
-      "descripcion": "Rivalidad histórica con el Yermo F.C."
+      "descripcion": "Pendiente del motivo de la Rivalidad"
     }
   ],
   "contadores_historicos": [
     {
-      "nombre": "CAMPEÓN REGULAR",
+      "nombre": "Campeón Regular",
       "competiciones": [
         "carrefour-hypermotion"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "TAÇAS HYPERMOTION",
+      "nombre": "Taças Hypermotion",
       "competiciones": [
         "taca-da-carrefour"
       ],
       "anteriores": 2
     },
     {
-      "nombre": "LIGAS CONFERENCIA",
+      "nombre": "Ligas Conferencia Norte/Sur",
       "competiciones": [
         "liga-conferencia-norte",
         "liga-conferencia-sur"
@@ -66,7 +66,7 @@
       "anteriores": 0
     },
     {
-      "nombre": "COPAS DE LIGA",
+      "nombre": "Copas de Liga",
       "competiciones": [
         "copa-norte",
         "copa-sur"
@@ -74,49 +74,49 @@
       "anteriores": 0
     },
     {
-      "nombre": "CHAMPIONS PRICA",
+      "nombre": "Champions PRICA",
       "competiciones": [
         "champions-league-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "CONFERENCE PRICA",
+      "nombre": "Conference PRICA",
       "competiciones": [
         "conference-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "RECOPA",
+      "nombre": "Recopa Hipersol",
       "competiciones": [
         "recopa-hipersol"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "SUPERCOPA TAÇA",
+      "nombre": "Supercopa Melhor Taçador",
       "competiciones": [
         "melhor-tacador-supercopa-melhor-tacador"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "SUPERCOPA PRICA",
+      "nombre": "Supercopa PRICA",
       "competiciones": [
         "supercopa-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "INTERTOTO MARKET",
+      "nombre": "Intertoto Market",
       "competiciones": [
         "intertoto-market"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "TROFEO MARE NOSTRUM",
+      "nombre": "Trofeo Mare Nostrum",
       "competiciones": [
         "trofeo-mare-nostrum"
       ],

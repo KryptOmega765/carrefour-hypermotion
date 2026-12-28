@@ -5,10 +5,10 @@
   "orden": 15,
   "escudo": "/assets/rayados.avif",
   "color": "#0f1727",
-  "descripcion": "Los mexicanos son el club escisión del Teté. Su historia no se entiende sin entender lo que significan los orígenes del Teté FC. Quieren mantener la esencia del fútbol mexicano a toda costa. Clic en el Nombre para saber más de los Norteños.",
+  "descripcion": "Los mexicanos son el **club escisión del Teté**. Su historia no se entiende sin entender lo que significan los orígenes del Teté FC. Quieren mantener la esencia del fútbol mexicano a toda costa. Clic en el Nombre para saber más de los Norteños.",
   "temporadas": 1,
   "historia": [
-    "Tras un choque frontal entre los dos presidentes y las dos corrientes norteñas, Camilo Mayán abandona a su hermano en la dirección de Teté FC, fundando un club protesta llamado Rayados F.C. El club quiere mostrar la indiferencia ante las nuevas inversiones de grupo estadounidenses en la franquicia de Monterrey mamtriz."
+    "Tras un choque frontal entre los dos presidentes y las dos corrientes norteñas, **Camilo Mayán abandona a su hermano** en la dirección de Teté FC, **fundando un club protesta llamado Rayados F.C.** El club quiere mostrar la indiferencia ante las nuevas inversiones de grupo estadounidenses en la franquicia de Monterrey mamtriz."
   ],
   "titulo_datos": "¿Qué debes saber de los \"Rayados\" o los \"Revoltosos\"?",
   "datos": [
@@ -40,14 +40,14 @@
   ],
   "contadores_historicos": [
     {
-      "nombre": "TAÇAS HYPERMOTION",
+      "nombre": "Taças Hypermotion",
       "competiciones": [
         "taca-da-carrefour"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "SUPERCOPAS HYPERMOTION",
+      "nombre": "Supercopas Hypermotion",
       "competiciones": [
         "supercopa-prica",
         "melhor-tacador-supercopa-melhor-tacador"
@@ -55,49 +55,49 @@
       "anteriores": 0
     },
     {
-      "nombre": "CONFERENCE PRICA",
+      "nombre": "Conference PRICA",
       "competiciones": [
         "conference-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "CHAMPIONS PRICA",
+      "nombre": "Champions PRICA",
       "competiciones": [
         "champions-league-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "COPA CON-NORTE",
+      "nombre": "Copa Norte",
       "competiciones": [
         "copa-norte"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "COPA CON-SUR",
+      "nombre": "Copa Sur",
       "competiciones": [
         "copa-sur"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "LIGA NORTE",
+      "nombre": "Liga Conferencia Norte",
       "competiciones": [
         "liga-conferencia-norte"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "LIGA SUR",
+      "nombre": "Liga Conferencia Sur",
       "competiciones": [
         "liga-conferencia-sur"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "CAMPEÓN REGULAR",
+      "nombre": "Campeón Regular",
       "competiciones": [
         "carrefour-hypermotion"
       ],

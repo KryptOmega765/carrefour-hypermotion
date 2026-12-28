@@ -1,10 +1,10 @@
 {
-  "titulo": "I MELHOR TAÇADOR",
+  "titulo": "I Supercopa Melhor Taçador",
   "club": "contenido/clubes/athletic-nuxor.json",
   "competicion": "melhor-tacador-supercopa-melhor-tacador",
   "periodo": "Temporada 24/25",
   "imagen": "/assets/trofeos/ii-supercopa-melhor-tacador.avif",
-  "alt_imagen": "Trofeo I MELHOR TAÇADOR",
+  "alt_imagen": "Trofeo I Supercopa Melhor Taçador",
   "nota_imagen": "",
   "orden_competicion": 1,
   "contabilizar": true,

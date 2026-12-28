@@ -1,10 +1,10 @@
 {
-  "titulo": "II LIGA SUR",
+  "titulo": "II Liga Conferencia Sur",
   "club": "contenido/clubes/atletico-chicago.json",
   "competicion": "liga-conferencia-sur",
   "periodo": "Verano 2026",
   "imagen": "/assets/trofeos/i-liga-conferencia-sur.avif",
-  "alt_imagen": "Trofeo II LIGA SUR",
+  "alt_imagen": "Trofeo II Liga Conferencia Sur",
   "nota_imagen": "",
   "orden_competicion": 2,
   "contabilizar": true,

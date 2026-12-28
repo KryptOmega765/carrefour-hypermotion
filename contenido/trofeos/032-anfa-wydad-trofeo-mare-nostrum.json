@@ -1,10 +1,10 @@
 {
-  "titulo": "I TROFEO MARE NOSTRUM (amateur)",
+  "titulo": "I Trofeo Mare Nostrum (Amateur)",
   "club": "contenido/clubes/anfa-wydad.json",
   "competicion": "trofeo-mare-nostrum",
   "periodo": "2026",
   "imagen": "/assets/trofeos/i-trofeo-mare-nostrum-amateur.avif",
-  "alt_imagen": "Trofeo I TROFEO MARE NOSTRUM (amateur)",
+  "alt_imagen": "Trofeo I Trofeo Mare Nostrum (Amateur)",
   "nota_imagen": "",
   "orden_competicion": 1,
   "contabilizar": true,

@@ -1,10 +1,10 @@
 {
-  "titulo": "III INTERNACIONAL PRICA",
+  "titulo": "III Internacional PRICA",
   "club": "contenido/clubes/act-violentina.json",
   "competicion": "internacional-prica",
   "periodo": "Temporada 24/25",
   "imagen": "/assets/trofeos/iii-internacional-prica.avif",
-  "alt_imagen": "Trofeo III INTERNACIONAL PRICA",
+  "alt_imagen": "Trofeo III Internacional PRICA",
   "nota_imagen": "",
   "orden_competicion": 3,
   "contabilizar": false,

@@ -1783,3 +1783,179 @@ html { scroll-padding-top: 195px; }
     .banner-liga img { max-height: 2.8rem; }
     .menu-movil .menu-principal { max-height: 58vh; }
 }
+
+/* 0.10.0 · Música y El Pasillo de la Discordia.
+   Los tamaños de la versión móvil 0.9.1 se conservan. */
+.imagen-tertulia, .debate-visual {
+    background: linear-gradient(125deg,#0d284c 0%,#153c69 48%,#822935 100%);
+    color: #fff;
+}
+.duelo-escudos {
+    display: grid;
+    grid-template-columns: minmax(0,1fr) auto minmax(0,1fr);
+    gap: clamp(.55rem,2vw,1.3rem);
+    align-items: center;
+    justify-items: center;
+    width: 100%;
+    padding: clamp(1rem,3.8vw,2.4rem);
+    min-width: 0;
+}
+.escudo-debate {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: .65rem;
+    min-width: 0;
+    width: 100%;
+    text-align: center;
+    font-weight: 700;
+    line-height: 1.25;
+}
+.escudo-debate img {
+    width: min(100%,8.6rem);
+    aspect-ratio: 1;
+    object-fit: contain;
+    padding: .4rem;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px #0004;
+}
+.duelo-vs {
+    font-family: Impact,"Arial Black",Arial,sans-serif;
+    font-size: clamp(1.35rem,3vw,2.55rem);
+    font-style: italic;
+    color: #fff;
+}
+.imagen-tertulia .duelo-escudos {
+    padding: 1rem;
+    gap: .6rem;
+}
+.duelo-sin-imagen {
+    min-height: 150px;
+    padding: 1.5rem;
+    display: grid;
+    place-items: center;
+    font-weight: 700;
+    text-align: center;
+}
+.norma-pasillo {
+    border-left: 4px solid var(--rojo);
+    margin-top: 1rem;
+    padding: .5rem .85rem;
+    color: var(--texto-secundario);
+}
+.seccion-debates > h2, .ultimo-tema > h2, .archivo-musica > h2 {
+    color: var(--azul-oscuro);
+    margin: 0 0 .8rem;
+    font-size: clamp(1.25rem,2.4vw,1.6rem);
+}
+.debate-visual {
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    min-height: 180px;
+}
+.debate-visual > img {
+    width: 100%;
+    height: auto;
+    max-height: 350px;
+    object-fit: contain;
+}
+.debate .tarjeta-contenido > .boton {
+    margin-top: .75rem;
+}
+.articulo-debate .debate-visual {
+    border-radius: 9px;
+    margin: 1.3rem 0;
+}
+.equipos-debate {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .6rem 1rem;
+    border-top: 1px solid var(--borde);
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+}
+.equipos-debate a {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    color: var(--azul);
+    font-weight: 700;
+}
+.equipos-debate img {
+    width: 2rem;
+    height: 2rem;
+    object-fit: contain;
+}
+.acceso-musica {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .75rem 1.25rem;
+    padding: 1.2rem;
+    margin-top: 1.35rem;
+    border-left: 4px solid var(--azul);
+}
+.acceso-musica:hover { border-color: var(--azul); }
+.acceso-musica h2 { color: var(--azul); font-size: 1.25rem; margin: 0; }
+.acceso-musica p { color: var(--texto-secundario); margin: .2rem 0 0; }
+.acceso-musica .acceso-enlace { margin: 0 0 0 auto; align-self: center; }
+.nota-musical {
+    display: grid;
+    place-items: center;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 9px;
+    background: var(--azul);
+    color: #fff;
+    font-size: 1.7rem;
+    flex-shrink: 0;
+}
+.musica-destacada {
+    display: grid;
+    grid-template-columns: minmax(0, .8fr) minmax(0, 1.3fr);
+    gap: 1.5rem;
+    align-items: start;
+}
+.perfil-artista {
+    border-top: 5px solid var(--rojo);
+}
+.perfil-artista h2 {
+    color: var(--azul-oscuro);
+    font-size: clamp(2rem,4vw,3rem);
+    line-height: 1.15;
+}
+.perfil-artista p:not(.subtitulo) { line-height: 1.65; }
+.tema-musical { min-width: 0; }
+.tema-musical h3 {
+    color: var(--azul-oscuro);
+    font-size: 1.13rem;
+    margin: 0 0 .8rem;
+}
+.video-musica {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #111827;
+    border-radius: 8px;
+    overflow: hidden;
+}
+.video-musica iframe { display: block; width: 100%; height: 100%; border: 0; }
+.acciones-musica { margin-top: 1rem; }
+.archivo-musica { margin-top: 1.5rem; }
+.rejilla-temas {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 1.2rem;
+}
+@media (max-width: 760px),
+       (max-width: 1100px) and (orientation: portrait) and (hover: none) and (pointer: coarse),
+       (max-width: 1100px) and (max-height: 600px) and (hover: none) and (pointer: coarse) {
+    .musica-destacada, .rejilla-temas { grid-template-columns: minmax(0,1fr); gap: 1.15rem; }
+    .acceso-musica .acceso-enlace { margin: 0; flex-basis: 100%; }
+    .debate-visual { min-height: 0; }
+    .escudo-debate img { padding: .3rem; }
+    .escudo-debate span { font-size: .85rem; overflow-wrap: anywhere; }
+    .duelo-escudos { gap: .55rem; padding: 1rem .7rem; }
+    .duelo-vs { font-size: 1.65rem; }
+}

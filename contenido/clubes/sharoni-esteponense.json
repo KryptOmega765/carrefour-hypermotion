@@ -5,10 +5,10 @@
   "orden": 9,
   "escudo": "/assets/sharoni.avif",
   "color": "#e77c2d",
-  "descripcion": "El equipo de Países Bajos es una entidad con mucha historia en Europa. Mítico club de los años 80's, se conoce como la \"Naranja Mecánica\", obtuvo su nombre tras ser herederos de la selección nacional de su país. Clic en el Nombre para saber más sobre los Azafranados.",
+  "descripcion": "El equipo de Países Bajos es una entidad con mucha historia en Europa. Mítico club de los años 80's, se conoce como la \"**Naranja Mecánica**\", obtuvo su nombre tras ser herederos de la selección nacional de su país. Clic en el Nombre para saber más sobre los Azafranados.",
   "temporadas": 2,
   "historia": [
-    "El Sharoni Esteponense C.F. es el resultado de la fusión de dos equipos históricos: el A.F.C. Volendam de Países Bajos y la S.A.D. Estepona C.F. El equipo neerlandés, ganador de 3 Champions, donde se dió a la luz a Johan Cruijff, no tenía forma de conseguir un cupo extranjero para entrar en la C. Hypermotion. Así que haciendo uso de las buenas relaciones de la SAD costasoleña, con pasado en la 24/25 en la primera edición de la Liga, la \"Sharoni Mecánica\" entra para marcar su sello de fútbol total."
+    "El Sharoni Esteponense C.F. es el resultado de la **fusión de dos equipos históricos**: el **A.F.C. Volendam de Países Bajos y la S.A.D. Estepona C.F.** El equipo neerlandés, ganador de 3 Champions, donde se dió a la luz a Johan Cruijff, no tenía forma de conseguir un cupo extranjero para entrar en la C. Hypermotion. Así que haciendo uso de las buenas relaciones de la SAD costasoleña, con pasado en la 24/25 en la primera edición de la Liga, la \"**Sharoni Mecánica**\" entra para marcar su sello de fútbol total."
   ],
   "titulo_datos": "¿Qué debes saber de los \"Azafranes\" o los \"Kosher\"?",
   "datos": [
@@ -37,6 +37,11 @@
       "descripcion": "Rivalidad desde el respeto y la cultura, según la ficha del Sharoni."
     },
     {
+      "tipo": "rival",
+      "equipo": "contenido/clubes/borussia-montapanchas.json",
+      "descripcion": "En el lore, Sharoni es conocido en Países Bajos como «el equipo de los judíos» por el apoyo de esa comunidad. Las raíces alemanas de Montapanchas remiten a la memoria de la persecución antisemita durante el nazismo. La rivalidad se limita al terreno deportivo, desde el respeto."
+    },
+    {
       "tipo": "vinculo",
       "equipo": "contenido/clubes/athletic-nuxor.json",
       "descripcion": "Historia compartida a través de Johan Cruijff y el Dream Equipé."
@@ -44,14 +49,14 @@
   ],
   "contadores_historicos": [
     {
-      "nombre": "TAÇAS HYPERMOTION",
+      "nombre": "Taças Hypermotion",
       "competiciones": [
         "taca-da-carrefour"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "SUPERCOPAS HYPERMOTION",
+      "nombre": "Supercopas Hypermotion",
       "competiciones": [
         "supercopa-prica",
         "melhor-tacador-supercopa-melhor-tacador"
@@ -59,56 +64,54 @@
       "anteriores": 0
     },
     {
-      "nombre": "CONFERENCE PRICA",
+      "nombre": "Conference PRICA",
       "competiciones": [
         "conference-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "CHAMPIONS PRICA",
+      "nombre": "Champions PRICA",
       "competiciones": [
         "champions-league-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "COPA CON-NORTE",
+      "nombre": "Copa Norte",
       "competiciones": [
         "copa-norte"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "COPA CON-SUR",
+      "nombre": "Copa Sur",
       "competiciones": [
         "copa-sur"
       ],
-      "anteriores": 1
+      "anteriores": 0
     },
     {
-      "nombre": "LIGA NORTE",
+      "nombre": "Liga Conferencia Norte",
       "competiciones": [
         "liga-conferencia-norte"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "LIGA SUR",
+      "nombre": "Liga Conferencia Sur",
       "competiciones": [
         "liga-conferencia-sur"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "CAMPEÓN REGULAR",
+      "nombre": "Campeón Regular",
       "competiciones": [
         "carrefour-hypermotion"
       ],
       "anteriores": 0
     }
   ],
-  "notas_trofeos": [
-    "La web original atribuye también alguna de estas ediciones a otro club. Pendiente de comprobación."
-  ]
+  "notas_trofeos": []
 }

@@ -1,10 +1,10 @@
 {
-  "titulo": "II CARREFOUR HYPERMOTION",
+  "titulo": "II Carrefour Hypermotion",
   "club": "contenido/clubes/act-violentina.json",
   "competicion": "carrefour-hypermotion",
   "periodo": "Temporada 25/26",
   "imagen": "/assets/trofeos/ii-carrefour-hypermotion.avif",
-  "alt_imagen": "Trofeo II CARREFOUR HYPERMOTION",
+  "alt_imagen": "Trofeo II Carrefour Hypermotion",
   "nota_imagen": "",
   "orden_competicion": 2,
   "contabilizar": true,

@@ -1,10 +1,10 @@
 {
-  "titulo": "VI TAÇA DA CARREFOUR",
+  "titulo": "VI Taça da Carrefour",
   "club": "contenido/clubes/anfa-wydad.json",
   "competicion": "taca-da-carrefour",
-  "periodo": "TEMPORADA 24/25",
+  "periodo": "Temporada 24/25",
   "imagen": "/assets/trofeos/vi-taca-da-carrefour.avif",
-  "alt_imagen": "Trofeo VI TAÇA DA CARREFOUR",
+  "alt_imagen": "Trofeo VI Taça da Carrefour",
   "nota_imagen": "",
   "orden_competicion": 5,
   "contabilizar": true,

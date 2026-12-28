@@ -1,10 +1,10 @@
 {
-  "titulo": "I COPA SUR",
+  "titulo": "I Copa Sur",
   "club": "contenido/clubes/piratas-del-estrecho.json",
   "competicion": "copa-sur",
   "periodo": "Invierno 2025",
   "imagen": "/assets/trofeos/i-copa-sur.avif",
-  "alt_imagen": "Trofeo I COPA SUR",
+  "alt_imagen": "Trofeo I Copa Sur",
   "nota_imagen": "",
   "orden_competicion": 1,
   "contabilizar": true,

@@ -1,10 +1,10 @@
 {
-  "titulo": "I SUPERCOPA PRICA",
+  "titulo": "II Supercopa PRICA",
   "club": "contenido/clubes/act-violentina.json",
   "competicion": "supercopa-prica",
-  "periodo": "Temporada 26/27",
+  "periodo": "Temporada 25/26",
   "imagen": "/assets/trofeos/i-supercopa-prica.avif",
-  "alt_imagen": "Trofeo I SUPERCOPA PRICA",
+  "alt_imagen": "Trofeo II Supercopa PRICA",
   "nota_imagen": "",
   "orden_competicion": 2,
   "contabilizar": true,

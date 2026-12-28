@@ -24,6 +24,7 @@ content:
     required: true
   - name: parrafos
     label: Párrafos de bienvenida
+    description: 'Usa **texto** para resaltar palabras en negrita.'
     type: text
     required: true
     list: true
@@ -41,8 +42,8 @@ content:
           label: Gazzetta
         - value: lore-hypermotion.html
           label: Equipos
-        - value: la-ley-rumana.html
-          label: La Ley Rumana
+        - value: pasillo-de-las-galletas.html
+          label: El Pasillo de las Galletas
     - name: titulo
       label: Título
       type: string
@@ -54,7 +55,7 @@ content:
     - name: imagen
       label: Imagen
       type: image
-      required: true
+      description: 'Para El Pasillo de las Galletas, dejar vacía para mostrar los escudos del último debate.'
       options:
         extensions:
         - jpg
@@ -139,6 +140,7 @@ content:
     description: 'Ejemplo: #1e7c52'
   - name: descripcion
     label: Presentación breve en Equipos
+    description: 'Usa **texto** para resaltar palabras en negrita.'
     type: text
     required: true
   - name: temporadas
@@ -151,6 +153,7 @@ content:
       step: 1
   - name: historia
     label: Historia e identidad (párrafos)
+    description: 'Usa **texto** para resaltar palabras en negrita.'
     type: text
     list: true
   - name: titulo_datos
@@ -225,7 +228,7 @@ content:
     label: Nombre de la edición
     type: string
     required: true
-    description: 'Ej.: LIGA CONFERENCIA SUR'
+    description: 'Ej.: III Liga Conferencia Sur, II Copa Norte, I Supercopa PRICA.'
   - name: club
     label: Club campeón
     type: reference
@@ -264,9 +267,9 @@ content:
       - value: melhor-tacador-supercopa-melhor-tacador
         label: Supercopa Melhor Taçador
       - value: copa-caparros
-        label: Copa Caparrós
+        label: Copa Caparrós (Amateur)
       - value: copa-tropicalisima
-        label: Copa Tropicalísima
+        label: Copa Tropicalísima (Amateur)
       - value: trofeo-mare-nostrum
         label: Trofeo Mare Nostrum
       - value: trofeo-iberoamericano
@@ -368,15 +371,35 @@ content:
     type: string
   operations:
     rename: false
-- name: rumores
-  label: La Ley Rumana · artículos
+- name: pasillo
+  label: El Pasillo de las Galletas · presentación
+  type: file
+  path: contenido/pasillo.json
+  format: json
+  operations: false
+  fields:
+  - name: titulo
+    label: Nombre de la sección
+    type: string
+    required: true
+  - name: introduccion
+    label: Introducción
+    type: text
+    required: true
+    description: 'Usa **texto** para resaltar palabras en negrita.'
+  - name: norma
+    label: Regla del debate
+    type: text
+    required: true
+- name: tertulia
+  label: El Pasillo de las Galletas · debates
   type: collection
-  path: contenido/rumores
+  path: contenido/tertulia
   format: json
   filename: '{year}-{month}-{day}-{primary}.json'
   subfolders: false
   create:
-    label: Añadir rumor
+    label: Añadir debate
   view:
     primary: titulo
     fields:
@@ -388,28 +411,41 @@ content:
     type: string
     required: true
   - name: categoria
-    label: Categoría
+    label: Categoría (Rivalidades, Vínculos, Previa, Debate...)
     type: string
     required: true
-    default: Mercado
+    default: Rivalidades
   - name: autor
     label: Autor
     type: string
     required: true
-    default: Fabrizio Rumano
+    default: Redacción Hypermotion
   - name: fecha
     label: Fecha de publicación
     type: date
     required: true
     options:
       format: yyyy-MM-dd
-  - name: fecha_texto
-    label: Fecha visible personalizada (opcional; vacío = automática)
-    type: string
+  - name: club_a
+    label: Primer club (opcional)
+    description: 'Selecciona los dos clubes para componer los escudos. Si es un debate general, deja ambos vacíos.'
+    type: reference
+    options:
+      collection: clubes
+      value: '{path}'
+      label: '{primary}'
+      search: nombre
+  - name: club_b
+    label: Segundo club (opcional)
+    type: reference
+    options:
+      collection: clubes
+      value: '{path}'
+      label: '{primary}'
+      search: nombre
   - name: imagen
-    label: Imagen principal
+    label: Imagen alternativa a los escudos (opcional)
     type: image
-    required: true
     options:
       extensions:
       - jpg
@@ -419,13 +455,10 @@ content:
       - avif
       - gif
   - name: alt
-    label: Texto alternativo para la lista
-    type: string
-  - name: alt_articulo
-    label: Texto alternativo del artículo
+    label: Texto alternativo de la imagen
     type: string
   - name: resumen
-    label: Entradilla o resumen
+    label: Entradilla
     type: text
     required: true
   - name: cuerpo
@@ -433,11 +466,46 @@ content:
     type: text
     required: true
     list: true
+    description: 'Usa **texto** para resaltar palabras en negrita.'
   - name: fuente
-    label: Enlace original (opcional)
+    label: Enlace externo (opcional)
     type: string
   operations:
     rename: false
+- name: musica
+  label: Música · Mynorr
+  type: file
+  path: contenido/musica.json
+  format: json
+  operations: false
+  fields:
+  - name: artista
+    label: Nombre del artista
+    type: string
+    required: true
+  - name: presentacion
+    label: Presentación del artista
+    type: text
+    list: true
+    required: true
+    description: 'Usa **texto** para resaltar palabras en negrita.'
+  - name: temas
+    label: Temas musicales
+    description: 'El primer tema de la lista aparece como Último Tema. Coloca los nuevos arriba.'
+    type: object
+    list: true
+    fields:
+    - name: titulo
+      label: Título de la canción (opcional)
+      type: string
+    - name: youtube
+      label: URL del vídeo en YouTube
+      type: string
+      required: true
+      description: 'Ejemplo: https://www.youtube.com/watch?v=XXXXXXXXXXX'
+    - name: descripcion
+      label: Descripción (opcional)
+      type: text
 - name: reglamento
   label: Reglamento
   type: file

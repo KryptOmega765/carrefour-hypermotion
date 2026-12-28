@@ -1,10 +1,10 @@
 {
-  "titulo": "I CARREFOUR HYPERMOTION",
+  "titulo": "I Carrefour Hypermotion",
   "club": "contenido/clubes/piratas-del-estrecho.json",
   "competicion": "carrefour-hypermotion",
   "periodo": "Temporada 24/25",
   "imagen": "/assets/trofeos/ii-carrefour-hypermotion.avif",
-  "alt_imagen": "Trofeo I CARREFOUR HYPERMOTION",
+  "alt_imagen": "Trofeo I Carrefour Hypermotion",
   "nota_imagen": "",
   "orden_competicion": 1,
   "contabilizar": true,

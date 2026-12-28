@@ -1,10 +1,10 @@
 {
-  "titulo": "LIGA CONFERENCIA SUR",
+  "titulo": "III Liga Conferencia Sur",
   "club": "contenido/clubes/real-turtle.json",
   "competicion": "liga-conferencia-sur",
   "periodo": "Invierno 2026",
   "imagen": "/assets/trofeos/i-liga-conferencia-sur.avif",
-  "alt_imagen": "Imagen de referencia de LIGA CONFERENCIA SUR (otra edición)",
+  "alt_imagen": "Imagen de referencia de III Liga Conferencia Sur (otra edición)",
   "nota_imagen": "Imagen provisional de otra edición",
   "orden_competicion": 3,
   "contabilizar": true,

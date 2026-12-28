@@ -5,10 +5,10 @@
   "orden": 2,
   "escudo": "/assets/piratas.avif",
   "color": "#0e1e40",
-  "descripcion": "Nacido en la bahía de Algeciras, fue Campeón Regular en la 24/25 y es uno de los clubes con más Taças (3) de la C. Hypermotion. Clic en el Nombre para saber más de los Corsarios.",
-  "temporadas": 2,
+  "descripcion": "Nacido en la bahía de Algeciras, fue **Campeón Regular en la 24/25** y es uno de los clubes con más Taças (3) de la C. Hypermotion. Clic en el Nombre para saber más de los Corsarios.",
+  "temporadas": 3,
   "historia": [
-    "El equipo gaditano es uno de los grandes históricos de la Liga. Como uno de los equipos fundadores de la C. Hypermotion, son el orgullo de toda la provincia y el emblema principal de la misma. Su nombre proviene de sus fundadores, unos marineros famosos en mover hachís que dejaron la mala vida y el mundo del tráfico de las drogas para invertir en la sociedad gaditana. Son la imagen del pueblo."
+    "El equipo gaditano es uno de los grandes históricos de la Liga. Como uno de los **equipos fundadores de la C. Hypermotion**, son el **orgullo de toda la provincia** y el emblema principal de la misma. Su nombre proviene de sus fundadores, unos marineros famosos en mover hachís que dejaron la mala vida y el mundo del tráfico de las drogas para **invertir en la sociedad gaditana**. Son la imagen del pueblo."
   ],
   "titulo_datos": "¿Qué debes saber de los \"Corsarios\" o los \"Marinos\"?",
   "datos": [
@@ -34,7 +34,7 @@
     {
       "tipo": "rival",
       "equipo": "contenido/clubes/borussia-montapanchas.json",
-      "descripcion": "Enemistad histórica descrita en la ficha del Borussia."
+      "descripcion": "Pendiente del motivo de la Rivalidad"
     },
     {
       "tipo": "rival",
@@ -49,21 +49,21 @@
   ],
   "contadores_historicos": [
     {
-      "nombre": "CAMPEÓN REGULAR",
+      "nombre": "Campeón Regular",
       "competiciones": [
         "carrefour-hypermotion"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "TAÇAS HYPERMOTION",
+      "nombre": "Taças Hypermotion",
       "competiciones": [
         "taca-da-carrefour"
       ],
       "anteriores": 3
     },
     {
-      "nombre": "LIGA CONFERENCIA",
+      "nombre": "Ligas Conferencia Norte/Sur",
       "competiciones": [
         "liga-conferencia-norte",
         "liga-conferencia-sur"
@@ -71,7 +71,7 @@
       "anteriores": 0
     },
     {
-      "nombre": "COPAS DE LIGA",
+      "nombre": "Copas de Liga",
       "competiciones": [
         "copa-norte",
         "copa-sur"
@@ -79,49 +79,49 @@
       "anteriores": 0
     },
     {
-      "nombre": "CHAMPIONS PRICA",
+      "nombre": "Champions PRICA",
       "competiciones": [
         "champions-league-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "CONFERENCE PRICA",
+      "nombre": "Conference PRICA",
       "competiciones": [
         "conference-prica"
       ],
       "anteriores": 1
     },
     {
-      "nombre": "RECOPA",
+      "nombre": "Recopa Hipersol",
       "competiciones": [
         "recopa-hipersol"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "SUPERCOPA TAÇA",
+      "nombre": "Supercopa Melhor Taçador",
       "competiciones": [
         "melhor-tacador-supercopa-melhor-tacador"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "SUPERCOPA PRICA",
+      "nombre": "Supercopa PRICA",
       "competiciones": [
         "supercopa-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "INTERTOTO MARKET",
+      "nombre": "Intertoto Market",
       "competiciones": [
         "intertoto-market"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "COPA TROPICALÍSIMA",
+      "nombre": "Copa Tropicalísima (Amateur)",
       "competiciones": [
         "copa-tropicalisima"
       ],

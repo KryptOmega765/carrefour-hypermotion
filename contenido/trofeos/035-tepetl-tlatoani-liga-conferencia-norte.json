@@ -1,10 +1,10 @@
 {
-  "titulo": "II LIGA NORTE",
+  "titulo": "II Liga Conferencia Norte",
   "club": "contenido/clubes/tepetl-tlatoani.json",
   "competicion": "liga-conferencia-norte",
   "periodo": "Verano 2026",
   "imagen": "/assets/trofeos/i-liga-confederacion-norte.avif",
-  "alt_imagen": "Trofeo II LIGA NORTE",
+  "alt_imagen": "Trofeo II Liga Conferencia Norte",
   "nota_imagen": "",
   "orden_competicion": 2,
   "contabilizar": true,

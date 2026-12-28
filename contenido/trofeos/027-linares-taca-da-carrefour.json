@@ -1,10 +1,10 @@
 {
-  "titulo": "VII TAÇA DA CARREFOUR",
+  "titulo": "VII Taça da Carrefour",
   "club": "contenido/clubes/linares.json",
   "competicion": "taca-da-carrefour",
   "periodo": "Verano 2026",
   "imagen": "/assets/trofeos/vii-taca-da-carrefour.avif",
-  "alt_imagen": "Trofeo VII TAÇA DA CARREFOUR",
+  "alt_imagen": "Trofeo VII Taça da Carrefour",
   "nota_imagen": "",
   "orden_competicion": 7,
   "contabilizar": true,

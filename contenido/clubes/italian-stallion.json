@@ -5,10 +5,10 @@
   "orden": 14,
   "escudo": "/assets/stallion.avif",
   "color": "#c1183c",
-  "descripcion": "Los de Piamonte son los rivales más acérrimos de la Violentina. Fundados bajo el mismo concepto del Calcio Fiorentino, han ostentado el lema del respeto, el honor y las ostias como panes como forma de precepto deportivo. Clic en el Nombre para saber más de los Rossoneri",
+  "descripcion": "Los de Piamonte son los **rivales más acérrimos de la Violentina**. Fundados bajo el mismo concepto del Calcio Fiorentino, han ostentado el lema del respeto, el honor y las ostias como panes como forma de precepto deportivo. Clic en el Nombre para saber más de los Rossoneri",
   "temporadas": 2,
   "historia": [
-    "La Asociazzione Itallian Stallion FC nace en 1999 de una peña del AC Milán situatada en Pavía (Piamonte). Sus mitos fundacionales son el Calcio Fiorentino y Rocky Balboa, ambos conceptos los cuáles encarnan \"el espíritu deportivo de unas buenas ostias\", como reza el lema de sus bufandas. Este concepto del mundo de la lucha hizo que rápidamente generará una rivalidad en Italia con la Violentina conocida por el mundo calcio como \"El Clásico de las Caricias\", en un tono sarcástico."
+    "La Asociazzione Itallian Stallion FC **nace en 1999** de una peña del AC Milán situatada en Pavía (Piamonte). Sus mitos fundacionales son el **Calcio Fiorentino y Rocky Balboa**, ambos conceptos los cuáles encarnan \"el espíritu deportivo de unas buenas ostias\", como reza el lema de sus bufandas. Este concepto del mundo de la lucha hizo que rápidamente generará una rivalidad en Italia con la Violentina conocida por el mundo calcio como \"**El Clásico de las Caricias**\", en un tono sarcástico."
   ],
   "titulo_datos": "¿Qué debes saber de los \"Rossoneri\" o los \"Marcianos\"?",
   "datos": [
@@ -39,21 +39,21 @@
   ],
   "contadores_historicos": [
     {
-      "nombre": "CAMPEÓN REGULAR",
+      "nombre": "Campeón Regular",
       "competiciones": [
         "carrefour-hypermotion"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "TAÇAS HYPERMPOTION",
+      "nombre": "Taças Hypermotion",
       "competiciones": [
         "taca-da-carrefour"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "LIGAS CONFERENCIA",
+      "nombre": "Ligas Conferencia Norte/Sur",
       "competiciones": [
         "liga-conferencia-norte",
         "liga-conferencia-sur"
@@ -61,7 +61,7 @@
       "anteriores": 0
     },
     {
-      "nombre": "COPAS DE LIGA",
+      "nombre": "Copas de Liga",
       "competiciones": [
         "copa-norte",
         "copa-sur"
@@ -69,49 +69,49 @@
       "anteriores": 0
     },
     {
-      "nombre": "CHAMPIONS PRICA",
+      "nombre": "Champions PRICA",
       "competiciones": [
         "champions-league-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "CONFERENCE PRICA",
+      "nombre": "Conference PRICA",
       "competiciones": [
         "conference-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "RECOPA",
+      "nombre": "Recopa Hipersol",
       "competiciones": [
         "recopa-hipersol"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "SUPERCOPA TAÇA",
+      "nombre": "Supercopa Melhor Taçador",
       "competiciones": [
         "melhor-tacador-supercopa-melhor-tacador"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "SUPERCOPA PRICA",
+      "nombre": "Supercopa PRICA",
       "competiciones": [
         "supercopa-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "INTERTOTO MARKET",
+      "nombre": "Intertoto Market",
       "competiciones": [
         "intertoto-market"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "TROFEO MARE NOSTRUM",
+      "nombre": "Trofeo Mare Nostrum",
       "competiciones": [
         "trofeo-mare-nostrum"
       ],

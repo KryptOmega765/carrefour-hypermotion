@@ -5,10 +5,10 @@
   "orden": 5,
   "escudo": "/assets/zespri.avif",
   "color": "#6f9800",
-  "descripcion": "Los costasoleños sufrieron demasiado en la 24/25, salvando el descenso por el descenso administrativo de media Liga; año de resarcirse. Clic en el Nombre para conocer sobre los Kiwis.",
+  "descripcion": "Los costasoleños sufrieron demasiado en la 24/25, salvando el descenso por el descenso administrativo de media Liga; **año de resarcirse**. Clic en el Nombre para conocer sobre los Kiwis.",
   "temporadas": 3,
   "historia": [
-    "El Real Zespri C.F., de nombre federativo Real Málaga C.F.., es el club de toda la provincia de Málaga con más masa social, siendo de la capital. Su nombre viene (así como el Club Baloncesto Málaga se le conoce por \"Unicaja\") por su patrocinio durante décadas con la empresa de frutos tropicales Zespri. Refundado dos veces, hizo su aparición de manera sorpresiva en la Carrefour Hypermotion a sabiendas de los problemas institucionales; no le ayudaron. A pesar de un mal año, siguen enrolados en la Liga Carrefour Hyermotion pero tendrán que hacer mucho más para darle la vuelta a la situación."
+    "El Real Zespri C.F., de nombre federativo **Real Málaga C.F.**., es el **club de toda la provincia de Málaga con más masa social**, siendo de la capital. Su nombre viene (así como el Club Baloncesto Málaga se le conoce por \"Unicaja\") por su **patrocinio durante décadas** con la empresa de frutos tropicales Zespri. Refundado dos veces, hizo su aparición de manera sorpresiva en la Carrefour Hypermotion a sabiendas de los problemas institucionales; no le ayudaron. A pesar de un mal año, siguen enrolados en la Liga Carrefour Hyermotion pero tendrán que hacer mucho más para darle la vuelta a la situación."
   ],
   "titulo_datos": "¿Qué debes saber de los \"Kiwis\" o los \"Boquerones\"?",
   "datos": [
@@ -32,6 +32,16 @@
   "fuente": "https://jesustorcal8.wixsite.com/carrefourhypermotion/copia-de-real-turtle-f-c",
   "relaciones": [
     {
+      "tipo": "rival",
+      "equipo": "contenido/clubes/real-turtle.json",
+      "descripcion": "Una de las disputas más intensas de la Liga. Ambos terminaron empatados a puntos en la Liga Conferencia Sur. El Real Turtle se proclamó campeón gracias al **gol average de 110 - 109**, tras ganar su enfrentamiento en la última jornada y perder el Real Zespri el suyo."
+    },
+    {
+      "tipo": "rival",
+      "equipo": "contenido/clubes/real-hispalis.json",
+      "descripcion": "Pendiente del motivo de la Rivalidad"
+    },
+    {
       "tipo": "vinculo",
       "equipo": "contenido/clubes/dendrobium.json",
       "descripcion": "Historia compartida en la antigua Liga del Estrecho y Alborán."
@@ -39,14 +49,14 @@
   ],
   "contadores_historicos": [
     {
-      "nombre": "TAÇAS HYPERMOTION",
+      "nombre": "Taças Hypermotion",
       "competiciones": [
         "taca-da-carrefour"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "SUPERCOPAS HYPERMOTION",
+      "nombre": "Supercopas Hypermotion",
       "competiciones": [
         "supercopa-prica",
         "melhor-tacador-supercopa-melhor-tacador"
@@ -54,49 +64,49 @@
       "anteriores": 0
     },
     {
-      "nombre": "CONFERENCE PRICA",
+      "nombre": "Conference PRICA",
       "competiciones": [
         "conference-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "CHAMPIONS PRICA",
+      "nombre": "Champions PRICA",
       "competiciones": [
         "champions-league-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "COPA CON-NORTE",
+      "nombre": "Copa Norte",
       "competiciones": [
         "copa-norte"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "COPA CON-SUR",
+      "nombre": "Copa Sur",
       "competiciones": [
         "copa-sur"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "LIGA NORTE",
+      "nombre": "Liga Conferencia Norte",
       "competiciones": [
         "liga-conferencia-norte"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "LIGA SUR",
+      "nombre": "Liga Conferencia Sur",
       "competiciones": [
         "liga-conferencia-sur"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "CAMPEÓN REGULAR",
+      "nombre": "Campeón Regular",
       "competiciones": [
         "carrefour-hypermotion"
       ],

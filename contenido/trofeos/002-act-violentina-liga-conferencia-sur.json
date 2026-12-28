@@ -1,10 +1,10 @@
 {
-  "titulo": "I LIGA CONFERENCIA SUR",
+  "titulo": "I Liga Conferencia Sur",
   "club": "contenido/clubes/act-violentina.json",
   "competicion": "liga-conferencia-sur",
   "periodo": "Invierno 2025",
   "imagen": "/assets/trofeos/i-liga-conferencia-sur.avif",
-  "alt_imagen": "Trofeo I LIGA CONFERENCIA SUR",
+  "alt_imagen": "Trofeo I Liga Conferencia Sur",
   "nota_imagen": "",
   "orden_competicion": 1,
   "contabilizar": true,

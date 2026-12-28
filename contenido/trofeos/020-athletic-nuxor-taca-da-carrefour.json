@@ -1,10 +1,10 @@
 {
-  "titulo": "V TAÇA DA CARREFOUR",
+  "titulo": "V Taça da Carrefour",
   "club": "contenido/clubes/athletic-nuxor.json",
   "competicion": "taca-da-carrefour",
   "periodo": "Temporada 24/25",
   "imagen": "/assets/trofeos/v-taca-da-carrefour.avif",
-  "alt_imagen": "Trofeo V TAÇA DA CARREFOUR",
+  "alt_imagen": "Trofeo V Taça da Carrefour",
   "nota_imagen": "",
   "orden_competicion": 4,
   "contabilizar": true,

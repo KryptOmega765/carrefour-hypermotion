@@ -5,10 +5,10 @@
   "orden": 13,
   "escudo": "/assets/puerto.avif",
   "color": "#0d1e2e",
-  "descripcion": "Los mareros costasoleños, míticos rivales del Real Zespri o el Real Estepona Balompié, vienen a enseñar los dientes y preguntar después. Clic en el Nombre para saber más de los Marineros",
+  "descripcion": "Los mareros costasoleños, **míticos rivales del Real Zespri** o el Real Estepona Balompié, vienen a enseñar los dientes y preguntar después. Clic en el Nombre para saber más de los Marineros",
   "temporadas": 1,
   "historia": [
-    "El Puerto F.C. (Estepona, Málaga) se une a esta Liga Carrefour Hypermotion. En el epicentro del Barrio del Carmen, Estepona, los hijos de los pescadores del pueblo costasoleño y un par de jugadores de La Balona (La Línea de la Concepción) dan origen a un club con una seña de identidad devota marinera y faenera. Tras años jugando en categorías regionales, vuelven a la élita ocupando la plaza dejada por el Real Estepona Balompié en su salida relámpago de la Liga Carrefour Hypermotion."
+    "El Puerto F.C. (Estepona, Málaga) se une a esta Liga Carrefour Hypermotion. En el epicentro del **Barrio del Carmen, Estepona**, los hijos de los pescadores del pueblo costasoleño y un par de jugadores de La Balona (La Línea de la Concepción) dan origen a un club con una **seña de identidad devota marinera y faenera**. Tras años jugando en categorías regionales, vuelven a la élita ocupando la plaza dejada por el **Real Estepona Balompié** en su salida relámpago de la Liga Carrefour Hypermotion."
   ],
   "titulo_datos": "¿Qué debes saber de los \"Marineros\" o los \"Barrieros\"?",
   "datos": [
@@ -39,14 +39,14 @@
   ],
   "contadores_historicos": [
     {
-      "nombre": "TAÇAS HYPERMOTION",
+      "nombre": "Taças Hypermotion",
       "competiciones": [
         "taca-da-carrefour"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "SUPERCOPAS HYPERMOTION",
+      "nombre": "Supercopas Hypermotion",
       "competiciones": [
         "supercopa-prica",
         "melhor-tacador-supercopa-melhor-tacador"
@@ -54,49 +54,49 @@
       "anteriores": 0
     },
     {
-      "nombre": "CONFERENCE PRICA",
+      "nombre": "Conference PRICA",
       "competiciones": [
         "conference-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "CHAMPIONS PRICA",
+      "nombre": "Champions PRICA",
       "competiciones": [
         "champions-league-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "COPA CON-NORTE",
+      "nombre": "Copa Norte",
       "competiciones": [
         "copa-norte"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "COPA CON-SUR",
+      "nombre": "Copa Sur",
       "competiciones": [
         "copa-sur"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "LIGA NORTE",
+      "nombre": "Liga Conferencia Norte",
       "competiciones": [
         "liga-conferencia-norte"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "LIGA SUR",
+      "nombre": "Liga Conferencia Sur",
       "competiciones": [
         "liga-conferencia-sur"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "CAMPEÓN REGULAR",
+      "nombre": "Campeón Regular",
       "competiciones": [
         "carrefour-hypermotion"
       ],

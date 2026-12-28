@@ -1,10 +1,10 @@
 {
-  "titulo": "II TAÇA DA CARREFOUR",
+  "titulo": "II Taça da Carrefour",
   "club": "contenido/clubes/athletic-nuxor.json",
   "competicion": "taca-da-carrefour",
   "periodo": "Temporada 24/25",
   "imagen": "/assets/trofeos/ii-taca-da-carrefour.avif",
-  "alt_imagen": "Trofeo II TAÇA DA CARREFOUR",
+  "alt_imagen": "Trofeo II Taça da Carrefour",
   "nota_imagen": "",
   "orden_competicion": 2,
   "contabilizar": true,

@@ -5,10 +5,10 @@
   "orden": 12,
   "escudo": "/assets/turtle.webp",
   "color": "#1e7c52",
-  "descripcion": "El equipo madrileño es el histórico clásico del Athletic Nuxor. Se volverán a enfrentar cara a cara en su Confederación. Clic en el Nombre para saber más sobre los Galápagos",
+  "descripcion": "El equipo madrileño es el **histórico clásico del Athletic Nuxor**. Se volverán a enfrentar cara a cara en su Confederación. Clic en el Nombre para saber más sobre los Galápagos",
   "temporadas": 2,
   "historia": [
-    "El Real Turtle F.C. es el equipo franquicia que trae a la Carrefour Hypermotion el Real Retiro C.F., el equipo de Madrid histíorico y rival profundo del Athletic Nuxor. Por probemas federativos, el Real Retiro F.C. ha tenido que incluir su franquicia con otro nombre y escudo para defender un puesto en esta Carrefour Hypermotion ante su máximo rival, con el que compartirá Liga."
+    "El Real Turtle F.C. es el equipo franquicia que trae a la Carrefour Hypermotion el **Real Retiro C.F.**, el equipo de Madrid histíorico y **rival profundo del Athletic Nuxor**. Por probemas federativos, el Real Retiro F.C. ha tenido que incluir su franquicia con **otro nombre y escudo** para defender un puesto en esta Carrefour Hypermotion ante su máximo rival, con el que compartirá Liga."
   ],
   "titulo_datos": "¿Qué debes saber de los \"Galápagos\" o los \"Blancos\"?",
   "datos": [
@@ -40,18 +40,23 @@
       "tipo": "rival",
       "equipo": "contenido/clubes/real-hispalis.json",
       "descripcion": "Rivalidad menor con el Real Retiro, club matriz del Turtle."
+    },
+    {
+      "tipo": "rival",
+      "equipo": "contenido/clubes/real-zespri.json",
+      "descripcion": "Una de las disputas más intensas de la Liga. Ambos terminaron empatados a puntos en la Liga Conferencia Sur. El Real Turtle se proclamó campeón gracias al **gol average de 110 - 109**, tras ganar su enfrentamiento en la última jornada y perder el Real Zespri el suyo."
     }
   ],
   "contadores_historicos": [
     {
-      "nombre": "TAÇAS HYPERMOTION",
+      "nombre": "Taças Hypermotion",
       "competiciones": [
         "taca-da-carrefour"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "SUPERCOPAS HYPERMOTION",
+      "nombre": "Supercopas Hypermotion",
       "competiciones": [
         "supercopa-prica",
         "melhor-tacador-supercopa-melhor-tacador"
@@ -59,49 +64,49 @@
       "anteriores": 0
     },
     {
-      "nombre": "CONFERENCE PRICA",
+      "nombre": "Conference PRICA",
       "competiciones": [
         "conference-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "CHAMPIONS PRICA",
+      "nombre": "Champions PRICA",
       "competiciones": [
         "champions-league-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "COPA CON-NORTE",
+      "nombre": "Copa Norte",
       "competiciones": [
         "copa-norte"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "COPA CON-SUR",
+      "nombre": "Copa Sur",
       "competiciones": [
         "copa-sur"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "LIGA NORTE",
+      "nombre": "Liga Conferencia Norte",
       "competiciones": [
         "liga-conferencia-norte"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "LIGA SUR",
+      "nombre": "Liga Conferencia Sur",
       "competiciones": [
         "liga-conferencia-sur"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "CAMPEÓN REGULAR",
+      "nombre": "Campeón Regular",
       "competiciones": [
         "carrefour-hypermotion"
       ],

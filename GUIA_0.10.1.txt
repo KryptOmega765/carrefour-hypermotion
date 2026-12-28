@@ -1,0 +1,34 @@
+CARREFOUR HYPERMOTION · 0.10.1
+==============================
+Complemento al LEEME inicial y a la guía de la versión 0.10.0.
+No modifica el workflow de GitHub Pages ni los permisos del administrador.
+
+NOVEDADES
+- Historias de los 16 clubes con 2–3 destacados en negrita por historia.
+- El Pasillo de las Galletas: nuevo título, introducción y URL.
+  El nombre se actualiza en Inicio, en ambos menús, las páginas de
+  debate y Pages CMS. Las URL anteriores redirigen a la nueva.
+- Rivalidades confirmadas y pendientes registradas en las fichas
+  de los dos clubes, sin duplicados. Se elimina Híspalis–Nuxor.
+- Se aclara que Real Híspalis pertenece a Sevilla, Andalucía.
+- Se conservan las demás rivalidades, vínculos y todos los trofeos.
+
+EDITAR MOTIVOS DE RIVALIDAD EN PAGES CMS
+1. Abre Equipos · fichas.
+2. En la ficha de cada club, ve al apartado Rivalidades y vínculos.
+3. Encuentra la relación correspondiente y sustituye
+   «Pendiente del motivo de la Rivalidad» por el motivo confirmado.
+4. Guarda la información en AMBAS fichas para que las dos páginas
+   muestren el mismo motivo.
+5. Para destacar texto dentro de la historia escribe **palabras**.
+   El generador produce etiquetas strong seguras; no introduzcas HTML.
+Se ha preservado el texto del lore original de los clubes salvo la
+aclaración de Sevilla/Andalucía y la retirada del motivo contradictorio
+de Híspalis–Nuxor. Las descripciones de relaciones pendientes prevalecen
+en el apartado de rivalidades; el CEO puede revisar las notas de lore.
+
+PRUEBA LOCAL
+Desde la raíz del proyecto:
+  Windows: py generar.py
+  Linux:   python3 generar.py
+Abre web/index.html (o inicia un servidor local como en 0.10.0).

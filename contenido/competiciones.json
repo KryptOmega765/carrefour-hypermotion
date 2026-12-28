@@ -68,13 +68,13 @@
   {
     "id": "copa-caparros",
     "nombre": "Copa Caparrós",
-    "tipo": "Copa",
+    "tipo": "Trofeo amateur",
     "orden": 12
   },
   {
     "id": "copa-tropicalisima",
     "nombre": "Copa Tropicalísima",
-    "tipo": "Copa",
+    "tipo": "Trofeo amateur",
     "orden": 13
   },
   {

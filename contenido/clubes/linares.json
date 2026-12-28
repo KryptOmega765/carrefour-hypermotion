@@ -5,10 +5,10 @@
   "orden": 7,
   "escudo": "/assets/linares.avif",
   "color": "#8c2315",
-  "descripcion": "Los castulonenses se unen a la Carrefour Hypermotion tras 7 temporadas en la Biwengeralf Federación, donde acumulan 4 podios seguidos y una copa en su haber. Clic en el Nombre para conocer a los Mecánicos",
+  "descripcion": "Los castulonenses se unen a la Carrefour Hypermotion tras 7 temporadas en la Biwengeralf Federación, donde acumulan **4 podios seguidos y una copa** en su haber. Clic en el Nombre para conocer a los Mecánicos",
   "temporadas": 2,
   "historia": [
-    "El Linares F.C. es un club nacido desde un concepto muy anglosajón: En el año 1961, los trabajadores de un fábrica de Linares, la famosa Santana Motor SA, fundaban un CD Linares que tras varias refundaciones, se convirtiómn en lo que hoy en día es el Linares C.F. Su mayor victoria como institución es conseguir recuperar su escudo original, y su CD mítico que es lo que les representa. Tras años en la Biwengeralf, decide dar un paso más allá y poner un proyecto ambicioso sobre la mesa: ganar grandes títulos de una vez."
+    "El Linares F.C. es un club nacido desde un concepto muy anglosajón: En el año **1961**, los trabajadores de un fábrica de Linares, la famosa **Santana Motor SA**, fundaban un CD Linares que tras varias refundaciones, se convirtiómn en lo que hoy en día es el Linares C.F. Su mayor victoria como institución es conseguir **recuperar su escudo original**, y su CD mítico que es lo que les representa. Tras años en la Biwengeralf, decide dar un paso más allá y poner un proyecto ambicioso sobre la mesa: ganar grandes títulos de una vez."
   ],
   "titulo_datos": "¿Qué debes saber de los \"Mécanicos\" o los \"Castulos\"?",
   "datos": [
@@ -34,19 +34,19 @@
     {
       "tipo": "rival",
       "equipo": "contenido/clubes/tepetl-tlatoani.json",
-      "descripcion": "Rivalidad descrita en la ficha del Linares."
+      "descripcion": "Pendiente del motivo de la Rivalidad"
     }
   ],
   "contadores_historicos": [
     {
-      "nombre": "TAÇAS HYPERMOTION",
+      "nombre": "Taças Hypermotion",
       "competiciones": [
         "taca-da-carrefour"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "SUPERCOPAS HYPERMOTION",
+      "nombre": "Supercopas Hypermotion",
       "competiciones": [
         "supercopa-prica",
         "melhor-tacador-supercopa-melhor-tacador"
@@ -54,49 +54,49 @@
       "anteriores": 0
     },
     {
-      "nombre": "CONFERENCE PRICA",
+      "nombre": "Conference PRICA",
       "competiciones": [
         "conference-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "CHAMPIONS PRICA",
+      "nombre": "Champions PRICA",
       "competiciones": [
         "champions-league-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "COPA CON-NORTE",
+      "nombre": "Copa Norte",
       "competiciones": [
         "copa-norte"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "COPA CON-SUR",
+      "nombre": "Copa Sur",
       "competiciones": [
         "copa-sur"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "LIGA NORTE",
+      "nombre": "Liga Conferencia Norte",
       "competiciones": [
         "liga-conferencia-norte"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "LIGA SUR",
+      "nombre": "Liga Conferencia Sur",
       "competiciones": [
         "liga-conferencia-sur"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "CAMPEÓN REGULAR",
+      "nombre": "Campeón Regular",
       "competiciones": [
         "carrefour-hypermotion"
       ],

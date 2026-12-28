@@ -5,10 +5,10 @@
   "orden": 3,
   "escudo": "/assets/chicago.avif",
   "color": "#941c2d",
-  "descripcion": "El equipo de Chicago es un experto en los torneos KO's, su fetiche. Tres finales de copa y cuarto clasificado en la 24/25. Clic en el Nombre para conocer a los Toros",
+  "descripcion": "El equipo de Chicago es un experto en los torneos KO's, su fetiche. **Tres finales de copa** y cuarto clasificado en la 24/25. Clic en el Nombre para conocer a los Toros",
   "temporadas": 3,
   "historia": [
-    "El Atlético Chicago Me-Limpio (Chicago, EEUU) está llamado a convertirse en uno de los clubes históricos de la Carrefour Hypermotion. A pesar de tener el octavo presupuesto de liga el año pasado, bajo un DT con un nivel de visión y competitividad únicas, alcanzó tres finales de copa, ganando una de ella, y acabó cuarto. Sus aficionados, los Toros son problamente los Milwall de nuestra liga: forococheros oligofrénicos que morirían (literalmente) por su club. Jugar en el Grand Prix Stadium es una guerra no apta para cualquiera."
+    "El Atlético Chicago Me-Limpio (Chicago, EEUU) está llamado a convertirse en uno de los clubes históricos de la Carrefour Hypermotion. A pesar de tener el **octavo presupuesto de liga** el año pasado, bajo un DT con un nivel de visión y competitividad únicas, **alcanzó tres finales de copa**, ganando una de ella, y acabó cuarto. Sus aficionados, los Toros son problamente los Milwall de nuestra liga: forococheros oligofrénicos que morirían (literalmente) por su club. Jugar en el **Grand Prix Stadium** es una guerra no apta para cualquiera."
   ],
   "titulo_datos": "¿Qué debes saber de los \"Toros\" o los \"Yankees\"?",
   "datos": [
@@ -35,18 +35,23 @@
       "tipo": "rival",
       "equipo": "contenido/clubes/tepetl-tlatoani.json",
       "descripcion": "Rivalidad de la antigua Liga de Norteamérica."
+    },
+    {
+      "tipo": "rival",
+      "equipo": "contenido/clubes/athletic-nuxor.json",
+      "descripcion": "Rivalidad nacida en la **Taça da Carrefour**, donde ambos clubes se han disputado el título en reiteradas ocasiones en la final."
     }
   ],
   "contadores_historicos": [
     {
-      "nombre": "TAÇAS HYPERMOTION",
+      "nombre": "Taças Hypermotion",
       "competiciones": [
         "taca-da-carrefour"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "SUPERCOPAS HYPERMOTION",
+      "nombre": "Supercopas Hypermotion",
       "competiciones": [
         "supercopa-prica",
         "melhor-tacador-supercopa-melhor-tacador"
@@ -54,49 +59,49 @@
       "anteriores": 0
     },
     {
-      "nombre": "CONFERENCE PRICA",
+      "nombre": "Conference PRICA",
       "competiciones": [
         "conference-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "CHAMPIONS PRICA",
+      "nombre": "Champions PRICA",
       "competiciones": [
         "champions-league-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "COPA CON-NORTE",
+      "nombre": "Copa Norte",
       "competiciones": [
         "copa-norte"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "COPA CON-SUR",
+      "nombre": "Copa Sur",
       "competiciones": [
         "copa-sur"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "LIGA NORTE",
+      "nombre": "Liga Conferencia Norte",
       "competiciones": [
         "liga-conferencia-norte"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "LIGA SUR",
+      "nombre": "Liga Conferencia Sur",
       "competiciones": [
         "liga-conferencia-sur"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "CAMPEÓN REGULAR",
+      "nombre": "Campeón Regular",
       "competiciones": [
         "carrefour-hypermotion"
       ],

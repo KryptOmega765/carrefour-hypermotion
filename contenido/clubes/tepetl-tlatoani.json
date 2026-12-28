@@ -5,10 +5,10 @@
   "orden": 11,
   "escudo": "/assets/tete.avif",
   "color": "#182a3f",
-  "descripcion": "Los de Nueva León (México) son una franquicia de la Gran Liga Americana, la misma de la que provenía el Atlético Chicago. Su masa social es importante y muy fanática. Clic en el Nombre para saber más sobre Los Leones",
+  "descripcion": "Los de Nueva León (México) son una franquicia de la **Gran Liga Americana**, la misma de la que provenía el Atlético Chicago. Su masa social es importante y muy fanática. Clic en el Nombre para saber más sobre Los Leones",
   "temporadas": 2,
   "historia": [
-    "El Tepetl Tlatoani F.C. (Monterrey, 1967) conocido popularmente como Teté F.C. por el pueblo mexicano, es un club que ha pasado sin pena ni gloria por el fútbol mexicano hasta sus últimos años. En los últimos 20, se hizo con 12 Ligas MX, 5 Champions Concacaf y una serie de premios diversos. Tras su entrada en la Liga de Norte América hace 5 años, se quedó sin título durante dos ocasiones (22/23 y 23/24) en manos del que hoy es uno de sus rivales en la Carrefour Hypermotion: el Atlético Chicago"
+    "El Tepetl Tlatoani F.C. (**Monterrey, 1967**) conocido popularmente como Teté F.C. por el pueblo mexicano, es un club que ha pasado sin pena ni gloria por el fútbol mexicano hasta sus últimos años. En los últimos 20, se hizo con **12 Ligas MX, 5 Champions Concacaf** y una serie de premios diversos. Tras su entrada en la Liga de Norte América hace 5 años, se quedó sin título durante dos ocasiones (22/23 y 23/24) en manos del que hoy es uno de sus rivales en la Carrefour Hypermotion: el **Atlético Chicago**"
   ],
   "titulo_datos": "¿Qué debes saber de los \"Rayados\" o los \"Aztecas\"?",
   "datos": [
@@ -39,7 +39,7 @@
     {
       "tipo": "rival",
       "equipo": "contenido/clubes/linares.json",
-      "descripcion": "Rivalidad descrita en la ficha del Linares."
+      "descripcion": "Pendiente del motivo de la Rivalidad"
     },
     {
       "tipo": "rival",
@@ -54,21 +54,21 @@
   ],
   "contadores_historicos": [
     {
-      "nombre": "CAMPEÓN REGULAR",
+      "nombre": "Campeón Regular",
       "competiciones": [
         "carrefour-hypermotion"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "TAÇAS HYPERMOTION",
+      "nombre": "Taças Hypermotion",
       "competiciones": [
         "taca-da-carrefour"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "LIGAS CONFERENCIA",
+      "nombre": "Ligas Conferencia Norte/Sur",
       "competiciones": [
         "liga-conferencia-norte",
         "liga-conferencia-sur"
@@ -76,7 +76,7 @@
       "anteriores": 0
     },
     {
-      "nombre": "COPAS DE LIGA",
+      "nombre": "Copas de Liga",
       "competiciones": [
         "copa-norte",
         "copa-sur"
@@ -84,49 +84,49 @@
       "anteriores": 0
     },
     {
-      "nombre": "CHAMPIONS PRICA",
+      "nombre": "Champions PRICA",
       "competiciones": [
         "champions-league-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "CONFERENCE PRICA",
+      "nombre": "Conference PRICA",
       "competiciones": [
         "conference-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "RECOPA",
+      "nombre": "Recopa Hipersol",
       "competiciones": [
         "recopa-hipersol"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "SUPERCOPA TAÇA",
+      "nombre": "Supercopa Melhor Taçador",
       "competiciones": [
         "melhor-tacador-supercopa-melhor-tacador"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "SUPERCOPA PRICA",
+      "nombre": "Supercopa PRICA",
       "competiciones": [
         "supercopa-prica"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "INTERTOTO MARKET",
+      "nombre": "Intertoto Market",
       "competiciones": [
         "intertoto-market"
       ],
       "anteriores": 0
     },
     {
-      "nombre": "TROFEO IBEROAMERICANO",
+      "nombre": "Trofeo Iberoamericano",
       "competiciones": [
         "trofeo-iberoamericano"
       ],
