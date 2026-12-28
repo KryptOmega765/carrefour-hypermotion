@@ -1,10 +1,10 @@
 {
-  "titulo": "Taça da Carrefour",
+  "titulo": "VIII Taça da Carrefour",
   "club": "contenido/clubes/act-violentina.json",
   "competicion": "taca-da-carrefour",
   "periodo": "Invierno 2026",
   "imagen": "/assets/trofeos/vii-taca-da-carrefour.avif",
-  "alt_imagen": "Imagen de referencia de Taça da Carrefour (otra edición)",
+  "alt_imagen": "Imagen de referencia de VIII Taça da Carrefour (otra edición)",
   "nota_imagen": "Imagen provisional de otra edición",
   "orden_competicion": 8,
   "contabilizar": true,

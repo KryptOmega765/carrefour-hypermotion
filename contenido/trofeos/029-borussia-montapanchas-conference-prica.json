@@ -1,10 +1,10 @@
 {
-  "titulo": "Conference PRICA",
+  "titulo": "I Conference League PRICA",
   "club": "contenido/clubes/borussia-montapanchas.json",
   "competicion": "conference-prica",
   "periodo": "2026",
   "imagen": "/assets/trofeos/conference-prica.avif",
-  "alt_imagen": "Trofeo Conference PRICA",
+  "alt_imagen": "Trofeo I Conference League PRICA",
   "nota_imagen": "",
   "orden_competicion": 1,
   "contabilizar": true,

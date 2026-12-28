@@ -1,10 +1,10 @@
 {
-  "titulo": "Champions League PRICA",
+  "titulo": "I Champions League PRICA",
   "club": "contenido/clubes/act-violentina.json",
   "competicion": "champions-league-prica",
   "periodo": "2026",
   "imagen": "/assets/trofeos/champions-league-prica.avif",
-  "alt_imagen": "Trofeo Champions League PRICA",
+  "alt_imagen": "Trofeo I Champions League PRICA",
   "nota_imagen": "",
   "orden_competicion": 1,
   "contabilizar": true,
