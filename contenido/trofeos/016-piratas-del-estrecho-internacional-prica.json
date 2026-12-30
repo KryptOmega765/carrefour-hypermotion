@@ -7,7 +7,7 @@
   "alt_imagen": "Trofeo IV Internacional PRICA",
   "nota_imagen": "",
   "orden_competicion": 4,
-  "contabilizar": false,
+  "contabilizar": true,
   "orden_palmares": 16,
   "nota_palmares": "",
   "orden_club": 4,

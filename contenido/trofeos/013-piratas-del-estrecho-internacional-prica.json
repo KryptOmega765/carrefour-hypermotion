@@ -7,7 +7,7 @@
   "alt_imagen": "Trofeo V Internacional PRICA",
   "nota_imagen": "",
   "orden_competicion": 5,
-  "contabilizar": false,
+  "contabilizar": true,
   "orden_palmares": 13,
   "nota_palmares": "",
   "orden_club": 5,

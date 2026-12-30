@@ -3,13 +3,13 @@
   "club": "contenido/clubes/tepetl-tlatoani.json",
   "competicion": "copa-sur",
   "periodo": "Invierno 2026",
-  "imagen": "/assets/trofeos/i-copa-sur.avif",
-  "alt_imagen": "Imagen de referencia de III Copa Sur (otra edición)",
-  "nota_imagen": "Imagen provisional de otra edición",
+  "imagen": "/assets/trofeos/iii-copa-sur.png",
+  "alt_imagen": "Trofeo III Copa Sur",
+  "nota_imagen": "",
   "orden_competicion": 3,
   "contabilizar": true,
   "orden_palmares": 37,
-  "nota_palmares": "Imagen provisional",
+  "nota_palmares": "",
   "orden_club": 3,
-  "nota_ficha": "Imagen provisional de otra edición"
+  "nota_ficha": ""
 }

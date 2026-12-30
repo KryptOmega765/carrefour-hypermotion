@@ -39,7 +39,7 @@
     {
       "tipo": "rival",
       "equipo": "contenido/clubes/real-hispalis.json",
-      "descripcion": "Pendiente del motivo de la Rivalidad"
+      "descripcion": "Las confrontaciones entre sus presidentes cobraron fuerza cuando **la victoria del Real Híspalis en la última jornada** dejó al Real Zespri sin el título de la Liga Conferencia Sur, que acabó conquistando el Real Turtle."
     },
     {
       "tipo": "vinculo",
@@ -113,8 +113,5 @@
       "anteriores": 0
     }
   ],
-  "notas_trofeos": [
-    "El resumen y la sala de trofeos no coinciden en la ficha de Wix. Se conservan ambos sin modificar las atribuciones.",
-    "La web original atribuye también alguna de estas ediciones a otro club. Pendiente de comprobación."
-  ]
+  "notas_trofeos": []
 }

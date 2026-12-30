@@ -2,7 +2,7 @@
 from pathlib import Path
 from string import Template
 from html import escape
-from datetime import date
+from datetime import date, datetime
 from urllib.parse import urlsplit, quote, parse_qs
 from collections import Counter
 import json
@@ -91,6 +91,9 @@ def history_order(t):
         vals = dict(I=1,V=5,X=10,L=50,C=100,D=500,M=1000)
         digits = [vals[c] for c in roman.group(1)]
         n = sum(-v if i+1<len(digits) and v<digits[i+1] else v for i,v in enumerate(digits))
+    # La Taça conserva el orden oficial I, II, … aunque falte el periodo.
+    if t["competicion"] == "taca-da-carrefour":
+        return (0, 0, n or 999999, (t.get("orden_competicion") or 999999), t["titulo"])
     return (y, season, n, (t.get("orden_competicion") or 999999), t["titulo"])
 
 def reference(value):
@@ -102,7 +105,12 @@ def reference(value):
 
 def build(out):
     inicio, equipos, reglamento = (load(x+".json") for x in ("inicio", "equipos", "reglamento"))
-    clubs = collection("clubes")
+    all_clubs = collection("clubes")
+    # Los clubes históricos tienen una referencia de campeón, pero no ficha pública.
+    clubs = {slug:c for slug,c in all_clubs.items() if not c.get("solo_palmares")}
+    for slug,c in clubs.items():
+        if c.get("temporadas") is None:
+            raise ValueError(f"Faltan las temporadas del club activo: {slug}")
     trophies = list(collection("trofeos").values())
     editions = collection("ediciones")
     pasillo, musica = load("pasillo.json"), load("musica.json")
@@ -127,7 +135,7 @@ def build(out):
     if len(cats)!=len(categories): raise ValueError("Identificadores de competición duplicados")
     for t in trophies:
         t["club"] = reference(t["club"])
-        if t["club"] not in clubs or t["competicion"] not in cats:
+        if t["club"] not in all_clubs or t["competicion"] not in cats:
             raise ValueError(f"Club o competición desconocida: {t['titulo']}")
         if not all(t.get(k) for k in ("titulo","periodo")): raise ValueError("Falta título o periodo")
     for slug,c in clubs.items():
@@ -145,7 +153,9 @@ def build(out):
     def clubname(c, field="nombre"):
         return c.get(field) or c["nombre"]
     def club_link(slug, prefix="", local=False, field="nombre"):
-        c=clubs[slug]
+        c=all_clubs[slug]
+        if c.get("solo_palmares"):
+            return f'<span class="club-historico">{picture(c["escudo"], "", prefix, "loading=lazy")}<span>{e(clubname(c, field))}<small>Club extinto</small></span></span>'
         return f'<a href="{prefix if not local else ""}{"clubes/" if not local else ""}{slug}.html">{picture(c["escudo"], "", prefix, "loading=lazy")}{e(clubname(c, field))}</a>'
     def trophy_card(t, prefix="", show_club=False):
         note = t.get("nota_imagen" if show_club else "nota_ficha") or ""
@@ -191,8 +201,14 @@ def build(out):
         cards.append(f'<a class="tarjeta club-tarjeta" href="clubes/{slug}.html" aria-labelledby="nombre-{slug}" style="--color-club:{color};--texto-club:{fg}"><div class="club-imagen">{picture(c["escudo"],"Escudo de "+name,attrs="fetchpriority=high" if i<2 else "loading=lazy")}</div><div class="club-descripcion"><h2 id="nombre-{slug}">{e(name)}</h2><p>{rich(c["descripcion"])}</p></div></a>')
         ts=[t for t in trophies if t["club"]==slug]
         counts=Counter(t["competicion"] for t in ts if t.get("contabilizar",True) is not False)
-        stats=c.get("contadores_historicos") or [{"nombre":cat["nombre"],"competiciones":[cat["id"]],"anteriores":0} for cat in categories]
+        stats=list(c.get("contadores_historicos") or [{"nombre":cat["nombre"],"competiciones":[cat["id"]],"anteriores":0} for cat in categories])
         used={cat for stat in stats for cat in stat["competiciones"]}
+        # Internacional PRICA se muestra siempre, incluso si el club no ha ganado ninguna.
+        # Se conserva la ordenación y agrupación histórica de los demás marcadores.
+        if "internacional-prica" not in used:
+            pos=next((i for i,stat in enumerate(stats) if {"champions-league-prica","conference-prica"}.intersection(stat["competiciones"])),len(stats))
+            stats.insert(pos,{"nombre":cats["internacional-prica"]["nombre"],"competiciones":["internacional-prica"],"anteriores":0})
+            used.add("internacional-prica")
         stats=stats+[{"nombre":cat["nombre"],"competiciones":[cat["id"]],"anteriores":0} for cat in categories if cat["id"] not in used and counts[cat["id"]]]
         counters="\n".join(f'<div class="contador-trofeo"><dt>{e(stat["nombre"])}</dt><dd>{int(stat.get("anteriores",0))+sum(counts[k] for k in stat["competiciones"])}</dd></div>' for stat in stats)
         detail="".join(f'<article class="dato-club"><span class="numero-dato">{i:02}</span><div><h3>{e(d["titulo"])}</h3><p>{rich(d["texto"])}</p></div></article>' for i,d in enumerate((c.get("datos") or []),1))
@@ -257,7 +273,21 @@ def build(out):
         return f'<article class="tarjeta panel tema-musical">{heading}{player}{description}<div class="acciones-musica">{button}</div></article>'
     latest=('<section class="ultimo-tema" aria-labelledby="ultimo-tema"><h2 id="ultimo-tema">Último Tema</h2>'+song_card(temas[0],True)+'</section>') if temas else '<p>Próximamente, nuevos temas.</p>'
     archive=('<section class="archivo-musica"><h2>Más temas</h2><div class="rejilla-temas">'+ "".join(song_card(t) for t in temas[1:])+'</div></section>') if len(temas)>1 else ""
-    write("musica.html","Música","musica.html",template("musica",artista=e(musica["artista"]),presentacion=paragraphs(musica["presentacion"]),ultimo=latest,archivo=archive))
+    pack = musica.get("spicy_pack") or {}
+    spicy = ""
+    if pack.get("activo"):
+        release = datetime.fromisoformat(pack["fecha"])
+        if release.utcoffset() is None:
+            raise ValueError("La fecha de Spicy Pack debe indicar el huso horario.")
+        path = asset(pack["imagen"])
+        covers = "".join(
+            f'<li class="spicy-caratula" aria-label="Tema {i}: bloqueado"><img src="{path}" alt="" loading="lazy"><span class="spicy-candado" aria-hidden="true"></span></li>'
+            for i in range(1,9)
+        )
+        spicy = template("spicy-pack", titulo=e(pack.get("titulo") or "Spicy Pack"),
+                         fecha=e(release.isoformat()), fecha_texto=e(release.strftime("%d/%m/%Y")),
+                         caratulas=covers, script=asset("/assets/musica/spicy-pack.js"))
+    write("musica.html","Música","musica.html",template("musica",artista=e(musica["artista"]),presentacion=paragraphs(musica["presentacion"]),ultimo=latest,spicy=spicy,archivo=archive))
     pdf=asset(reglamento["pdf"])
     blocks="".join(f'<li><a href="{pdf}#page={int(b["pagina_pdf"])}" target="_blank" rel="noopener noreferrer"><span class="bloque-reglamento">{e(b["numero"])}</span><span class="nombre-bloque">{e(b["titulo"])}</span><span class="pagina-reglamento">Pág. {e(b["pagina_impresa"])} ↗</span></a></li>' for b in reglamento["bloques"])
     write("reglamento.html",reglamento["titulo"],"reglamento.html",template("reglamento",titulo=e(reglamento["titulo"]),introduccion=rich(reglamento["introduccion"]),documento=e(reglamento["titulo_documento"]),portada=asset(reglamento["portada"]),pdf=pdf,paginas=e(reglamento["paginas"]),bloques=blocks))

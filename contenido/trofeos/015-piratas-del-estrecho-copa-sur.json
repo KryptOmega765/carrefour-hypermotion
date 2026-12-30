@@ -3,7 +3,7 @@
   "club": "contenido/clubes/piratas-del-estrecho.json",
   "competicion": "copa-sur",
   "periodo": "Invierno 2025",
-  "imagen": "/assets/trofeos/i-copa-sur.avif",
+  "imagen": "/assets/trofeos/i-copa-sur.png",
   "alt_imagen": "Trofeo I Copa Sur",
   "nota_imagen": "",
   "orden_competicion": 1,

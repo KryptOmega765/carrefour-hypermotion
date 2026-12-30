@@ -7,7 +7,7 @@
   "alt_imagen": "Trofeo III Internacional PRICA",
   "nota_imagen": "",
   "orden_competicion": 3,
-  "contabilizar": false,
+  "contabilizar": true,
   "orden_palmares": 3,
   "nota_palmares": "",
   "orden_club": 8,

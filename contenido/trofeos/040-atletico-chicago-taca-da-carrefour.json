@@ -1,0 +1,15 @@
+{
+  "titulo": "III Taça da Carrefour",
+  "club": "contenido/clubes/atletico-chicago.json",
+  "competicion": "taca-da-carrefour",
+  "periodo": "Periodo pendiente de confirmar",
+  "imagen": "/assets/trofeos/iii-taca-da-carrefour.png",
+  "alt_imagen": "Trofeo III Taça da Carrefour",
+  "nota_imagen": "",
+  "orden_competicion": 3,
+  "contabilizar": true,
+  "orden_palmares": 17,
+  "nota_palmares": "",
+  "orden_club": 3,
+  "nota_ficha": ""
+}

@@ -3,13 +3,13 @@
   "club": "contenido/clubes/act-violentina.json",
   "competicion": "copa-norte",
   "periodo": "Invierno 2026",
-  "imagen": "/assets/trofeos/ii-copa-norte.avif",
-  "alt_imagen": "Imagen de referencia de III Copa Norte (otra edición)",
-  "nota_imagen": "Imagen provisional de otra edición",
+  "imagen": "/assets/trofeos/iii-copa-norte.png",
+  "alt_imagen": "Trofeo III Copa Norte",
+  "nota_imagen": "",
   "orden_competicion": 3,
   "contabilizar": true,
   "orden_palmares": 10,
-  "nota_palmares": "Imagen provisional",
+  "nota_palmares": "",
   "orden_club": 4,
-  "nota_ficha": "Imagen provisional de otra edición"
+  "nota_ficha": ""
 }

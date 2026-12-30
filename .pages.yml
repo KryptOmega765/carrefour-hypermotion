@@ -88,7 +88,7 @@ content:
     type: text
     required: true
 - name: clubes
-  label: Equipos · fichas
+  label: Equipos · fichas y clubes históricos
   type: collection
   path: contenido/clubes
   format: json
@@ -106,6 +106,10 @@ content:
     label: Nombre oficial
     type: string
     required: true
+  - name: solo_palmares
+    label: Club extinto (solo palmarés)
+    type: boolean
+    description: 'Si se activa, el club se identifica en sus títulos históricos, pero no tiene ficha ni aparece en el catálogo de equipos.'
   - name: nombre_catalogo
     label: Nombre en el catálogo (opcional)
     type: string
@@ -146,7 +150,7 @@ content:
   - name: temporadas
     label: Temporadas
     type: number
-    required: true
+    description: 'Obligatorio para clubes activos; puede quedar vacío en clubes extintos sin ficha.'
     default: 1
     options:
       min: 0
@@ -310,8 +314,7 @@ content:
     label: Contar en el resumen del club
     type: boolean
     default: true
-    description: Dejar activado para nuevos títulos. Algunos registros antiguos conservan discrepancias del archivo
-      Wix.
+    description: Dejar activado para todos los títulos confirmados. Desactivar solo si una atribución está pendiente de revisión.
   operations:
     rename: false
 - name: ediciones
@@ -473,7 +476,7 @@ content:
   operations:
     rename: false
 - name: musica
-  label: Música · Mynorr
+  label: Música · Mynor
   type: file
   path: contenido/musica.json
   format: json
@@ -489,6 +492,24 @@ content:
     list: true
     required: true
     description: 'Usa **texto** para resaltar palabras en negrita.'
+  - name: spicy_pack
+    label: Spicy Pack · próximo lanzamiento
+    type: object
+    fields:
+    - name: activo
+      label: Mostrar el apartado
+      type: boolean
+    - name: titulo
+      label: Título
+      type: string
+    - name: imagen
+      label: Carátula pixelada de los temas bloqueados
+      type: image
+      description: 'Usa una imagen ya pixelada; no subas la portada original si se quiere mantener el misterio.'
+    - name: fecha
+      label: Fecha y hora del lanzamiento (ISO 8601 con huso horario)
+      type: string
+      description: 'Ej.: 2027-01-07T00:00:00+01:00 (hora peninsular).'
   - name: temas
     label: Temas musicales
     description: 'El primer tema de la lista aparece como Último Tema. Coloca los nuevos arriba.'

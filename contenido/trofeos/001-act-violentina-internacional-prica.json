@@ -7,7 +7,7 @@
   "alt_imagen": "Trofeo I Internacional PRICA",
   "nota_imagen": "",
   "orden_competicion": 1,
-  "contabilizar": false,
+  "contabilizar": true,
   "orden_palmares": 1,
   "nota_palmares": "",
   "orden_club": 7,

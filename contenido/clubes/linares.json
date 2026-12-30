@@ -34,7 +34,7 @@
     {
       "tipo": "rival",
       "equipo": "contenido/clubes/tepetl-tlatoani.json",
-      "descripcion": "Pendiente del motivo de la Rivalidad"
+      "descripcion": "Las múltiples finales disputadas entre los dos clubes y sus enfrentamientos en **torneos de máxima competición** han convertido este duelo en uno de los grandes clásicos de la Carrefour Hypermotion."
     }
   ],
   "contadores_historicos": [
@@ -101,9 +101,14 @@
         "carrefour-hypermotion"
       ],
       "anteriores": 0
+    },
+    {
+      "nombre": "Copa Caparrós (Amateur)",
+      "competiciones": [
+        "copa-caparros"
+      ],
+      "anteriores": 0
     }
   ],
-  "notas_trofeos": [
-    "El resumen y la sala de trofeos no coinciden en la ficha de Wix. Se conservan ambos sin modificar las atribuciones."
-  ]
+  "notas_trofeos": []
 }

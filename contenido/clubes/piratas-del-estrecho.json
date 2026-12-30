@@ -5,7 +5,7 @@
   "orden": 2,
   "escudo": "/assets/piratas.avif",
   "color": "#0e1e40",
-  "descripcion": "Nacido en la bahía de Algeciras, fue **Campeón Regular en la 24/25** y es uno de los clubes con más Taças (3) de la C. Hypermotion. Clic en el Nombre para saber más de los Corsarios.",
+  "descripcion": "Nacido en la bahía de Algeciras, fue **Campeón Regular en la 24/25** y es el máximo ganador de la Internacional PRICA, con tres títulos. Clic en el Nombre para saber más de los Corsarios.",
   "temporadas": 3,
   "historia": [
     "El equipo gaditano es uno de los grandes históricos de la Liga. Como uno de los **equipos fundadores de la C. Hypermotion**, son el **orgullo de toda la provincia** y el emblema principal de la misma. Su nombre proviene de sus fundadores, unos marineros famosos en mover hachís que dejaron la mala vida y el mundo del tráfico de las drogas para **invertir en la sociedad gaditana**. Son la imagen del pueblo."
@@ -13,8 +13,8 @@
   "titulo_datos": "¿Qué debes saber de los \"Corsarios\" o los \"Marinos\"?",
   "datos": [
     {
-      "titulo": "REY DE LA TAÇA",
-      "texto": "Actualmente, posee 3 Taças Hypermotion y 5 Finales de Taças Hypermotion. Un auténtico equipo ganador de este trofeo legendario."
+      "titulo": "EL REY DE LA PRICA",
+      "texto": "Los Corsarios son los máximos ganadores de la **Internacional PRICA**, con tres títulos en sus vitrinas: la II, IV y V edición. Una competición que ya forma parte de la identidad del club gaditano."
     },
     {
       "titulo": "EN HONOR AL \"FALI\"",
@@ -60,7 +60,7 @@
       "competiciones": [
         "taca-da-carrefour"
       ],
-      "anteriores": 3
+      "anteriores": 0
     },
     {
       "nombre": "Ligas Conferencia Norte/Sur",
@@ -90,7 +90,7 @@
       "competiciones": [
         "conference-prica"
       ],
-      "anteriores": 1
+      "anteriores": 0
     },
     {
       "nombre": "Recopa Hipersol",
@@ -128,7 +128,5 @@
       "anteriores": 0
     }
   ],
-  "notas_trofeos": [
-    "El resumen y la sala de trofeos no coinciden en la ficha de Wix. Se conservan ambos sin modificar las atribuciones."
-  ]
+  "notas_trofeos": []
 }

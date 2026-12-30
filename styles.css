@@ -1959,3 +1959,172 @@ html { scroll-padding-top: 195px; }
     .duelo-escudos { gap: .55rem; padding: 1rem .7rem; }
     .duelo-vs { font-size: 1.65rem; }
 }
+
+/* 0.10.4 · Spicy Pack: anuncio musical, ocho carátulas bloqueadas y cuenta atrás. */
+.spicy-pack {
+    width: 100%;
+    max-width: 860px;
+    margin: 1.65rem auto 0;
+    padding: clamp(1.05rem,3vw,2rem);
+    border-radius: 15px;
+    background: radial-gradient(ellipse at 50% 12%,#234b6b 0%, #142f48 52%, #0c2035 100%);
+    border-top: 6px solid var(--rojo);
+    box-shadow: 0 8px 26px rgba(0,27,52,.23);
+    color: #fff;
+    text-align: center;
+}
+.spicy-titulo {
+    position: relative;
+    display: inline-block;
+    margin: 0 auto clamp(1.35rem,3vw,2rem);
+    padding: .1rem .24em .22em;
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+    font-size: clamp(2.4rem,7vw,5.1rem);
+    font-weight: 700;
+    line-height: 1.1;
+    color: #f2f4f6;
+    letter-spacing: -.06em;
+    text-shadow: 0 2px 0 #727d89,0 4px 0 #293746,0 7px 12px rgba(0,0,0,.7);
+}
+.spicy-titulo::after {
+    content: "";
+    position: absolute;
+    height: 5px;
+    left: 7%;
+    right: 7%;
+    bottom: 0;
+    background: var(--rojo);
+    border-radius: 3px;
+    box-shadow: 0 2px 8px #c61b2d80;
+}
+.spicy-grid {
+    display: grid;
+    grid-template-columns: repeat(4,minmax(0,1fr));
+    gap: clamp(.45rem,1.8vw,1.1rem);
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+    max-width: 660px;
+}
+.spicy-caratula {
+    display: grid;
+    place-items: center;
+    position: relative;
+    aspect-ratio: 1;
+    border: 2px solid #aeb8c2;
+    border-radius: clamp(5px,1vw,10px);
+    overflow: hidden;
+    background: #482e2b;
+    box-shadow: 0 4px 12px rgba(0,0,0,.28);
+}
+.spicy-caratula img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    image-rendering: pixelated;
+    filter: brightness(.63) saturate(.88);
+}
+.spicy-candado {
+    z-index: 1;
+    position: relative;
+    display: block;
+    width: clamp(16px,4.5vw,39px);
+    height: clamp(13px,3.8vw,31px);
+    margin-top: 12%;
+    border-radius: 4px;
+    background: linear-gradient(150deg,#fff,#d5d9dd 75%,#9fa9b3);
+    box-shadow: 0 3px 6px #0007;
+}
+.spicy-candado::before {
+    content: "";
+    position: absolute;
+    height: 80%;
+    width: 60%;
+    border: clamp(2px,.55vw,5px) solid #ebedf0;
+    border-bottom: 0;
+    border-radius: 100px 100px 0 0;
+    left: 20%;
+    bottom: 92%;
+}
+.spicy-candado::after {
+    content: "";
+    position: absolute;
+    height: 38%;
+    width: 18%;
+    top: 31%;
+    left: 41%;
+    border-radius: 3px;
+    background: #25303a;
+}
+.spicy-lanzamiento { margin: 1.45rem auto .15rem; }
+.spicy-fecha {
+    display: block;
+    color: #d7e5ef;
+    font-weight: 700;
+    margin-bottom: .6rem;
+    font-size: clamp(.88rem,2.4vw,1.04rem);
+}
+.spicy-contador {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .65rem;
+    max-width: 100%;
+    background: #170c15;
+    border: 2px solid #fc4256;
+    border-radius: 14px;
+    padding: .7rem clamp(.52rem,2vw,1.35rem);
+    color: #ff5263;
+    box-shadow: 0 0 9px #ed264777,inset 0 0 13px #d21d3a38;
+    font-family: "Courier New",monospace;
+    font-size: clamp(.85rem,3vw,1.65rem);
+    line-height: 1.35;
+    font-weight: bold;
+    font-variant-numeric: tabular-nums;
+    text-shadow: 0 0 8px #ff324c88;
+}
+.spicy-reloj {
+    display: inline-block;
+    flex-shrink: 0;
+    position: relative;
+    width: 1.25em;
+    height: 1.25em;
+    border: .12em solid currentColor;
+    border-radius: 50%;
+}
+.spicy-reloj::before {
+    content: "";
+    position: absolute;
+    width: .3em;
+    height: .42em;
+    top: .12em;
+    left: calc(50% - .05em);
+    border-bottom: .1em solid currentColor;
+    border-left: .1em solid currentColor;
+}
+.spicy-tiempo { white-space: normal; }
+.club-trofeo .club-historico,
+.tabla-trofeos .club-historico {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+    color: var(--texto);
+}
+.club-trofeo .club-historico { font-size: .79rem; }
+.club-historico small {
+    display: block;
+    color: var(--texto-secundario);
+    font-size: .72em;
+    font-weight: normal;
+    line-height: 1.3;
+}
+@media (max-width: 760px) {
+    .spicy-pack { margin-top: 1.35rem; padding: 1rem .75rem; }
+    .spicy-lanzamiento { margin-top: 1.1rem; }
+    .spicy-contador { gap: .4rem; }
+    .club-trofeo .club-historico { font-size: .96rem; }
+}
+.tabla-trofeos .club-historico small { padding-left: 0; font-size: .72em; }

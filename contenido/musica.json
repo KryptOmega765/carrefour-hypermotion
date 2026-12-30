@@ -1,8 +1,8 @@
 {
-  "artista": "Mynorr",
+  "artista": "Mynor",
   "presentacion": [
-    "**Mynorr** pone banda sonora a la Carrefour Hypermotion. Su proyecto musical une la creatividad y la inteligencia artificial con el universo de nuestra liga.",
-    "En este espacio podrás conocer sus temas, descubrir sus próximos lanzamientos y escuchar la música desde sus vídeos de YouTube."
+    "Nadie sabe realmente quién se esconde detrás de **Mynor**, el artista que pone banda sonora a la Carrefour Hypermotion. Poco se conoce de su identidad, pero algunas de sus canciones dejan entrever un vínculo con el **TeTé F.C.**. ¿Coincidencia o pista? Por ahora, el misterio sigue en pie.",
+    "Su proyecto musical une la creatividad y la inteligencia artificial con el universo de nuestra liga. Aquí podrás escuchar sus temas y descubrir los próximos lanzamientos."
   ],
   "temas": [
     {
@@ -10,5 +10,11 @@
       "youtube": "https://www.youtube.com/watch?v=3Vps7mhd2Kg",
       "descripcion": ""
     }
-  ]
+  ],
+  "spicy_pack": {
+    "activo": true,
+    "titulo": "Spicy Pack",
+    "imagen": "/assets/musica/spicy-pack-pixel.png",
+    "fecha": "2027-01-07T00:00:00+01:00"
+  }
 }

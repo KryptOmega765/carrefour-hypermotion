@@ -7,7 +7,7 @@
   "alt_imagen": "Trofeo I Copa Caparrós (Amateur)",
   "nota_imagen": "",
   "orden_competicion": 1,
-  "contabilizar": false,
+  "contabilizar": true,
   "orden_palmares": 26,
   "nota_palmares": "",
   "orden_club": 3,

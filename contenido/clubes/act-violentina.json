@@ -37,9 +37,9 @@
       "descripcion": "El Clásico de las Caricias; rivalidad deportiva italiana."
     },
     {
-      "tipo": "rival",
+      "tipo": "vinculo",
       "equipo": "contenido/clubes/borussia-montapanchas.json",
-      "descripcion": "Pendiente del motivo de la Rivalidad"
+      "descripcion": "Una relación de amistad deportiva nacida de los **años que compartieron juntos** en competiciones anteriores."
     }
   ],
   "contadores_historicos": [
@@ -55,7 +55,7 @@
       "competiciones": [
         "taca-da-carrefour"
       ],
-      "anteriores": 2
+      "anteriores": 0
     },
     {
       "nombre": "Ligas Conferencia Norte/Sur",
