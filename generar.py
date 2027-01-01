@@ -253,7 +253,7 @@ def build(out):
         if d["club_a"]:
             clubes_links='<div class="equipos-debate">'+club_link(d["club_a"],"../")+club_link(d["club_b"],"../")+'</div>'
         write("debates/"+slug+".html",d["titulo"],"pasillo-de-las-galletas.html",template("debate",titulo=e(d["titulo"]),seccion=e(pasillo["titulo"]),categoria=e(d["categoria"]),autor=e(d["autor"]),fecha=fecha,visual=debate_visual(d,"../"),resumen=rich(d["resumen"]),cuerpo=paragraphs(d["cuerpo"]),clubes=clubes_links,fuente=link_external(d.get("fuente"),"Consultar fuente ↗","boton")))
-    write("pasillo-de-las-galletas.html",pasillo["titulo"],"pasillo-de-las-galletas.html",template("pasillo",titulo=e(pasillo["titulo"]),introduccion=rich(pasillo["introduccion"]),norma=rich(pasillo["norma"]),debates="\n".join(debate_cards) or '<p>Próximamente, nuevos debates.</p>'))
+    write("pasillo-de-las-galletas.html",pasillo["titulo"],"pasillo-de-las-galletas.html",template("pasillo",titulo=e(pasillo["titulo"]),introduccion=rich(pasillo["introduccion"]),debates="\n".join(debate_cards) or '<p>Próximamente, nuevos debates.</p>'))
     # Mantener enlaces históricos sin publicar los antiguos rumores en la sección nueva.
     for old_page in ("la-ley-rumana.html", "pasillo-de-la-discordia.html"):
         (out/old_page).write_text(template("redireccion", destino="pasillo-de-las-galletas.html", titulo=e(pasillo["titulo"])),encoding="utf-8")

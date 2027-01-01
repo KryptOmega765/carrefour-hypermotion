@@ -390,10 +390,6 @@ content:
     type: text
     required: true
     description: 'Usa **texto** para resaltar palabras en negrita.'
-  - name: norma
-    label: Regla del debate
-    type: text
-    required: true
 - name: tertulia
   label: El Pasillo de las Galletas · debates
   type: collection

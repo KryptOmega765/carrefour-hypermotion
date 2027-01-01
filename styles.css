@@ -1838,12 +1838,6 @@ html { scroll-padding-top: 195px; }
     font-weight: 700;
     text-align: center;
 }
-.norma-pasillo {
-    border-left: 4px solid var(--rojo);
-    margin-top: 1rem;
-    padding: .5rem .85rem;
-    color: var(--texto-secundario);
-}
 .seccion-debates > h2, .ultimo-tema > h2, .archivo-musica > h2 {
     color: var(--azul-oscuro);
     margin: 0 0 .8rem;
